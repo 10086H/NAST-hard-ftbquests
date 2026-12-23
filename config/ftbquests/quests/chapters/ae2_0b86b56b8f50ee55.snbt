@@ -8,7 +8,7 @@
 	}
 	id: "0B86B56B8F50EE55"
 	images: [ ]
-	order_index: 7
+	order_index: 6
 	quest_enhance_chapter_background: "ftbquests:textures/picture/beij.png"
 	quest_enhance_decorative_lines: [ ]
 	quest_enhance_hidden_dependency_lines: [ ]

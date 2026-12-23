@@ -6,3 +6,11 @@
 !/config/ftbquests/
 /config/ftbquests/*
 !/config/ftbquests/quests/
+
+!/kubejs/
+/kubejs/*
+!/kubejs/assets/
+/kubejs/assets/*
+!/kubejs/assets/ftbquests/
+/kubejs/assets/ftbquests/*
+!/kubejs/assets/ftbquests/textures/
