@@ -3,6 +3,8 @@ RecipeViewerEvents.removeEntries('item', event => {
 event.remove('modern_industrialization:stainless_steel_dust')
 event.remove('mysticalagriculture:invar_seeds')
 event.remove('mysticalagriculture:invar_essence')
+event.remove('modern_industrialization:cupronickel_coil')
+event.remove('gt_deco_materials:cupronickel_coil_block')
 
 })
 
