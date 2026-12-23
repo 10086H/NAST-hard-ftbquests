@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "draconicmachine:block/draconic_coil"
+  }
+}

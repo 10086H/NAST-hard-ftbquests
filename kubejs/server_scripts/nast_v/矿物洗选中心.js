@@ -1,0 +1,40 @@
+MMCREvents.server(event => {
+    const api = event.getAPI()
+    const structure = event.createStructure("mmcr:nast_v_wash")
+        .pattern("AAAAAAA    ", "XXXXXXX    ", "XXXXXXX    ", "XXBBBXX    ", "  DDD      ", "  DDD      ", "  DDD      ", "  DDD      ", " EEEEE     ", " EEEEE     ", " EEEEE     ", "           ")
+        .pattern("AAAAAAAAAAA", "XXXXXXXXXXX", "XDDDDDXDFFF", "XDGGGDX FFF", "BGDDDGB FFF", "GGHHHGG III", "GJJJJJG  K ", "GGJJJGG  E ", " GG GG   E ", " ELLLE   K ", " ELL E  EEE", "           ")
+        .pattern("AAAAAAAAAAA", "XXXXXXXXXXX", "XDDDDDXDDDF", "XXDDDXX XXF", "BEMMMEB XXF", "FE LLEF III", "FE   EF KKK", "FE   EF EEE", " E   E  EEE", " EEEEE  KKK", " EEEEE  EEE", "         N ")
+        .pattern("AAAAAAAAAAA", "XXXXXXXXXXX", "XDDDDDXDDDF", "XXDDDXX XXF", "BEMMMEB XXF", "FE  LEF III", "FE  LEF  K ", "FE N EF  E ", " E N E   N ", "  FNF    N ", "   NNNNNENE", "       NNN ")
+        .pattern("AAAAAAAAAAA", "XXXXXXXXXXX", "XDDDDDXDDDD", "XXDDDXXNNN ", "BEMMMEB  N ", "FE  LEF  N ", "FE   EF  N ", "FE   EF  N ", " E   E   N ", "  FFF      ", "           ", "           ")
+        .pattern("AAAAAAAAAAA", "XXXXXXXXXXX", "XFDDDFXDDDD", "XXDDDXXN   ", "BEMMMEB    ", "FE   EF    ", "FE   EF    ", "FE   EF    ", " E   E     ", "  FFF      ", "           ", "           ")
+        .pattern("AAAAAAAAAAA", "XXXXXXXXXXX", "XFFFFFX XXX", "XXGGGXXKHHX", "BGOOOGB    ", "GG   GG    ", "G     G    ", "GG   GG    ", " GG GG     ", "  GGG      ", "           ", "           ")
+        .pattern("AIIIIIAAAAA", "DMMMMMFXXXX", "DMMMMMFDDDD", "K HHH KKHHK", "           ", "           ", "           ", "           ", "           ", "           ", "           ", "           ")
+        .pattern("AIIIIIAAAAA", "DMMMMMFXXXX", "DMMMMMFDDDD", "K  H  HHHHK", "       E  E", "           ", "           ", "           ", "           ", "           ", "           ", "           ")
+        .pattern("AIIIIIAAAAA", "DMMMMMDXXXX", "DMMMMMDDDDD", "K     HHHHK", "       EHHE", "       K  K", "           ", "           ", "           ", "           ", "           ", "           ")
+        .pattern("AIIIIIAAAAA", "DMMMMMDXXXX", "DMMMMMDBDDB", "K     KKHHK", "       EHHE", "       KPPK", "           ", "           ", "           ", "           ", "           ", "           ")
+        .pattern("AAAAAACAAAA", "DOOOOODXXXX", "DOOOOODBDDB", "K     KKHHK", "       EHHE", "       KP K", "           ", "           ", "           ", "           ", "           ", "           ")
+        .set('X', api.block('gt_deco_materials:load_bearing_structural_steel_casing'))
+        .set('A', api.anyOf(
+            api.block('gt_deco_materials:high_strength_concrete'),
+            api.anyOfItemPorts(),
+            api.anyOfFluidInput(),
+            api.anyOfEnergyInput(),
+            api.parallelControllers(),
+            api.factoryController()))
+        .set('B', api.block('gt_deco_materials:steel_gearbox'))
+        .set('D', api.block('gt_deco_materials:watertight_casing'))
+        .set('E', api.block('gt_deco_materials:stainless_steel_corrosion_resistant_casing'))
+        .set('F', api.block('gt_deco_materials:filter_casing'))
+        .set('G', api.block('gt_deco_materials:high_strength_support_mechanical_casing'))
+        .set('H', api.block('gt_deco_materials:assembly_line_grating'))
+        .set('I', api.block('gt_deco_materials:flotation_cell'))
+        .set('J', api.block('gt_deco_materials:peek_wear_resistant_mechanical_housing'))
+        .set('K', api.block('gt_deco_materials:abs_cyan_casing'))
+        .set('L', api.block('minecraft:copper_ore'))
+        .set('M', api.state('minecraft:water[level=0]'))
+        .set('N', api.block('gt_deco_materials:high_pressure_pipe_casing'))
+        .set('O', api.block('gt_deco_materials:laminated_glass'))
+        .set('P', api.block('minecraft:raw_copper_block'))
+        .controller('C')
+        .build()
+})

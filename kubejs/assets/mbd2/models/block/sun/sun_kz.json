@@ -1,0 +1,12 @@
+{
+	"parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "mbd2:block/sun/kongz",
+    "up": "mbd2:block/sun/kongz",
+    "down": "mbd2:block/sun/kongz",
+    "north": "mbd2:block/sun/kongz",
+    "south": "mbd2:block/sun/kongz",
+    "east": "mbd2:block/sun/kongz",
+    "west": "mbd2:block/sun/kongz"
+  }
+}

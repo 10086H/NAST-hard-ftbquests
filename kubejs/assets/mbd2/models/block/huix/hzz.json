@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "mbd2:block/hengx/side",
+    "up": "mbd2:block/hengx/top",
+    "down": "mbd2:block/hengx/bottom",
+    "north": "mbd2:block/hengx/front_active",
+    "south": "mbd2:block/hengx/side",
+    "east": "mbd2:block/hengx/side",
+    "west": "mbd2:block/hengx/side"
+  }
+}

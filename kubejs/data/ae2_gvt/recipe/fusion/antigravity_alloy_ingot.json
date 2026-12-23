@@ -1,0 +1,30 @@
+{
+  "type": "ae2_gvt:fusion",
+  "ingredients": [
+    {
+      "item": "minecraft:iron_ingot",
+      "count": 240
+    },
+    {
+      "item": "ae2_gvt:antigravity_dust",
+      "count": 240
+    },
+    {
+      "item": "ae2_gvt:antigravity_alloy_dust",
+      "count": 16
+    },
+    {
+      "item": "ae2lt:floating_matter",
+      "count": 15
+    }
+  ],
+  "results": [
+    {
+      "id": "ae2_gvt:antigravity_alloy_ingot",
+      "count": 960
+    }
+  ],
+  "temperature": 100000,
+  "time": 40,
+  "power": 2.0
+}

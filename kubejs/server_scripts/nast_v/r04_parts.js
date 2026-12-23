@@ -1,0 +1,25 @@
+MMCREvents.server(event => {
+    // B26 · 精密机械加工中心 · 稀土磁轴加工 → 磁化钢杆
+    new MachineRecipeBuilderJS('mmcr:nast_v/b26')
+        .recipePool('mmcr:nast_v_precision')
+        .tickTime(60)
+        .parallelized(true)
+        .maxThreads(2147483647)
+        .itemInput('modern_industrialization:neodymium_dust', 8)
+        .itemInput('mekanism:ingot_steel', 8)
+        .itemOutput('modern_industrialization:steel_rod_magnetic', 16)
+        .energyPerTick(1000000)
+        .build()
+
+    // B27 · 水冷拉丝；仅用铜锭会与同机 core_06 的输入重叠。
+    new MachineRecipeBuilderJS('mmcr:nast_v/b27')
+        .recipePool('mmcr:nast_v_precision')
+        .tickTime(40)
+        .parallelized(true)
+        .maxThreads(2147483647)
+        .itemInput('minecraft:copper_ingot', 8)
+        .fluidInput('minecraft:water', 250)
+        .itemOutput('modern_industrialization:copper_wire', 32)
+        .energyPerTick(1000000)
+        .build()
+})

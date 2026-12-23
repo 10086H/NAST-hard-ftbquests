@@ -1,0 +1,45 @@
+{
+  "block.draconicmachine.draconium_coil": "龙素线圈",
+  "block.draconicmachine.wyvern_coil": "飞龙线圈",
+  "block.draconicmachine.draconic_coil": "神龙线圈",
+  "block.draconicmachine.chaotic_coil": "混沌线圈",
+
+  "item.draconicmachine.draconium_coil": "龙素线圈",
+  "item.draconicmachine.wyvern_coil": "飞龙线圈",
+  "item.draconicmachine.draconic_coil": "神龙线圈",
+  "item.draconicmachine.chaotic_coil": "混沌线圈",
+
+  "block.mmcr.convenient_draconic_machine_controller": "龙之聚合工厂控制器",
+  "item.mmcr.convenient_draconic_machine_controller": "龙之聚合工厂控制器",
+  "machine.draconicmachine.convenient_draconic_machine": "龙之聚合工厂",
+
+  "level.draconicmachine.fusion_tier": "龙之聚合等级",
+  "level_type.draconicmachine.fusion_tier": "龙之聚合等级",
+  "draconicmachine.fusion_tier": "龙之聚合等级",
+
+  "level.draconicmachine.tier_draconium": "龙素级",
+  "level.draconicmachine.tier_wyvern": "飞龙级",
+  "level.draconicmachine.tier_draconic": "神龙级",
+  "level.draconicmachine.tier_chaotic": "混沌级",
+  "draconicmachine.tier_draconium": "龙素级",
+  "draconicmachine.tier_wyvern": "飞龙级",
+  "draconicmachine.tier_draconic": "神龙级",
+  "draconicmachine.tier_chaotic": "混沌级",
+
+  "recipe_pool.draconicmachine.fusion": "龙之聚合配方池",
+  "mmcr.recipe_pool.draconicmachine.fusion": "龙之聚合配方池",
+  "pool.draconicmachine.fusion": "龙之聚合配方池",
+
+  "recipe_pool.draconicmachine.fusion_draconium": "龙素级聚合配方池",
+  "recipe_pool.draconicmachine.fusion_wyvern": "飞龙级聚合配方池",
+  "recipe_pool.draconicmachine.fusion_draconic": "神龙级聚合配方池",
+  "recipe_pool.draconicmachine.fusion_chaotic": "混沌级聚合配方池",
+  "mmcr.recipe_pool.draconicmachine.fusion_draconium": "龙素级聚合配方池",
+  "mmcr.recipe_pool.draconicmachine.fusion_wyvern": "飞龙级聚合配方池",
+  "mmcr.recipe_pool.draconicmachine.fusion_draconic": "神龙级聚合配方池",
+  "mmcr.recipe_pool.draconicmachine.fusion_chaotic": "混沌级聚合配方池",
+  "pool.draconicmachine.fusion_draconium": "龙素级聚合配方池",
+  "pool.draconicmachine.fusion_wyvern": "飞龙级聚合配方池",
+  "pool.draconicmachine.fusion_draconic": "神龙级聚合配方池",
+  "pool.draconicmachine.fusion_chaotic": "混沌级聚合配方池"
+}

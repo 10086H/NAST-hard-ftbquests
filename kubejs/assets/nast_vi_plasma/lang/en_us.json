@@ -1,0 +1,5 @@
+{
+  "mmcr:nast_vi_plasma": "Plasma Smelting Furnace",
+  "block.mmcr.nast_vi_plasma_controller": "Plasma Smelting Furnace Controller",
+  "recipe_pool.mmcr.nast_vi_plasma": "Plasma Smelting"
+}

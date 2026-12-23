@@ -1,0 +1,10 @@
+{
+  "item.kubejs.nast_platinum_concentrate": "Platinum Concentrate",
+  "item.kubejs.nast_neodymium_chloride": "Anhydrous Neodymium Chloride",
+  "item.kubejs.nast_yttrium_oxide": "Yttrium Oxide",
+  "fluid_type.kubejs.nast_rare_earth_leachate": "Rare Earth Leachate",
+  "fluid.kubejs.nast_rare_earth_leachate": "Rare Earth Leachate",
+  "block.kubejs.nast_rare_earth_leachate": "Rare Earth Leachate",
+  "fluid.kubejs.flowing_nast_rare_earth_leachate": "Rare Earth Leachate",
+  "item.kubejs.nast_rare_earth_leachate_bucket": "Rare Earth Leachate Bucket"
+}

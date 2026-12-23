@@ -1,0 +1,1 @@
+ServerEvents.recipes(e => e.remove({ id: 'botanypots:allthemodium/crop/ancient_soulberries' }))

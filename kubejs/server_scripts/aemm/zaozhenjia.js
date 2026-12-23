@@ -1,0 +1,111 @@
+// 放到 kubejs/server_scripts，执行 /reload。
+// 只禁用当前源码中的内置加工配方，不移除三个核心的工作台配方或整合包自定义配方。
+ServerEvents.recipes(event => {
+ 
+ /*
+  const paths = [
+    'acacia_log',
+    'amethyst_shard_from_12',
+    'andesite',
+    'armadillo_scute_from_14',
+    'basalt',
+    'bedrock',
+    'bee_nest',
+    'blackstone',
+    'blaze_rod_from_26',
+    'blue_ice',
+    'blue_orchid',
+    'breeze_rod_from_27',
+    'brown_mushroom_block',
+    'calcite',
+    'clay_from_1',
+    'clay_from_2',
+    'coal_from_7',
+    'cobbled_deepslate',
+    'cobweb',
+    'copper_ingot_from_20',
+    'cornflower',
+    'creeper_head',
+    'crying_obsidian',
+    'dandelion',
+    'data_corrosion_liquid',
+    'data_meteorite_0',
+    'data_meteorite_1',
+    'data_meteorite_2',
+    'diamond_from_10',
+    'diorite',
+    'dirt_from_5',
+    'dragon_breath',
+    'dragon_egg',
+    'dragon_head',
+    'dripstone_block',
+    'echo_shard_from_31',
+    'elytra',
+    'emerald_from_8',
+    'end_portal_frame',
+    'firmament_dust',
+    'floating_matter',
+    'ghast_tear',
+    'glow_ink_sac_from_16',
+    'gold_ingot_from_21',
+    'granite',
+    'gravel_from_3',
+    'heart_of_the_sea_from_25',
+    'heavy_core_from_28',
+    'honeycomb',
+    'ice',
+    'ink_sac_from_17',
+    'iron_ingot_from_19',
+    'lapis_lazuli_from_9',
+    'lava',
+    'leather_from_33',
+    'matter_ball_block',
+    'matter_ball_ingot',
+    'matter_ball_nugget',
+    'nautilus_shell_from_24',
+    'nether_star_from_29',
+    'netherite_ingot_from_23',
+    'netherite_scrap_from_22',
+    'netherite_upgrade_smithing_template_from_35',
+    'obsidian',
+    'ochre_froglight',
+    'packed_ice',
+    'pearlescent_froglight',
+    'phantom_membrane_from_34',
+    'ponder_from_32',
+    'poppy',
+    'prismarine_crystals_from_18',
+    'prismarine_shard_from_15',
+    'quartz_from_11',
+    'rabbit_foot',
+    'red_sand',
+    'reinforced_deepslate',
+    'rose_bush',
+    'sand_from_4',
+    'shroomlight',
+    'shulker_shell_from_30',
+    'singularity',
+    'skeleton_skull',
+    'slime_ball_from_6',
+    'tuff',
+    'turtle_scute_from_13',
+    'verdant_froglight',
+    'wither_rose',
+    'zombie_head',
+  ]
+
+  paths.forEach(path => {
+    event.custom({
+      type: 'ae2mm:machine_processing',
+      machine: 'fake',
+      replaces: `ae2mm:fake/${path}`
+    }).id(`kubejs:disable_ae2mm_builtin_fake/${path}`)
+  })
+*/
+event.remove({output:'ae2mm:ae_flawed_fake'})
+
+event.remove({output:'ae2mm:ae_real'})
+event.remove({output:'ae2mm:ae_perfect_fake'})
+
+
+})

@@ -1,0 +1,42 @@
+MMCREvents.server(event => {
+    const api = event.getAPI()
+    const structure = event.createStructure("mmcr:nast_v_polymer")
+        .pattern("AAAAAAAAAAAA", " XXX   XXXXX", " BBB   BBBXX", " DED   DEDXX", " DDD   DDDXX", " DDD   DDDXX", " BBB   BBBXX", " FFF   FFFXX", " GGG   GGGHD", " GGG   GGGDD", " GGG   GGG  ", " FFF   FFF  ", " BBB   BBB  ", " DDD   DDD  ", "            ")
+        .pattern("AAAAAAAAAAAA", " XXX   XXXXX", " BBB   BBBXX", " DED   DEDXX", " DED   DEDXX", " DED   DEDXX", " BIB   BIBXX", " FIF   FIFXX", " FIF   FIFHD", " FIF   FIFDD", " FIF   FIF  ", " FIF   FIF  ", " BIB   BIB  ", " DID   DID  ", "  I     I   ")
+        .pattern("AAAAAAAAAAAA", " XXX   XXX  ", " BBB   BBB  ", " DDD   DDD  ", " DDD   DDD  ", " DDD   DDD  ", " BBB   BBB  ", " DDD   DDDXX", " GGG   GGGH ", " GGG   GGG  ", " GGG   GGG  ", " DDD   DDD  ", " BBB   BBB  ", " DDD   DDD  ", "  I     I   ")
+        .pattern("AAAAAAAAAAAA", "            ", "            ", "            ", " I  I  I    ", " I  I  I    ", " IJJIJJIK   ", " IJJIJJIK XX", " IJJIJJIK H ", " I  I  I    ", " I  I  I    ", "            ", "            ", "            ", "  I     I   ")
+        .pattern("AAAAAAAAAAAA", " XX    XX   ", " XX    XX   ", " IB I  IB   ", " I  I  I    ", " IJJIJJIKK  ", "K        K  ", "K   L   LKXX", "K   L   LHH ", " IJJIJJIKK  ", " I  I  I    ", " I  I  I    ", "            ", "            ", "  I     I   ")
+        .pattern("AAAAAAAAAAAA", " XX    XX XX", " XX    XX XX", " IB I  IB XX", " BJJBJJBK XX", "K L   L  KBB", "K        KMN", "K   L   LKMN", "K        HMN", "K        K  ", " BIJBJJBI   ", " II I  II   ", "  I     I   ", "  I     I   ", "  I     I   ")
+        .pattern("AAAAAAAAAAAA", " XX    XX XX", "          XX", " IBHI  IB XX", " BJHBJJBK XX", "K L   L  KBB", "K L   L  KMG", "OOOOOOOOOOOG", "K L   L  KMG", "K L   L  K  ", " BJJBJJBK   ", " I  I  I    ", "            ", "            ", "            ")
+        .pattern("AAAAAAAAAAAA", " XX    XX XX", " XX    XX XX", " IBHI  IB XX", " BJJBJJBK XX", "K        KBB", "K        KMN", "K   L   LKMN", "K        KMN", "K L   L  K  ", " BJJBJJBK   ", " I  I  I    ", "            ", "            ", "            ")
+        .pattern("AAAAAAAAAAAA", " XX    XX   ", "NNN    XXDDD", "NINHI  IBDDD", "NIN I  I BBB", " IJJIJJIKK  ", "K   L   LK  ", "K   L   LK  ", "K        K  ", " IJJIJJIKK  ", " I  I  I    ", " I  I  I    ", "            ", "            ", "            ")
+        .pattern("AAAAAAAAAAAA", "XXXXXXXXXXXX", "NNMMJBBJJPED", "NNMHHBBJJPDD", "NIN I  I BBB", " I  I  I    ", " BQQBQQBK   ", " BQQBQQBK   ", " BQQBQQBK   ", " I  I  I    ", " I  I  I    ", "            ", "            ", "            ", "            ")
+        .pattern("AAAAAAAAAAAA", "XXXXXXXXXXXX", "NNMMJBBJJPED", "NNMMJBBJJPDD", "NNN      BBB", " I  I  I    ", " I  I  I    ", " I  I  I    ", " I  I  I    ", " I  I  I    ", "            ", "            ", "            ", "            ", "            ")
+        .pattern("AAAAAACAAAAA", " XXXXXXXXXXX", "GGG      R R", "GGG      RRR", "            ", "            ", "            ", "            ", "            ", "            ", "            ", "            ", "            ", "            ", "            ")
+        .set('X', api.block('gt_deco_materials:load_bearing_structural_steel_casing'))
+        .set('A', api.anyOf(
+            api.block('gt_deco_materials:high_strength_concrete'),
+            api.anyOfItemPorts(),
+            api.anyOfFluidPorts(),
+            api.anyOfEnergyInput(),
+            api.parallelControllers(),
+            api.factoryController()))
+        .set('B', api.block('gt_deco_materials:cyan_large_metal_sheet'))
+        .set('D', api.block('gt_deco_materials:clean_machine_casing'))
+        .set('E', api.block('gt_deco_materials:ptfe_pipe_casing'))
+        .set('F', api.block('gt_deco_materials:coolant_pip_casing'))
+        .set('G', api.block('gt_deco_materials:heat_vent'))
+        .set('H', api.block('gt_deco_materials:chemical_corrosion_resistant_pipe_casing'))
+        .set('I', api.block('gt_deco_materials:iridium_pipe_casing'))
+        .set('J', api.block('gt_deco_materials:stainless_steel_corrosion_resistant_casing'))
+        .set('K', api.block('gt_deco_materials:titanium_alloy_protective_mechanical_block'))
+        .set('L', api.block('gt_deco_materials:reaction_safe_mixing_casing'))
+        .set('M', api.block('gt_deco_materials:stainless_steel_gearbox'))
+        .set('N', api.block('gt_deco_materials:robust_machine_casing'))
+        .set('O', api.block('gt_deco_materials:high_strength_support_spindle'))
+        .set('P', api.block('gt_deco_materials:shock_proof_cutting_casing'))
+        .set('Q', api.block('gt_deco_materials:laminated_glass'))
+        .set('R', api.block('gt_deco_materials:peek_wear_resistant_mechanical_housing'))
+        .controller('C')
+        .build()
+})

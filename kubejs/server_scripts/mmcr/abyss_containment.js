@@ -1,0 +1,15 @@
+// NAST-054: bulk containment casings for the abyss drill.
+MMCREvents.server(event => {
+    new MachineRecipeBuilderJS('mmcr:basic_stellar_containment')
+        .recipePool('treeoflight:advanced_materials')
+        .tickTime(20)
+        .parallelized(true)
+        .maxThreads(1)
+        .tagInput('c:storage_blocks/steel', 16)
+        .itemInput('enderio_evolution:stellar_alloy_ingot', 4)
+        .itemInput('mekanism:superheating_element', 4)
+        .itemInput('mekanism:ingot_osmium', 32)
+        .itemOutput('gt_deco_materials:stellar_containment_casing', 32)
+        .energyPerTick(10000000000)
+        .build()
+})

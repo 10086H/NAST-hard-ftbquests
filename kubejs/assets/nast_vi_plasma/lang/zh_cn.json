@@ -1,0 +1,5 @@
+{
+  "mmcr:nast_vi_plasma": "等离子熔炼炉",
+  "block.mmcr.nast_vi_plasma_controller": "等离子熔炼炉控制器",
+  "recipe_pool.mmcr.nast_vi_plasma": "等离子熔炼"
+}

@@ -1,0 +1,67 @@
+// NAST-057..061: polymer supply for the abyss drill.
+MMCREvents.server(event => {
+    const api = event.getAPI()
+
+    // 058. Use liquid Mek ethene, keeping the MI stream separate.
+    new MachineRecipeBuilderJS('flow_chemical_plant:drill_ethylene')
+        .recipePool('flow_chemical_plant')
+        .tickTime(20)
+        .parallelized(true)
+        .maxThreads(2147483647)
+        .fluidInput('mekanism:ethene', 1000)
+        .itemInput('mekanism:substrate', 10)
+        .fluidOutputs([api.fluidStack('modern_industrialization:ethylene', 1000)])
+        .energyPerTick(10000)
+        .build()
+
+    // 059. Reserve part of the MI ethylene for 057.
+    new MachineRecipeBuilderJS('flow_chemical_plant:drill_polyethylene')
+        .recipePool('flow_chemical_plant')
+        .tickTime(40)
+        .parallelized(true)
+        .maxThreads(2147483647)
+        .fluidInput('modern_industrialization:ethylene', 1000)
+        .fluidOutputs([api.fluidStack('modern_industrialization:polyethylene', 1000)])
+        .energyPerTick(50000)
+        .build()
+
+    // 060
+    new MachineRecipeBuilderJS('mmcr:drill_carbon_plate')
+        .recipePool('treeoflight:advanced_materials')
+        .tickTime(20)
+        .parallelized(true)
+        .maxThreads(1)
+        .itemInput('bigreactors:graphite_ingot', 8)
+        .fluidInput('modern_industrialization:polyethylene', 1000)
+        .itemOutput('modern_industrialization:carbon_plate', 8)
+        .energyPerTick(1000000)
+        .build()
+
+    // 057. Hydrofluoric acid goes into the chemical hatch.
+    new MachineRecipeBuilderJS('mmcr:drill_inert_casing')
+        .recipePool('treeoflight:advanced_materials')
+        .tickTime(40)
+        .parallelized(true)
+        .maxThreads(1)
+        .itemInput('mekanism:steel_casing', 4)
+        .itemInput('modern_industrialization:carbon_plate', 4)
+        .fluidInput('modern_industrialization:ethylene', 1000)
+        .chemicalInput('mekanism:hydrofluoric_acid', 1000)
+        .itemOutput('gt_deco_materials:inert_machine_casing', 4)
+        .energyPerTick(10000000)
+        .build()
+
+    // 061
+    new MachineRecipeBuilderJS('mmcr:drill_molecular_casing')
+        .recipePool('treeoflight:advanced_materials')
+        .tickTime(40)
+        .parallelized(true)
+        .maxThreads(1)
+        .itemInput('mekanism:steel_casing', 4)
+        .itemInput('modern_industrialization:carbon_plate', 4)
+        .itemInput('mekanism:elite_control_circuit', 1)
+        .itemInput('mekanism:alloy_atomic', 1)
+        .itemOutput('gt_deco_materials:molecular_casing', 4)
+        .energyPerTick(10000000)
+        .build()
+})

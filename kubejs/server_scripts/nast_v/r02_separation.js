@@ -1,0 +1,51 @@
+// R02 · A13 的浸出液按需分流，每批消耗 4,000 mB。
+MMCREvents.server(event => {
+    // A22 · 湿法冶金反应池 · 膜分离与结晶 → 无水氯化钕
+    new MachineRecipeBuilderJS('mmcr:nast_v/a22')
+        .recipePool('mmcr:nast_v_hydro')
+        .tickTime(80)
+        .parallelized(true)
+        .maxThreads(2147483647)
+        .fluidInput('kubejs:nast_rare_earth_leachate', 4000)
+        .itemInput('kubejs:nast_microporous_membrane', 1)
+        .itemOutput('kubejs:nast_neodymium_chloride', 4)
+        .energyPerTick(1000000)
+        .build()
+
+    // A23 · 精细化学反应器 · 分级沉淀与焙解 → 氧化钇
+    new MachineRecipeBuilderJS('mmcr:nast_v/a23')
+        .recipePool('mmcr:nast_v_chemistry')
+        .tickTime(80)
+        .parallelized(true)
+        .maxThreads(2147483647)
+        .fluidInput('kubejs:nast_rare_earth_leachate', 4000)
+        .fluidInput('modern_industrialization:sodium_hydroxide', 200)
+        .itemInput('gt_deco_materials:activated_carbon_filter_mesh', 1)
+        .itemOutput('kubejs:nast_yttrium_oxide', 8)
+        .energyPerTick(1000000)
+        .build()
+
+    // A24 · 电解精炼阵列 · 熔盐还原 → 钕粉
+    new MachineRecipeBuilderJS('mmcr:nast_v/a24')
+        .recipePool('mmcr:nast_v_electrolysis')
+        .tickTime(100)
+        .parallelized(true)
+        .maxThreads(2147483647)
+        .itemInput('kubejs:nast_neodymium_chloride', 4)
+        .itemInput('bigreactors:graphite_ingot', 1)
+        .itemOutput('modern_industrialization:neodymium_dust', 4)
+        .energyPerTick(1000000)
+        .build()
+
+    // A25 · 电解精炼阵列 · 熔盐还原 → 钇粉
+    new MachineRecipeBuilderJS('mmcr:nast_v/a25')
+        .recipePool('mmcr:nast_v_electrolysis')
+        .tickTime(100)
+        .parallelized(true)
+        .maxThreads(2147483647)
+        .itemInput('kubejs:nast_yttrium_oxide', 8)
+        .itemInput('bigreactors:graphite_ingot', 2)
+        .itemOutput('modern_industrialization:yttrium_dust', 8)
+        .energyPerTick(1000000)
+        .build()
+})

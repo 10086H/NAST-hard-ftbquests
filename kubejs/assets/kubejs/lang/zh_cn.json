@@ -1,0 +1,10 @@
+{
+    "item.kubejs.fake_creative_op_capacitor":"伪制创造模式能量源",
+    "recipe_pool.kubejs.electric_blast":"电力冶炼",
+    "level.kubejs.coil_tier":"线圈等级",
+    "fluid_type.kubejs.concentrated_data_corrosion_liquid": "浓缩数蚀液",
+    "fluid.kubejs.concentrated_data_corrosion_liquid": "浓缩数蚀液",
+    "block.kubejs.concentrated_data_corrosion_liquid": "浓缩数蚀液",
+    "fluid.kubejs.flowing_concentrated_data_corrosion_liquid": "浓缩数蚀液",
+    "item.kubejs.concentrated_data_corrosion_liquid_bucket": "浓缩数蚀液桶"
+}

@@ -1,0 +1,31 @@
+{
+  "values": {
+    "mekanism_extras:infinite_bin": {
+      "uu_amount": 100
+    },
+    "mekanism_extras:infinite_energy_cube": {
+      "uu_amount": 100
+    },
+    "mekanism_extras:infinite_fluid_tank": {
+      "uu_amount": 100
+    },
+    "mekanism_extras:infinite_chemical_tank": {
+      "uu_amount": 100
+    },
+    "mekanism_extras:infinite_induction_cell": {
+      "uu_amount": 100
+    },
+    "mekanism_extras:infinite_induction_provider": {
+      "uu_amount": 100
+    },
+    "ae2omnicells:creative_ae_cell_long": {
+      "uu_amount": 100
+    },
+    "ae2:creative_energy_cell": {
+      "uu_amount": 100
+    },
+    "compactmekanismmachines:compressed_wind_generator_x532480": {
+      "uu_amount": 100
+    }
+  }
+}

@@ -1,0 +1,30 @@
+ServerEvents.recipes(event => {
+event.remove({ output: 'angelring:diamond_ring' });
+event.remove({ output: 'angelring:angel_ring' });
+    event.shaped(Item.of('angelring:diamond_ring', 1), [
+        'AAA',
+        'A A',
+        'AAA'
+    ], {
+        A: 'minecraft:diamond',
+    });
+   event.shaped(Item.of('angelring:angel_ring', 1), [
+        'ABA',
+        'CDC',  
+        'ACA'
+    ], {
+        A: 'minecraft:feather',
+        B: 'minecraft:blaze_rod',
+        C: 'minecraft:gold_block',
+        D: 'angelring:diamond_ring'
+    });
+
+
+
+
+
+
+
+
+
+});

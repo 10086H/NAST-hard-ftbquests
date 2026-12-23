@@ -1,0 +1,10 @@
+{
+  "item.kubejs.nast_platinum_concentrate": "铂精矿",
+  "item.kubejs.nast_neodymium_chloride": "无水氯化钕",
+  "item.kubejs.nast_yttrium_oxide": "氧化钇",
+  "fluid_type.kubejs.nast_rare_earth_leachate": "稀土浸出液",
+  "fluid.kubejs.nast_rare_earth_leachate": "稀土浸出液",
+  "block.kubejs.nast_rare_earth_leachate": "稀土浸出液",
+  "fluid.kubejs.flowing_nast_rare_earth_leachate": "稀土浸出液",
+  "item.kubejs.nast_rare_earth_leachate_bucket": "稀土浸出液桶"
+}

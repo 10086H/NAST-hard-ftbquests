@@ -1,0 +1,11 @@
+MMCREvents.server(event => {
+    const api = event.getAPI()
+    const structure = event.createStructure("draconicmachine:convenient_draconic_machine")
+        .pattern("XXX", "AAA", "AAA", "XXX")
+        .pattern("XXX", "A A", "A A", "XXX")
+        .pattern("XCX", "AAA", "AAA", "XXX")
+        .set('X', api.anyOf(api.block('laboratoryblocks:laboratory_block'), api.anyOfItemPorts(), api.parallelControllers(), api.factoryController(), api.anyOfEnergyPorts(), api.anyOfUpgradeBus()))
+        .set('A', api.levelSlot('draconicmachine:fusion_tier'))
+        .controller('C')
+        .build()
+})

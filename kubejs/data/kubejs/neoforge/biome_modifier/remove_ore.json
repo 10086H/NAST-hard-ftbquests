@@ -1,0 +1,10 @@
+{
+    "type": "neoforge:remove_features",
+    "biomes": "#allthemodium:mining_features/mining_biomes",
+    "features": [
+        "alltheores:ore_ruby_placed",
+        "alltheores:ore_peridot_placed",
+        "alltheores:ore_sapphire_placed"
+    ],
+    "steps": "underground_ores"
+}

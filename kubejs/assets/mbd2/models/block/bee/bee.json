@@ -1,0 +1,12 @@
+{
+	"parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "mbd2:block/bee/side",
+    "up": "mbd2:block/bee/top",
+    "down": "mbd2:block/bee/bottom",
+    "north": "mbd2:block/bee/front",
+    "south": "mbd2:block/bee/side",
+    "east": "mbd2:block/bee/side",
+    "west": "mbd2:block/bee/side"
+  }
+}

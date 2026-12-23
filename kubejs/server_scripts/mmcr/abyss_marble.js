@@ -1,0 +1,23 @@
+// NAST-055 / 056: marble finishes for the abyss drill.
+MMCREvents.server(event => {
+    new MachineRecipeBuilderJS('mmcr:polished_marble')
+        .recipePool('treeoflight:advanced_materials')
+        .tickTime(20)
+        .parallelized(true)
+        .maxThreads(1)
+        .itemInput('minecraft:calcite', 32)
+        .itemInput('minecraft:quartz', 8)
+        .itemOutput('gt_deco_materials:polished_marble', 32)
+        .energyPerTick(1000000)
+        .build()
+
+    new MachineRecipeBuilderJS('mmcr:marble_tile')
+        .recipePool('treeoflight:advanced_materials')
+        .tickTime(10)
+        .parallelized(true)
+        .maxThreads(1)
+        .itemInput('gt_deco_materials:polished_marble', 8)
+        .itemOutput('gt_deco_materials:marble_tile', 8)
+        .energyPerTick(100000)
+        .build()
+})

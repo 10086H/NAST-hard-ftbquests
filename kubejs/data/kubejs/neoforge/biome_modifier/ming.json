@@ -1,0 +1,32 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#allthemodium:mining_features/mining_biomes",
+  "features": [
+    "kubejs:ore_fluorite_end",
+    "kubejs:ore_fluorite_nether",
+    "kubejs:ore_deepslate_inferium",
+    "kubejs:ore_stone_inferium",
+    "kubejs:ore_deepslate_prosperity",
+    "kubejs:ore_stone_prosperity",
+    "kubejs:ore_deepslate_uraninite",
+    "kubejs:ore_stone_uraninite",
+    "kubejs:ore_vibranium_nether",
+    "kubejs:ore_unobtainium_end",
+    "kubejs:ore_dimshard_overworld",
+    "kubejs:ore_overworld_draconium",
+    "kubejs:ore_deepslate_draconium",
+    "kubejs:ore_dimshard_nether",
+    "kubejs:ore_nether_draconium",
+    "kubejs:ore_dimshard_end",
+    "kubejs:ore_end_draconium",
+    "kubejs:ore_deepslate_naquadah",
+    "kubejs:ore_end_naquadah",
+    "kubejs:ore_nether_soulium",
+    "kubejs:ore_stone_certus",
+    "kubejs:ore_deepslate_certus",
+    "kubejs:ore_stone_sulfur",
+    "kubejs:ore_deepslate_sulfur",
+    "kubejs:ore_stone_allthemodium"
+  ],
+  "step": "underground_ores"
+}

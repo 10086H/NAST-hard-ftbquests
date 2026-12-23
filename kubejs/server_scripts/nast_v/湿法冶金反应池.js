@@ -1,0 +1,42 @@
+MMCREvents.server(event => {
+    const api = event.getAPI()
+    const structure = event.createStructure("mmcr:nast_v_hydro")
+        .pattern("AAAAAAAAAAAA", "XXXXXX  XXXX", "XXXXXX   BBB", "XXXXXX    D ", "EFEX X    G ", "EFEX X    D ", "EFEX X    D ", "EFEX X    D ", "DDDX X    G ", "DDDG G    D ", "   GXG      ", "            ", "            ")
+        .pattern("AAAAAAAAAAAA", "XXXXXX  XXXX", "XXXXXX   BBB", "XXXXHX   DDD", "EFEXHX   GGG", "EFEXHX   DDD", "EFEXHX   DDD", "EFEXHX   DDD", "DIDXHX   GGG", "DIDGHG   DDD", "   GXG      ", "            ", "            ")
+        .pattern("AAAAAAAAAAAA", "XXXXXX  XXXX", "XXXXXX   BBB", "XXXXXX  DDDD", "EFEX X  GGGG", "EFEX X  DDDD", "EFEE E  DDDD", "FFFE E  DDDD", "DIDE E  GGGG", "D DEXE  DDDD", "   GXG    J ", "            ", "            ")
+        .pattern("AAAAAAAAAAAA", "  KKKKK XXXX", "  BBBBB  BBB", "  BBBBB  DDD", "  BBBBB  GGG", "  DDDDD  DBD", "FFF      DBD", "DIDE E   DBD", "DIDE E   GGG", "   EXE   DDD", "   GXG    J ", "            ", "            ")
+        .pattern(" AAAAAAAAAAA", " XKKKKKXXXXX", " XBLLLBX BBB", " XBLLLBX  D ", " XBLLLBX  G ", " DD   DD  M ", "FFF       M ", "DID       M ", "   E E    G ", "   EXE    D ", "   GXG    J ", "            ", "            ")
+        .pattern("AAAAAAAAAAAA", "XKKKKKKKXXXX", "XBLLLLLBKKKK", "XBLLHHLBBBBB", "XBLLHHLBBBBB", "DD     DD   ", "FFF   J     ", "DID   JJ    ", "       J    ", "   EXE J    ", "   GXG JJJJ ", "            ", "            ")
+        .pattern("AAAAAAAAAAAA", "KKKKKKKKXXXX", "MLLLLLLLKKKK", "MLHLHLLLNLLB", "MLHLHLLLNLLB", "D       N   ", "            ", "            ", "            ", "   EXE      ", "   HHH      ", "    H       ", "    O       ")
+        .pattern("AAAAAAAAAAAA", "KKKKKKKKXXXX", "MLLLLLLLKKKK", "MLHHPHHLNLLM", "MLHHPHHLNLLM", "D   P   N   ", "    P       ", "    P       ", "    P       ", "   EPE      ", "   HHH      ", "   HHH      ", "   OOO      ")
+        .pattern("AAAAAAAAAAAA", "KKKKKKKKXXXX", "MLLLLLLLKKKK", "MLLLHLHLNLLM", "MLLLHLHLNLLM", "D       N   ", "            ", "            ", "            ", "   GGG      ", "   GGG      ", "    H       ", "    O       ")
+        .pattern("AAAAAAAAAAAA", "XKKKKKKKXXXX", "XBLLLLLBKKKK", "XBLHHLLBDLLM", "XBLHHLLBDLLM", "DD     DD   ", "            ", "            ", "            ", "            ", "            ", "            ", "            ")
+        .pattern(" AAAAAAAAAAA", " XKKKKKXXXXX", " XBLLLBXKQQK", " XBLLLBXDLLD", " XBLLLBXDLLD", " DD   DD    ", "            ", "            ", "            ", "            ", "            ", "            ", "            ")
+        .pattern("  AACAA AAAA", "  HKKKH XQQX", "  HRRRH KQQK", "  HRRRH DRRD", "  HRRRH DRRD", "  DDDDD     ", "            ", "            ", "            ", "            ", "            ", "            ", "            ")
+        .set('X', api.block('gt_deco_materials:load_bearing_structural_steel_casing'))
+        .set('A', api.anyOf(
+            api.block('gt_deco_materials:high_strength_concrete'),
+            api.anyOfItemPorts(),
+            api.anyOfFluidPorts(),
+            api.anyOfEnergyInput(),
+            api.parallelControllers(),
+            api.factoryController()))
+        .set('B', api.block('gt_deco_materials:watertight_casing'))
+        .set('D', api.block('gt_deco_materials:stainless_steel_corrosion_resistant_casing'))
+        .set('E', api.block('gt_deco_materials:aluminum_alloy_7050_support_casing'))
+        .set('F', api.block('gt_deco_materials:peek_wear_resistant_mechanical_housing'))
+        .set('G', api.block('gt_deco_materials:abs_orange_casing'))
+        .set('H', api.block('gt_deco_materials:reaction_safe_mixing_casing'))
+        .set('I', api.block('minecraft:copper_ore'))
+        .set('J', api.block('gt_deco_materials:chemical_corrosion_resistant_pipe_casing'))
+        .set('K', api.block('gt_deco_materials:inert_machine_casing'))
+        .set('L', api.state('minecraft:water[level=0]'))
+        .set('M', api.block('gt_deco_materials:chemical_grade_glass'))
+        .set('N', api.block('gt_deco_materials:filter_casing'))
+        .set('O', api.block('gt_deco_materials:tungstensteel_gearbox'))
+        .set('P', api.block('gt_deco_materials:high_strength_support_spindle'))
+        .set('Q', api.block('gt_deco_materials:ptfe_pipe_casing'))
+        .set('R', api.block('gt_deco_materials:laminated_glass'))
+        .controller('C')
+        .build()
+})

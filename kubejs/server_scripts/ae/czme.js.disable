@@ -1,0 +1,16 @@
+ ServerEvents.recipes(event => {    
+event.recipes.draconicevolution.fusion_crafting(
+    'cell4:infinity_tag_cell[custom_data={cell4name:"无限矿石元件",cell4tag:["c:ores"]}]',// 输入物品
+[
+      'jdte:creative_upgrade', 'jdte:creative_upgrade', 'jdte:creative_upgrade', 'jdte:creative_upgrade',
+      'mekanism_extras:upgrade_creative','mekanism_extras:upgrade_creative','mekanism_extras:upgrade_creative','mekanism_extras:upgrade_creative',
+      'draconicevolution:creative_op_capacitor','draconicevolution:creative_op_capacitor','draconicevolution:creative_op_capacitor','draconicevolution:creative_op_capacitor',
+      'draconicevolution:creative_op_capacitor','draconicevolution:creative_op_capacitor','draconicevolution:creative_op_capacitor','draconicevolution:creative_op_capacitor',
+      'mekanism_extras:upgrade_creative','mekanism_extras:upgrade_creative','mekanism_extras:upgrade_creative','mekanism_extras:upgrade_creative',
+       'jdte:creative_upgrade', 'jdte:creative_upgrade', 'jdte:creative_upgrade', 'jdte:creative_upgrade',
+    ], 
+    'ae2:creative_storage_cell', // 结果物品堆
+    "chaotic", // 等级可以是 (draconium, wyvern, draconic, chaotic)
+    2000000000, // 能量
+  );
+});

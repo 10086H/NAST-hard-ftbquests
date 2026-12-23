@@ -1,0 +1,17 @@
+{
+    "block.mbd2.bee_craft": "蜜蜂合成仓",
+    "recipe_type.mbd2.bee_craft": "蜜蜂合成仓",
+    "block.mbd2.hxhx": "恒星回旋气液转换机",
+    "recipe_type.mbd2.hxhx": "恒星回旋气液转换机",
+    "recipe_type.mbd2.hxzz": "恒星中子反应室",
+    "block.mbd2.hxzz": "恒星中子反应室",
+    "block.mbd2.ther_kz": "恒星热力控制器",
+    "recipe_type.mbd2.ther_kz": "恒星热力蒸馏",
+    "block.mbd2.ther_in": "恒星热力输入端口",
+    "block.mbd2.ther_ou": "恒星热力输出端口",
+    "block.mbd2.sun_in": "恒星燃料输入端口",
+    "block.mbd2.sun_guiy": "恒星硅岩控制器输出端口",
+    "recipe_type.mbd2.sun_guiy": "恒星硅岩反应室",
+    "block.mbd2.bedrock_producer":"基岩制造器",
+    "recipe_type.mbd2.bedrcok_production":"基岩制造"
+}

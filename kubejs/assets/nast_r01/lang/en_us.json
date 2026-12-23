@@ -1,0 +1,13 @@
+{
+  "item.kubejs.nast_titanium_concentrate": "Titanium Concentrate",
+  "item.kubejs.nast_titanium_dioxide": "High-Purity Titanium Dioxide",
+  "item.kubejs.nast_titanium_sponge": "Titanium Sponge",
+  "item.kubejs.nast_tungsten_concentrate": "Tungsten Concentrate",
+  "item.kubejs.nast_tungsten_trioxide": "Tungsten Trioxide",
+  "item.kubejs.nast_green_tungsten_compact": "Green Tungsten Compact",
+  "block.mmcr.electric_blast_furnance_controller": "Electric Blast Furnace Controller",
+  "level.kubejs.cupronickel_coil": "Cupronickel Coil",
+  "machine.kubejs.electric_blast_furnance": "Electric Blast Furnace",
+  "recipe_pool.kubejs.electric_blast": "Electric Smelting",
+  "level.kubejs.coil_tier": "Coil Tier"
+}
