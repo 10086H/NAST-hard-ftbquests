@@ -1,0 +1,152 @@
+{
+	id: "70FBDB872A3B9CA8"
+	loot_crate: {
+		color: 16777215
+		drops: {
+			boss: 0
+			monster: 0
+			passive: 0
+		}
+		string_id: "_"
+	}
+	loot_size: 10
+	order_index: 5
+	rewards: [
+		{
+			count: 640
+			id: "094A1FFD74C7B981"
+			item: {
+				count: 1
+				id: "minecraft:white_concrete"
+			}
+		}
+		{
+			count: 640
+			id: "709CBE4CD1CECCAD"
+			item: {
+				count: 1
+				id: "minecraft:light_gray_concrete"
+			}
+		}
+		{
+			count: 640
+			id: "4B8925673628BE6C"
+			item: {
+				count: 1
+				id: "minecraft:gray_concrete"
+			}
+		}
+		{
+			count: 640
+			id: "0F85DF870257884F"
+			item: {
+				count: 1
+				id: "minecraft:black_concrete"
+			}
+		}
+		{
+			count: 640
+			id: "5D5D08535DD0BE7D"
+			item: {
+				count: 1
+				id: "minecraft:brown_concrete"
+			}
+		}
+		{
+			count: 640
+			id: "5CB306374FE0D5FB"
+			item: {
+				count: 1
+				id: "minecraft:red_concrete"
+			}
+		}
+		{
+			count: 640
+			id: "377BF982011D157F"
+			item: {
+				count: 1
+				id: "minecraft:orange_concrete"
+			}
+		}
+		{
+			count: 640
+			id: "6E9449C9D30A9D15"
+			item: {
+				count: 1
+				id: "minecraft:yellow_concrete"
+			}
+		}
+		{
+			count: 640
+			id: "427ED33699CBF93E"
+			item: {
+				count: 1
+				id: "minecraft:lime_concrete"
+			}
+		}
+		{
+			count: 640
+			id: "4F77EEF20F6C7652"
+			item: {
+				count: 1
+				id: "minecraft:green_concrete"
+			}
+		}
+		{
+			count: 640
+			id: "6C98B96079B63CA9"
+			item: {
+				count: 1
+				id: "minecraft:cyan_concrete"
+			}
+		}
+		{
+			count: 640
+			id: "4783AC82BCF1771F"
+			item: {
+				count: 1
+				id: "minecraft:light_blue_concrete"
+			}
+		}
+		{
+			count: 640
+			id: "2795DDE010A6C27B"
+			item: {
+				count: 1
+				id: "minecraft:light_blue_concrete"
+			}
+		}
+		{
+			count: 640
+			id: "71668C0847F40605"
+			item: {
+				count: 1
+				id: "minecraft:blue_concrete"
+			}
+		}
+		{
+			count: 640
+			id: "35612A32E72952B3"
+			item: {
+				count: 1
+				id: "minecraft:purple_concrete"
+			}
+		}
+		{
+			count: 640
+			id: "1C71BC12459A37B4"
+			item: {
+				count: 1
+				id: "minecraft:magenta_concrete"
+			}
+		}
+		{
+			count: 640
+			id: "24172BA8BFD22E39"
+			item: {
+				count: 1
+				id: "minecraft:pink_concrete"
+			}
+		}
+	]
+}

@@ -1,0 +1,637 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "2cf4ca3741709c77"
+	group: "43AE318F3A0FBFA1"
+	icon: {
+		components: {
+			"ftbquests:icon": "sophisticatedstorage:block/spruce_barrel_top"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "2CF4CA3741709C77"
+	images: [{
+		click_action: "none:"
+		height: 100.0d
+		id: "096E4499EE52D53F"
+		image: "ftbquests:textures/picture/beij.png"
+		quest_enhance_exclude_from_box_selection: 0b
+		rotation: 0.0d
+		width: 100.0d
+		x: -5.5d
+		y: 2.0d
+	}]
+	order_index: 2
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			id: "60948988A9423A53"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 2
+				id: "61B504EBDF01FF56"
+				item: {
+					count: 1
+					id: "minecraft:leather"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "3F03AD2FF7E38BC2"
+				item: { count: 1, id: "sophisticatedbackpacks:backpack" }
+				type: "item"
+			}]
+			x: -11.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["60948988A9423A53"]
+			id: "5B2C14D384A4768E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "5E801B20A077980A"
+				item: {
+					count: 1
+					id: "minecraft:leather"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "5AF4D529A2A874A8"
+				item: { count: 1, id: "sophisticatedbackpacks:copper_backpack" }
+				type: "item"
+			}]
+			x: -10.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["5B2C14D384A4768E"]
+			id: "03B7EA356E42932C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 5
+				id: "08D0CDFF6299DCCA"
+				item: {
+					count: 1
+					id: "minecraft:leather"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6527E7A7AA007A82"
+				item: { count: 1, id: "sophisticatedbackpacks:iron_backpack" }
+				type: "item"
+			}]
+			x: -9.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["03B7EA356E42932C"]
+			id: "620FF5F7EB40FD10"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 6
+				id: "1C4F181D01413F07"
+				item: {
+					count: 1
+					id: "minecraft:leather"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "7D7452BB8FD883DE"
+				item: { count: 1, id: "sophisticatedbackpacks:gold_backpack" }
+				type: "item"
+			}]
+			x: -8.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["620FF5F7EB40FD10"]
+			id: "485F9478EA8AAA9F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 8
+				id: "185A540795AEC290"
+				item: {
+					count: 1
+					id: "minecraft:leather"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "1460AADE84405FB4"
+				item: { count: 1, id: "sophisticatedbackpacks:diamond_backpack" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["485F9478EA8AAA9F"]
+			id: "09B73393373D0BE7"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1B30BEC17A7B216B"
+				type: "random"
+			}]
+			tasks: [{
+				id: "13E8F5E80EFF887A"
+				item: { count: 1, id: "sophisticatedbackpacks:netherite_backpack" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: 2.0d
+		}
+		{
+			id: "200BE4A1BC757EAE"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "18171FAF87C36578"
+				item: {
+					count: 1
+					id: "minecraft:leather"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "505EF275C8771867"
+				item: { count: 1, id: "sophisticatedbackpacks:upgrade_base" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: 0.5d
+		}
+		{
+			id: "05A0F336D36AA815"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 8
+				id: "6EDFEB87F94B51C4"
+				item: {
+					count: 1
+					id: "minecraft:oak_log"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "42C7E6A1C8682E31"
+				item: { components: { "sophisticatedstorage:wood_type": "oak" }, count: 1, id: "sophisticatedstorage:chest" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 3.0d
+		}
+		{
+			id: "6D624BE50A30007E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 8
+				id: "39BEDB519AA32EE1"
+				item: {
+					count: 1
+					id: "minecraft:oak_log"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "1D61450EC8F746AE"
+				item: { components: { "sophisticatedstorage:wood_type": "oak" }, count: 1, id: "sophisticatedstorage:barrel" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["6D624BE50A30007E"]
+			id: "28EF03F6868FD438"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 2
+				id: "08138478C2A11347"
+				item: {
+					count: 1
+					id: "minecraft:copper_ingot"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "624A268FAF1DBF55"
+				item: { components: { "sophisticatedstorage:wood_type": "oak" }, count: 1, id: "sophisticatedstorage:copper_barrel" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["28EF03F6868FD438"]
+			id: "5ECDB3C278B994B7"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "1E1610D111C12D0F"
+				item: {
+					count: 1
+					id: "minecraft:iron_ingot"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "0B0D0F5D55783757"
+				item: { components: { "sophisticatedstorage:wood_type": "oak" }, count: 1, id: "sophisticatedstorage:iron_barrel" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5ECDB3C278B994B7"]
+			id: "24AAF85C932F8AD7"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3553F4323673DF3E"
+				type: "random"
+			}]
+			tasks: [{
+				id: "692FC29299A71B14"
+				item: { components: { "sophisticatedstorage:wood_type": "oak" }, count: 1, id: "sophisticatedstorage:gold_barrel" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["24AAF85C932F8AD7"]
+			id: "397EED50AF15E5E6"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "31159DEA5E59EAC6"
+				type: "random"
+			}]
+			tasks: [{
+				id: "02111BBDAD040531"
+				item: { components: { "sophisticatedstorage:wood_type": "oak" }, count: 1, id: "sophisticatedstorage:diamond_barrel" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["397EED50AF15E5E6"]
+			id: "0A8054E4ED23B061"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7F73ED6A096C2976"
+				type: "random"
+			}]
+			tasks: [{
+				id: "66FA21CD12D0258B"
+				item: { components: { "sophisticatedstorage:wood_type": "oak" }, count: 1, id: "sophisticatedstorage:netherite_barrel" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["05A0F336D36AA815"]
+			id: "79F5AA62E02CF7F7"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 2
+				id: "31EAA00E476EB748"
+				item: {
+					count: 1
+					id: "minecraft:copper_ingot"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "7C8ED09AD3516F5F"
+				item: { components: { "sophisticatedstorage:wood_type": "oak" }, count: 1, id: "sophisticatedstorage:copper_chest" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["79F5AA62E02CF7F7"]
+			id: "190573C517FE2070"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "166C5C372D4F5635"
+				item: {
+					count: 1
+					id: "minecraft:iron_ingot"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "576408FEE7BAC6A7"
+				item: { components: { "sophisticatedstorage:wood_type": "oak" }, count: 1, id: "sophisticatedstorage:iron_chest" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["190573C517FE2070"]
+			id: "7DF35A8B5134D684"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "21EC85A17F4FBF34"
+				type: "random"
+			}]
+			tasks: [{
+				id: "77A8A2D1EBFF7217"
+				item: { components: { "sophisticatedstorage:wood_type": "oak" }, count: 1, id: "sophisticatedstorage:gold_chest" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7DF35A8B5134D684"]
+			id: "6A450504F4430E9C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "646538E0D48B59A9"
+				type: "random"
+			}]
+			tasks: [{
+				id: "258A70CEE2AB5CCE"
+				item: { components: { "sophisticatedstorage:wood_type": "oak" }, count: 1, id: "sophisticatedstorage:diamond_chest" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["6A450504F4430E9C"]
+			id: "3675E969A6E30E23"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2DA533D6A0988CD9"
+				type: "random"
+			}]
+			tasks: [{
+				id: "293197F6E6FFBDCB"
+				item: { components: { "sophisticatedstorage:wood_type": "oak" }, count: 1, id: "sophisticatedstorage:netherite_chest" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			id: "5A064F568E0D36BC"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 32
+				id: "261A2E2EDFA9C27F"
+				item: {
+					count: 1
+					id: "minecraft:oak_planks"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "14763826607BD6F4"
+				item: { count: 1, id: "sophisticatedstorage:controller" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["5A064F568E0D36BC"]
+			id: "136692253737D9F1"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 32
+				id: "27F5B807F49792D9"
+				item: {
+					count: 1
+					id: "minecraft:oak_planks"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "61AA9BCAF39C3EF6"
+				item: { count: 1, id: "sophisticatedstorage:storage_tool" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["5A064F568E0D36BC"]
+			id: "3FA02F3146205BB0"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 32
+				id: "49FBB020B4086CD3"
+				item: {
+					count: 1
+					id: "minecraft:oak_planks"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "396800309A0F75B3"
+				item: { count: 1, id: "sophisticatedstorage:storage_link" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["5A064F568E0D36BC"]
+			id: "58732A4A69323829"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 32
+				id: "3EC728D488FF08AD"
+				item: {
+					count: 1
+					id: "minecraft:oak_planks"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "79F3E0ED598BEC12"
+				item: { count: 1, id: "sophisticatedstorage:storage_io" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["5A064F568E0D36BC"]
+			id: "0859761753E73070"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 32
+				id: "7C8B76B395C99951"
+				item: {
+					count: 1
+					id: "minecraft:oak_planks"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "4060BC10A68A25C7"
+				item: { count: 1, id: "sophisticatedstorage:storage_input" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["5A064F568E0D36BC"]
+			id: "1323182082CCAF12"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 32
+				id: "5AD1F398002A41A8"
+				item: {
+					count: 1
+					id: "minecraft:oak_planks"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "4FB19536BC74937E"
+				item: { count: 1, id: "sophisticatedstorage:storage_output" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			id: "7F87EB490E1CBC17"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 8
+				id: "49527C62D94106EB"
+				item: {
+					count: 1
+					id: "minecraft:oak_planks"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "23F47B3FDD47F583"
+				item: { count: 1, id: "sophisticatedstorage:upgrade_base" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			id: "3A9288C5685D68D3"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "21BD38BAC58F7DBF"
+				type: "random"
+			}]
+			tasks: [{
+				id: "7A9D6B36B2E1723C"
+				item: { count: 1, id: "functionalstorage:oak_1" }
+				type: "item"
+			}]
+			x: -11.5d
+			y: 3.5d
+		}
+		{
+			id: "7F368AA7496F2A5E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "24051CE8BC42D789"
+				type: "random"
+			}]
+			tasks: [{
+				id: "379070887B694AE6"
+				item: { count: 1, id: "functionalstorage:fluid_1" }
+				type: "item"
+			}]
+			x: -10.5d
+			y: 3.5d
+		}
+		{
+			id: "63630159F251FC9C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3DB3D0C18094C3C7"
+				type: "random"
+			}]
+			tasks: [{
+				id: "4F0AC96DE4CF5313"
+				item: { count: 1, id: "functionalstorage:compacting_drawer" }
+				type: "item"
+			}]
+			x: -9.5d
+			y: 3.5d
+		}
+		{
+			id: "32CBD1E2C5FC561E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "08B56B6B03AB1EE6"
+				type: "random"
+			}]
+			tasks: [{
+				id: "2CE776E0B6359589"
+				item: { count: 1, id: "functionalstorage:storage_controller" }
+				type: "item"
+			}]
+			x: -8.5d
+			y: 3.5d
+		}
+		{
+			id: "30BA88BD215E81E7"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6D4E52E4725D6018"
+				type: "random"
+			}]
+			tasks: [{
+				id: "4C032D62DCC185D2"
+				item: { count: 1, id: "functionalstorage:linking_tool" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: 3.5d
+		}
+		{
+			id: "577534AA00B3675D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "669CE096B9A641B7"
+				type: "random"
+			}]
+			tasks: [{
+				id: "26D3232BC5A99FBD"
+				item: { count: 1, id: "functionalstorage:configuration_tool" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: 3.5d
+		}
+	]
+}

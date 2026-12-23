@@ -1,0 +1,478 @@
+{
+	autofocus_id: "159C987EEC48966D"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "2ee8d1c2db1e4952"
+	group: "42A028A30195363C"
+	icon: {
+		id: "minecraft:oak_log"
+	}
+	id: "2EE8D1C2DB1E4952"
+	images: [ ]
+	order_index: 0
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			id: "159C987EEC48966D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 64
+				id: "116E7286C8C0F815"
+				item: {
+					count: 1
+					id: "minecraft:oak_log"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "1365F8654C98EEA1"
+				item: { count: 1, id: "minecraft:crafting_table" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: 0.5d
+		}
+		{
+			id: "30E1CE3268D6F37C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 64
+					id: "0C900EDA7C2B5DB3"
+					item: {
+						count: 1
+						id: "minecraft:stone"
+					}
+					type: "item"
+				}
+				{
+					count: 64
+					id: "7D95231E7B2DED09"
+					item: {
+						count: 1
+						id: "minecraft:smooth_stone"
+					}
+					type: "item"
+				}
+				{
+					count: 64
+					id: "0A4103136FF1F09A"
+					item: {
+						count: 1
+						id: "minecraft:blackstone"
+					}
+					type: "item"
+				}
+				{
+					count: 64
+					id: "29A914E3AC603EEB"
+					item: {
+						count: 1
+						id: "minecraft:deepslate"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "6C1C35F509C9B41B"
+				item: { count: 1, id: "minecraft:cobblestone" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["78D522BE01F52B92"]
+			id: "106F8B2697946962"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "269E4F384AC31781"
+				item: {
+					components: {
+						"minecraft:enchantments": {
+							levels: {
+								"minecraft:efficiency": 5
+								"minecraft:fortune": 3
+								"minecraft:sharpness": 5
+								"minecraft:unbreaking": 10
+							}
+						}
+					}
+					count: 1
+					id: "mekanismtools:refined_obsidian_paxel"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "3A52746FE8FAC2E1"
+				item: { count: 1, id: "minecraft:diamond" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 0.5d
+		}
+		{
+			id: "1B2FA5540BB98939"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7113E5122261C808"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				dimension: "minecraft:the_nether"
+				id: "6818D144243B0D39"
+				type: "dimension"
+			}]
+			x: 2.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["1B2FA5540BB98939"]
+			id: "3D89B99CBB0A6528"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "6B45767C916A8B6C"
+				item: {
+					count: 1
+					id: "minecraft:blaze_powder"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "2806B6D0D9B110BB"
+				item: { count: 1, id: "minecraft:blaze_rod" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["09035AFFA6860370"]
+			id: "63D3F23E2ED349D3"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 64
+					id: "3E39AEC7428B28B8"
+					item: {
+						count: 1
+						id: "minecraft:ender_pearl"
+					}
+					type: "item"
+				}
+				{
+					count: 64
+					id: "17B1236FBBE671D0"
+					item: {
+						count: 1
+						id: "minecraft:dragon_breath"
+					}
+					type: "item"
+				}
+				{
+					id: "7830CC1CD988BF5E"
+					item: {
+						count: 1
+						id: "minecraft:dragon_head"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "minecraft:ender_dragon"
+				id: "087EC43162DB85DA"
+				type: "kill"
+				value: 1L
+			}]
+			x: 4.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["63D3F23E2ED349D3"]
+			id: "3A6E27949F6D1659"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "07D38FF9AE0CC029"
+				item: {
+					count: 1
+					id: "minecraft:phantom_membrane"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "2D6C3974D70DE595"
+				item: { count: 1, id: "minecraft:elytra" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["63D3F23E2ED349D3"]
+			id: "1A8EF28AC86AA983"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 64
+					id: "751DED342030ACC1"
+					item: {
+						count: 1
+						id: "minecraft:dragon_breath"
+					}
+					type: "item"
+				}
+				{
+					id: "01280328C173B4E0"
+					item: {
+						count: 1
+						id: "minecraft:ghast_tear"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "1EBE5EF1F136E91F"
+				item: { count: 1, id: "minecraft:end_crystal" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["1B2FA5540BB98939"]
+			id: "24B35022EFE32E46"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3FE527A1EFA03D0E"
+				type: "random"
+			}]
+			tasks: [
+				{
+					count: 4L
+					id: "233B82E516F001C7"
+					item: { count: 1, id: "minecraft:soul_sand" }
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "21090A264142CB4E"
+					item: { count: 1, id: "minecraft:wither_skeleton_skull" }
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["24B35022EFE32E46"]
+			id: "7138435D12DA8874"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7E858218BD69223A"
+				item: {
+					components: {
+						"minecraft:custom_data": {
+							wand_options: { }
+						}
+					}
+					count: 1
+					id: "constructionwand:infinity_wand"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "5E50968E6FF8A1FE"
+				item: { count: 1, id: "minecraft:nether_star" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["59D4172AB4C9AEED"]
+			id: "78D522BE01F52B92"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "1B83141941B90C01"
+					item: {
+						components: {
+							"minecraft:unbreakable": { }
+						}
+						count: 1
+						id: "mekanismtools:steel_helmet"
+					}
+					type: "item"
+				}
+				{
+					id: "6CB8BD8A4B5285B2"
+					item: {
+						components: {
+							"minecraft:unbreakable": { }
+						}
+						count: 1
+						id: "mekanismtools:steel_chestplate"
+					}
+					type: "item"
+				}
+				{
+					id: "3F13B93B2AA59D12"
+					item: {
+						components: {
+							"minecraft:unbreakable": { }
+						}
+						count: 1
+						id: "mekanismtools:steel_leggings"
+					}
+					type: "item"
+				}
+				{
+					id: "08BE28641B542336"
+					item: {
+						components: {
+							"minecraft:unbreakable": { }
+						}
+						count: 1
+						id: "mekanismtools:steel_boots"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "430112DEF09BB023"
+				item: { count: 1, id: "minecraft:raw_iron" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 0.5d
+		}
+		{
+			can_repeat: true
+			dependencies: ["30E1CE3268D6F37C"]
+			id: "6F0ED4277E18CDDE"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "18203DC7CC3EFBC3"
+				table_id: 367453184727928737L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 5L
+				id: "1143C7DABE27D090"
+				item: { count: 1, id: "minecraft:furnace" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["106F8B2697946962"]
+			id: "63A45F2D0C0E9093"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "783FF8BD917B728E"
+				item: {
+					count: 1
+					id: "minecraft:brush"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "2AEB057BB3AA9D37"
+				structure: "minecraft:ancient_city"
+				type: "structure"
+			}]
+			x: 0.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["3D89B99CBB0A6528"]
+			id: "68ADC143F348867A"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "3B9BDEA8AE78D4E2"
+				item: { components: { "ftbquests:missing_item": "angelring:angel_ring" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["6E514D13AF4A1889"]
+			id: "57D3FC8C033062E6"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "6C9C2746B39B8D93"
+				item: {
+					count: 1
+					id: "minecraft:ender_pearl"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "4B5D77428D8C2B72"
+				item: { count: 1, id: "allthemodium:teleport_pad" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 0.5d
+		}
+		{
+			dependencies: [
+				"106F8B2697946962"
+				"63A45F2D0C0E9093"
+			]
+			id: "6E514D13AF4A1889"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0883261683A158E1"
+				item: { count: 1, id: "allthemodium:allthemodium_ingot" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 0.5d
+		}
+		{
+			id: "09035AFFA6860370"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				dimension: "minecraft:the_end"
+				id: "6B713C10EBBBDD0B"
+				type: "dimension"
+			}]
+			x: 2.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["159C987EEC48966D"]
+			id: "59D4172AB4C9AEED"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "5CD0011B1CD98D8A"
+				type: "checkmark"
+			}]
+			x: -6.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["63A45F2D0C0E9093"]
+			id: "5B4FCB022EFB98D1"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "79179B8C6946DBF8"
+				item: { count: 1, id: "allthemodium:allthemodium_upgrade_smithing_template" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 4.0d
+		}
+	]
+}

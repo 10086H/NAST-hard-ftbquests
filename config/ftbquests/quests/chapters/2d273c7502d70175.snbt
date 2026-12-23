@@ -1,0 +1,214 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "2d273c7502d70175"
+	group: "43AE318F3A0FBFA1"
+	icon: {
+		components: {
+			"ftbquests:icon": "quarryplus:block/adv_quarry_front"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "2D273C7502D70175"
+	images: [{
+		click_action: "none:"
+		height: 100.0d
+		id: "567AA4CB7C9D1A8C"
+		image: "ftbquests:textures/picture/beij.png"
+		quest_enhance_exclude_from_box_selection: 0b
+		rotation: 0.0d
+		width: 100.0d
+		x: 2.5d
+		y: 1.0d
+	}]
+	order_index: 1
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			id: "6BBA86B7673895DA"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "08BB6D9E7424DA7A"
+				type: "random"
+			}]
+			tasks: [{
+				id: "53CAAA67A87B5C23"
+				item: { count: 1, id: "quarryplus:marker" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["6BBA86B7673895DA"]
+			id: "1F67AEFF02597D41"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "36E8464B758FB87C"
+				type: "random"
+			}]
+			tasks: [{
+				id: "55354268EE462B2E"
+				item: { count: 1, id: "quarryplus:quarry" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["6BBA86B7673895DA"]
+			id: "65AF914C0D6DEA68"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "164FF63B1D64B1AF"
+				type: "random"
+			}]
+			tasks: [{
+				id: "7C42252765C6C810"
+				item: { count: 1, id: "quarryplus:flexible_marker" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6BBA86B7673895DA"]
+			id: "4945FEC90A19258E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1AC5349140E46D9B"
+				type: "random"
+			}]
+			tasks: [{
+				id: "29E809029E28B40E"
+				item: { count: 1, id: "quarryplus:chunk_marker" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1F67AEFF02597D41"]
+			id: "0154E8DC7C6F5B9A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "0D3968398D3D7944"
+				item: {
+					count: 1
+					id: "minecraft:nether_star"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "5D778F1AF563AE59"
+				item: { count: 1, id: "quarryplus:adv_quarry" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"4E62555FF3BBB64F"
+				"4290EE8B550F398A"
+			]
+			id: "58F33772D28A275B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "3C5B8668697412E0"
+				item: {
+					count: 1
+					id: "minecraft:ender_pearl"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "3D6A1CEA1F36F16B"
+				item: { count: 1, id: "rftoolsbuilder:builder" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 1.0d
+		}
+		{
+			id: "4E62555FF3BBB64F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 2
+				id: "225A5504635E988C"
+				item: {
+					count: 1
+					id: "minecraft:black_dye"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "5979AF6E5EF1A7A2"
+				item: { count: 1, id: "rftoolsbase:filter_module" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 1.0d
+		}
+		{
+			id: "4290EE8B550F398A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "06CDF6047B0023C7"
+				type: "random"
+			}]
+			tasks: [{
+				id: "5E799D9EDBDC348B"
+				item: { count: 1, id: "rftoolsbuilder:shape_card_quarry" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["4290EE8B550F398A"]
+			id: "5160065409D77222"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "106362C47AEDC88E"
+				type: "random"
+			}]
+			tasks: [{
+				id: "3FF97D89631F7633"
+				item: { count: 1, id: "rftoolsbuilder:shape_card_quarry_fortune" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["4290EE8B550F398A"]
+			id: "15F5113CF19F5538"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "2C806F2EFC3674AC"
+				item: {
+					count: 1
+					id: "minecraft:diamond"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "0EE8AEA1B6899DA2"
+				item: { count: 1, id: "rftoolsbuilder:shape_card_quarry_silk" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: 2.0d
+		}
+	]
+}

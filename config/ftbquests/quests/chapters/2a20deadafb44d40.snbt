@@ -1,0 +1,1402 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "2a20deadafb44d40"
+	group: "4A2D5939B63E9A0F"
+	icon: {
+		components: {
+			"ftbquests:icon": "mekanism_extras:item/infinite_control_circuit"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "2A20DEADAFB44D40"
+	images: [{
+		click_action: "none:"
+		height: 100.0d
+		id: "2ECEB32C824A2C5A"
+		image: "ftbquests:textures/picture/beij.png"
+		quest_enhance_exclude_from_box_selection: 0b
+		rotation: 0.0d
+		width: 100.0d
+		x: -0.5d
+		y: 2.0d
+	}]
+	order_index: 1
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["6E9FE74F85A885ED"]
+			id: "4D74F92C88649BAE"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 8
+					id: "4809AB1457F99CAD"
+					item: {
+						components: {
+							"ftbquests:missing_item": "immersiveengineering:storage_steel"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "45D46AAE3CCF0718"
+					item: {
+						count: 1
+						id: "mekanism:block_osmium"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "2CB2451E5CA0F5E1"
+					item: {
+						count: 1
+						id: "mekanism:alloy_atomic"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "026374026C245299"
+				item: { count: 1, id: "mekmm:large_heat_generator" }
+				type: "item"
+			}]
+			x: -9.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["6E9FE74F85A885ED"]
+			id: "1276FB2ADD84E352"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 8
+					id: "4B06FF996CF66E76"
+					item: {
+						components: {
+							"ftbquests:missing_item": "immersiveengineering:storage_steel"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "7030499E7976184D"
+					item: {
+						count: 1
+						id: "mekanism:block_osmium"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "65E6D85487EA99CB"
+					item: {
+						count: 1
+						id: "mekanism:alloy_atomic"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "4C89932D711E7520"
+				item: { count: 1, id: "mekmm:large_solar_neutron_activator" }
+				type: "item"
+			}]
+			x: -8.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["6E9FE74F85A885ED"]
+			id: "43EDEF61A987E6FF"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 8
+					id: "78EC50212B1A9A47"
+					item: {
+						components: {
+							"ftbquests:missing_item": "immersiveengineering:storage_steel"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "3BA3928CFB1A7F78"
+					item: {
+						count: 1
+						id: "mekanism:block_osmium"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "419CF4C5EE22C5A0"
+					item: {
+						count: 1
+						id: "mekanism:alloy_atomic"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "62B44BFACE10F5FF"
+				item: { count: 1, id: "mekmm:large_electrolytic_separator" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["6E9FE74F85A885ED"]
+			id: "49B5F22166BD9D48"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 8
+					id: "1041466786754D00"
+					item: {
+						components: {
+							"ftbquests:missing_item": "immersiveengineering:storage_steel"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "21A165A317F91F46"
+					item: {
+						count: 1
+						id: "mekanism:block_osmium"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5AB513E64239A712"
+					item: {
+						count: 1
+						id: "mekanism:alloy_atomic"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "55DA789C3192BF89"
+				item: { count: 1, id: "mekmm:large_chemical_infuser" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["6E9FE74F85A885ED"]
+			id: "6A21A79C66A4CD7F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 8
+					id: "5F5CBDE0C138A693"
+					item: {
+						components: {
+							"ftbquests:missing_item": "immersiveengineering:storage_steel"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "402B0E00E29247FD"
+					item: {
+						count: 1
+						id: "mekanism:block_osmium"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "024C7050939A7E35"
+					item: {
+						count: 1
+						id: "mekanism:alloy_atomic"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "640985B872E8170A"
+				item: { count: 1, id: "mekmm:large_rotary_condensentrator" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["6E9FE74F85A885ED"]
+			id: "5E1A1B40F07D3C9A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 8
+					id: "297656692C35C331"
+					item: {
+						components: {
+							"ftbquests:missing_item": "immersiveengineering:storage_steel"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "43BE03BC5610A386"
+					item: {
+						count: 1
+						id: "mekanism:block_osmium"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "429B42E3425D1248"
+					item: {
+						count: 1
+						id: "mekanism:alloy_atomic"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "2A23ABE5BF003443"
+				item: { count: 1, id: "mekmm:large_gas_burning_generator" }
+				type: "item"
+			}]
+			x: -8.5d
+			y: -2.0d
+		}
+		{
+			id: "787FAFF00CB18B70"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "6410F6F06402259E"
+				item: {
+					count: 1
+					id: "mekanism:teleportation_core"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "75F1CAA4387B4A90"
+				item: { count: 1, id: "mekmm:wireless_charging_station" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: -4.0d
+		}
+		{
+			id: "4B4BD6675E49A24E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 16
+				id: "1A3B7A19F9F427C5"
+				item: {
+					count: 1
+					id: "mekanism:reprocessed_fissile_fragment"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "16EC9C9F31ABD24B"
+				item: { count: 1, id: "mekmm:wireless_transmission_station" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: -4.0d
+		}
+		{
+			id: "1EEC82FFC2CEF5DF"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "3F668C1A79B11A3E"
+				item: {
+					count: 1
+					id: "mekanism:alloy_atomic"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "55BF34C7424B69CD"
+				item: { count: 1, id: "mekmm:connector" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -4.0d
+		}
+		{
+			id: "02B3C4245882BA4E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3623231B7BA80D78"
+				type: "choice"
+			}]
+			tasks: [{
+				id: "38685F77F724F919"
+				item: { count: 1, id: "mekmm:ambient_gas_collector" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: -3.0d
+		}
+		{
+			id: "6D8566A77A903D1B"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "7E018B80E6024467"
+				item: { count: 1, id: "mekmm:cnc_stamper" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -3.0d
+		}
+		{
+			id: "7A1FDEE4F11BA01A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2C7A2E13A50124D3"
+				type: "choice"
+			}]
+			tasks: [{
+				id: "345C69178847BFEB"
+				item: { count: 1, id: "mekmm:recycler" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["7A1FDEE4F11BA01A"]
+			id: "5EEDBF7E038A2436"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1F7EC7C5F98A5815"
+				type: "choice"
+			}]
+			tasks: [{
+				id: "68D5628805EC3B03"
+				item: { count: 1, id: "mekmm:scrap" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["5EEDBF7E038A2436"]
+			id: "4D445BD171A6627E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 64
+				id: "52E959A41BADED14"
+				item: {
+					count: 1
+					id: "mekanism:block_osmium"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "3229A49DD9F1E55D"
+				item: { count: 1, id: "mekmm:scrap_box" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"02B3C4245882BA4E"
+				"4D445BD171A6627E"
+			]
+			id: "3F3403C6EEC38E4B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 16
+				id: "4EC18D870932F2E7"
+				item: {
+					count: 1
+					id: "mekanism:hdpe_sheet"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "0DE63F3BEC5B3968"
+				item: { count: 1, id: "mekmm:empty_crystal" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3F3403C6EEC38E4B"]
+			id: "4F1D9A09BF775895"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 8
+				id: "627AC3B2288AD9D9"
+				item: {
+					count: 1
+					id: "mekanism:pellet_antimatter"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "2930F10A21D6C013"
+				item: { count: 1, id: "mekmm:uu_matter" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: -2.0d
+		}
+		{
+			id: "6D4EDF4A0E8FD8E7"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 16
+				id: "085AACDA1CACF4AE"
+				item: {
+					components: {
+						"ftbquests:missing_item": "immersiveengineering:ingot_uranium"
+					}
+					count: 1
+					id: "ftbquests:missing_item"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "05CE4AA99705E4E5"
+				item: { count: 1, id: "mekanism_extras:dust_radiance" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["6D4EDF4A0E8FD8E7"]
+			id: "3B4E0BA47E055C58"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "4B68CE59A0DB9E26"
+				item: {
+					count: 1
+					id: "mekanism_extras:enriched_radiance"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "0AC28F79BD171A36"
+				item: { count: 1, id: "mekanism_extras:alloy_radiance" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["3B4E0BA47E055C58"]
+			id: "69EA2DDB434C46BB"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "479A1055FC6BEC7C"
+				item: {
+					count: 1
+					id: "mekanism_extras:enriched_thermonuclear"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "276EAA68F9CE6C31"
+				item: { count: 1, id: "mekanism_extras:alloy_thermonuclear" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["69EA2DDB434C46BB"]
+			id: "46810425DA0F8821"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "449F0E4500451B8C"
+				item: {
+					count: 1
+					id: "mekanism_extras:alloy_shining"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "2264EE8FBD431102"
+				item: { count: 1, id: "mekanism_extras:alloy_shining" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["46810425DA0F8821"]
+			id: "56CF5CDA6A749007"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "764D684884AD8893"
+				item: {
+					count: 1
+					id: "mekanism_extras:alloy_spectrum"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "31ACD05669FC9117"
+				item: { count: 1, id: "mekanism_extras:alloy_spectrum" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["778520BCAF191DD2"]
+			id: "2E568E66CEB46EA0"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "37317A73489C76F0"
+				item: {
+					count: 1
+					id: "mekanism_extras:alloy_radiance"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "20D9C48EF224CF49"
+				item: { count: 1, id: "mekanism_extras:absolute_tier_installer" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["3885729E336D9652"]
+			id: "676BF1999C417F88"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "4D8C1DAB3ADE052E"
+				item: {
+					count: 1
+					id: "mekanism_extras:alloy_thermonuclear"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "1E28DDFC931665C8"
+				item: { count: 1, id: "mekanism_extras:supreme_tier_installer" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["726AE586CBF997B3"]
+			id: "3098BCACDBF2C2F1"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "2382F15A24F0D151"
+				item: {
+					count: 1
+					id: "mekanism_extras:alloy_shining"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "2DE625FF87581486"
+				item: { count: 1, id: "mekanism_extras:cosmic_tier_installer" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["42603DA7B06118F9"]
+			id: "2BF369DF18253CE5"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "61771120C9A3234D"
+				item: {
+					count: 1
+					id: "mekanism_extras:alloy_spectrum"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "38F37CA739B08EA2"
+				item: { count: 1, id: "mekanism_extras:infinite_tier_installer" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["69EA2DDB434C46BB"]
+			id: "30582775AF23F407"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "318C62FD790E3FFB"
+				item: { count: 1, id: "mekanism_extras:upgrade_stack" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["46810425DA0F8821"]
+			id: "1F0DF445FF4B65C1"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "18B4ADEE39315573"
+				item: { count: 1, id: "mekanism_extras:upgrade_ionic_membrane" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["3B4E0BA47E055C58"]
+			id: "778520BCAF191DD2"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "1D583223F45FFC97"
+				item: {
+					count: 1
+					id: "mekanism_extras:absolute_control_circuit"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "70C9A27F27163953"
+				item: { count: 1, id: "mekanism_extras:absolute_control_circuit" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["69EA2DDB434C46BB"]
+			id: "3885729E336D9652"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "2C169618E7B06D73"
+				item: {
+					count: 1
+					id: "mekanism_extras:supreme_control_circuit"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "4FD7A648505D913E"
+				item: { count: 1, id: "mekanism_extras:supreme_control_circuit" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["46810425DA0F8821"]
+			id: "726AE586CBF997B3"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 2
+				id: "3CBBE5815BCCB052"
+				item: {
+					count: 1
+					id: "mekanism_extras:alloy_shining"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "714B6EAA3B2977B7"
+				item: { count: 1, id: "mekanism_extras:cosmic_control_circuit" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["56CF5CDA6A749007"]
+			id: "42603DA7B06118F9"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "0519D6333FFF968C"
+				item: {
+					count: 1
+					id: "mekanism_extras:alloy_spectrum"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "7FC71FE5843CF213"
+				item: { count: 1, id: "mekanism_extras:infinite_control_circuit" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: -2.0d
+		}
+		{
+			id: "10A8C5E091DC7A71"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 500
+				id: "0C1461BEACED1E96"
+				item: {
+					count: 1
+					id: "mekanism_extras:ingot_naquadah"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 1000L
+				id: "729D3F2488F04859"
+				item: { count: 1, id: "mekanism_extras:ingot_naquadah" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["10A8C5E091DC7A71"]
+			id: "07606D7080BF5814"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "11325DFDDCE73DD7"
+				item: {
+					count: 1
+					id: "mekanism:pellet_antimatter"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 5.0d
+			tasks: [
+				{
+					count: 108L
+					id: "26C62E4C870A8D53"
+					item: { count: 1, id: "mekanism_extras:naquadah_reactor_casing" }
+					type: "item"
+				}
+				{
+					id: "63DED47DA56EB666"
+					item: { count: 1, id: "mekanism_extras:naquadah_reactor_controller" }
+					type: "item"
+				}
+				{
+					count: 6L
+					id: "1F3869C81337F635"
+					item: { count: 1, id: "mekanism_extras:naquadah_reactor_port" }
+					type: "item"
+				}
+				{
+					id: "2FBC18D04F918474"
+					item: { count: 1, id: "mekanism_extras:lead_coated_laser_focus_matrix" }
+					type: "item"
+				}
+				{
+					count: 214L
+					id: "435344DCD9FB71D1"
+					item: { count: 1, id: "mekanismgenerators:reactor_glass" }
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["3B4E0BA47E055C58"]
+			id: "7B3B9D1CC40306F6"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 64
+				id: "0E6FBAEA47403269"
+				item: {
+					count: 1
+					id: "mekanism:reprocessed_fissile_fragment"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "2F264377ED629030"
+				item: { count: 1, id: "mekanism_extras:absolute_radioactive_waste_barrel" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["69EA2DDB434C46BB"]
+			id: "288FB15DDB215702"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 128
+				id: "1F99D618D240DF80"
+				item: {
+					count: 1
+					id: "mekanism:reprocessed_fissile_fragment"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "30E46CA9F95EDDE7"
+				item: { count: 1, id: "mekanism_extras:supreme_radioactive_waste_barrel" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["46810425DA0F8821"]
+			id: "40205496A8562C10"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 256
+				id: "5612C170F7D7DB06"
+				item: {
+					count: 1
+					id: "mekanism:reprocessed_fissile_fragment"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "52463CA0896A41E9"
+				item: { count: 1, id: "mekanism_extras:cosmic_radioactive_waste_barrel" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["56CF5CDA6A749007"]
+			id: "3D772412681B4B08"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 1024
+				id: "2C2CE6752FA0BD48"
+				item: {
+					count: 1
+					id: "mekanism:reprocessed_fissile_fragment"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "3BFF9C2C93B71D32"
+				item: { count: 1, id: "mekanism_extras:infinite_radioactive_waste_barrel" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: -5.0d
+		}
+		{
+			id: "213DE24A5F3B6471"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 64
+				id: "181DAD974B2FB27F"
+				item: {
+					components: {
+						"ftbquests:missing_item": "immersiveengineering:storage_steel"
+					}
+					count: 1
+					id: "ftbquests:missing_item"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "5453374AB3D33B63"
+				item: { count: 1, id: "compactmekanismmachines:compact_thermal_evaporation" }
+				type: "item"
+			}]
+			x: -8.5d
+			y: 0.0d
+		}
+		{
+			id: "7316C8F181452CBD"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 64
+				id: "7E18415C39D0D563"
+				item: {
+					components: {
+						"ftbquests:missing_item": "immersiveengineering:storage_steel"
+					}
+					count: 1
+					id: "ftbquests:missing_item"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "2387A72B246C6041"
+				item: { count: 1, id: "compactmekanismmachines:compact_fission_reactor" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: 0.0d
+		}
+		{
+			id: "14863406AFE5A1D8"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 64
+				id: "3A0BEEC6860D88B6"
+				item: {
+					components: {
+						"ftbquests:missing_item": "immersiveengineering:storage_steel"
+					}
+					count: 1
+					id: "ftbquests:missing_item"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "5702794158D2AA20"
+				item: { count: 1, id: "compactmekanismmachinesplus:compact_thermoelectric_boiler" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: 0.0d
+		}
+		{
+			id: "2838423642F94538"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 64
+				id: "66420452439075E2"
+				item: {
+					count: 1
+					id: "bigreactors:energycore"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "7EA5994ACD19088E"
+				item: { count: 1, id: "compactmekanismmachines:compact_industrial_turbine" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: 0.0d
+		}
+		{
+			id: "2293F55FA1725E29"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 64
+				id: "37BAF3E5904CEA2D"
+				item: {
+					components: {
+						"ftbquests:missing_item": "immersiveengineering:storage_steel"
+					}
+					count: 1
+					id: "ftbquests:missing_item"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "0F5E344D19E258BE"
+				item: { count: 1, id: "compactmekanismmachinesplus:compact_fusion_reactor" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: 0.0d
+		}
+		{
+			id: "7D828FF7007A3B69"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 64
+				id: "27CEAEB36E326706"
+				item: {
+					components: {
+						"ftbquests:missing_item": "immersiveengineering:storage_steel"
+					}
+					count: 1
+					id: "ftbquests:missing_item"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "67D6745A57557FFB"
+				item: { count: 1, id: "compactmekanismmachinesplus:compact_sps" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: 0.0d
+		}
+		{
+			id: "38EC203768EB476F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "3D56FF77DB9D0B31"
+				item: {
+					count: 1
+					id: "mekanism:pellet_antimatter"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "189D2EEA42E57ED4"
+				item: { count: 1, id: "compactmekanismmachines:compressed_wind_generator_x532480" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			id: "14E9817E5EA7E15C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "57F6E87CC8BA41C9"
+					item: {
+						count: 1
+						id: "mekanism:hdpe_sheet"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0FFC3986BE12CB97"
+					type: "random"
+				}
+			]
+			shape: "none"
+			size: 4.0d
+			tasks: [{
+				id: "050AB63A256269EB"
+				item: { count: 1, id: "mekanism_empowered_unleashed:upgrade_empowered_speed" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: 2.5d
+		}
+		{
+			id: "3575C800F2368BE7"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "05243D5D2A9E11E7"
+					item: {
+						count: 1
+						id: "mekanism:hdpe_sheet"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "46BBCDA9E8125089"
+					type: "random"
+				}
+			]
+			shape: "none"
+			size: 4.0d
+			tasks: [{
+				id: "460083FEF2587EA9"
+				item: { count: 1, id: "mekanism_empowered_unleashed:upgrade_empowered_energy" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: 2.5d
+		}
+		{
+			id: "0DC03FA851223B7B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "56FF9D3DFA1CA5CC"
+					item: {
+						count: 1
+						id: "mekanism:hdpe_sheet"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5B2D2C9A4582A856"
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "5A5408528E04918C"
+				item: { count: 1, id: "mekanism_empowered_unleashed:upgrade_fast_item_eject" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 0.0d
+		}
+		{
+			id: "4ECEF4EC78E269F2"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "385ABB5F74DD04B8"
+					item: {
+						count: 1
+						id: "mekanism:hdpe_sheet"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "063A967FD19945B1"
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "0E9DF32CFC76F6E6"
+				item: { count: 1, id: "mekanism_empowered_unleashed:upgrade_fast_item_insert" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			id: "6E6A61BC3392218F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "6B7EF0B8CAA01852"
+					item: {
+						count: 1
+						id: "mekanism:hdpe_sheet"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "68B58417C2F122C7"
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "2681276A14FB45B9"
+				item: { count: 1, id: "mekanism_empowered_unleashed:upgrade_auto_inserter" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			id: "57D3008742A47100"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "10E49C05FB35E01E"
+				type: "random"
+			}]
+			tasks: [{
+				id: "5BAAD4747482D785"
+				item: { count: 1, id: "mekanism_empowered_unleashed:upgrade_io_capacity" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 0.0d
+		}
+		{
+			id: "00B6606CA755ED2F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "55FE0B4133776033"
+				type: "random"
+			}]
+			tasks: [{
+				id: "2336E11AC8F95118"
+				item: { count: 1, id: "mekanism_card:mass_upgrade_configurator" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 1.5d
+		}
+		{
+			id: "77D1EBA4B20C4C48"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "480C74C5A0509F18"
+				type: "random"
+			}]
+			tasks: [{
+				id: "6F2EB46FC78D50AA"
+				item: { count: 1, id: "mekanism_card:ultimate_tier_installer" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 1.5d
+		}
+		{
+			id: "7CD96C031AA9342E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2A70258C5EF3D6BE"
+				type: "random"
+			}]
+			tasks: [{
+				id: "7E5EE8F63F6E7B7C"
+				item: { count: 1, id: "mekanism_card:memory_card" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"00B6606CA755ED2F"
+				"77D1EBA4B20C4C48"
+				"7CD96C031AA9342E"
+			]
+			id: "7290875784E9A878"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7D99B48C3CC5E379"
+				type: "random"
+			}]
+			tasks: [{
+				id: "0BFEB7FB39B48827"
+				item: { count: 1, id: "mekanism_card:super_fusion_card" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["6E9FE74F85A885ED"]
+			id: "43BF5776F1745743"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 8
+					id: "5DAB7FB6BCA90CFA"
+					item: {
+						components: {
+							"ftbquests:missing_item": "immersiveengineering:storage_steel"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "3C381E7039781CE4"
+					item: {
+						count: 1
+						id: "mekanism:block_osmium"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "2DE0A1B421CDF41C"
+					item: {
+						count: 1
+						id: "mekanism:alloy_atomic"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "74783F22DDB24780"
+				item: { count: 1, id: "mekmm:large_wind_generator" }
+				type: "item"
+			}]
+			x: -9.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["6E9FE74F85A885ED"]
+			id: "000892E10DDD25DB"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 8
+					id: "733A9ADAC97FE15E"
+					item: {
+						components: {
+							"ftbquests:missing_item": "immersiveengineering:storage_steel"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "44DC692C0A1494FC"
+					item: {
+						count: 1
+						id: "mekanism:block_osmium"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "3482646B062A7F40"
+					item: {
+						count: 1
+						id: "mekanism:alloy_atomic"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "780CE293066AA0AD"
+					item: { count: 1, id: "mekmm:solar_heat_generator" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "61968883A3FAF356"
+					item: { count: 1, id: "mekmm:reflector" }
+					type: "item"
+				}
+			]
+			x: -9.5d
+			y: -4.0d
+		}
+	]
+}

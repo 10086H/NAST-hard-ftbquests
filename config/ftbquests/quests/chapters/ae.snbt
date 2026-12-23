@@ -1,0 +1,771 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ae"
+	group: "519CACE2AB78ED53"
+	icon: {
+		id: "appgen:flux_cell"
+	}
+	id: "3666D91AA8B120EE"
+	images: [{
+		click_action: "none:"
+		height: 100.0d
+		id: "1BCBBF7791D9EBA6"
+		image: "ftbquests:textures/picture/beij.png"
+		quest_enhance_exclude_from_box_selection: 0b
+		rotation: 0.0d
+		width: 100.0d
+		x: -1.0d
+		y: 0.0d
+	}]
+	order_index: 2
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			id: "11FA7EB324C07F9A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "20FB61F1FDB4178D"
+				item: {
+					count: 1
+					id: "appgen:ember_crystal"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "50C605569B02FFAC"
+				item: { count: 1, id: "appgen:ember_crystal" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["11FA7EB324C07F9A"]
+			id: "0F53FBED7710C862"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "77FC883ADF6CC0D8"
+				item: {
+					count: 1
+					id: "appgen:ember_crystal"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "772460466774FDE5"
+				item: { count: 1, id: "appgen:origination_processor" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			id: "69FD96C8B2F82F5C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "028AB16E3A0F07FE"
+				item: {
+					count: 1
+					id: "appflux:harden_insulating_resin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "5AE36A99BEBFAFAC"
+				item: { count: 1, id: "appgen:flux_cell" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["11FA7EB324C07F9A"]
+			id: "7017F07EC6D519CF"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "12C6D468BF8AEAA8"
+				item: {
+					count: 1
+					id: "appgen:origination_processor"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "5A7F45E05D4F3EDD"
+				item: { count: 1, id: "appgen:genesis_synthesizer" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["11FA7EB324C07F9A"]
+			id: "6304C602E764BE98"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5F1D37C7ECB456D3"
+				item: {
+					count: 1
+					id: "appgen:ember_crystal"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "1ACAD2F6B8F3BCB1"
+				item: { count: 1, id: "appgen:smelter" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["0F53FBED7710C862"]
+			id: "596654C2BBA18D4E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "710D665E52C65E04"
+				item: {
+					count: 1
+					id: "appgen:flux_cell"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "2AE60EE833F2F19A"
+				item: { count: 1, id: "appgen:dense_flux_cell" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["11FA7EB324C07F9A"]
+			id: "121A0E42845C13CD"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "31DA3B5715E3A79B"
+				item: {
+					count: 1
+					id: "appgen:ember_crystal"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "29C2F78CD5A143CD"
+				item: { count: 1, id: "appgen:generating_component_1k" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["121A0E42845C13CD"]
+			id: "6BF9CB8D46FC9709"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "36FC40ED17C22CD5"
+				item: {
+					count: 1
+					id: "appgen:ember_crystal"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "2B08CB3C2C07A189"
+				item: { count: 1, id: "appgen:generating_component_4k" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6BF9CB8D46FC9709"]
+			id: "3B1AD954DBBCFDDC"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 16
+				id: "2F18A11A2B6AEF7A"
+				item: {
+					count: 1
+					id: "appgen:ember_crystal"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "33BBB07C5AAF7C04"
+				item: { count: 1, id: "appgen:generating_component_16k" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3B1AD954DBBCFDDC"]
+			id: "3E773787934ACC05"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 64
+				id: "4E67E5CFE5E0E6A5"
+				item: {
+					count: 1
+					id: "appgen:ember_crystal"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "63F1D91BA6BED18E"
+				item: { count: 1, id: "appgen:generating_component_64k" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3E773787934ACC05"]
+			id: "291909E362C409C4"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 256
+				id: "4D450FE6A7EF019C"
+				item: {
+					count: 1
+					id: "appgen:ember_crystal"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "66D12D637899FDA5"
+				item: { count: 1, id: "appgen:generating_component_256k" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["291909E362C409C4"]
+			id: "14B7B1B884187414"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7F7AB55453A1E78D"
+				item: {
+					count: 1
+					id: "appgen:origination_processor"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "5B85391684BAFB28"
+				item: { count: 1, id: "appgen:generating_component_1m" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["14B7B1B884187414"]
+			id: "3AE67EA89C7ACDB1"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "5DF85A4C66DFAE33"
+				item: {
+					count: 1
+					id: "appgen:origination_processor"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "1A4206FC7B57B105"
+				item: { count: 1, id: "appgen:generating_component_4m" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3AE67EA89C7ACDB1"]
+			id: "3FCC70D604AC20E7"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 16
+				id: "208899919824B693"
+				item: {
+					count: 1
+					id: "appgen:origination_processor"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "60EC04BAD5BC2309"
+				item: { count: 1, id: "appgen:generating_component_16m" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3FCC70D604AC20E7"]
+			id: "2707A8429A7C2037"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 64
+				id: "586E532F8438E4FF"
+				item: {
+					count: 1
+					id: "appgen:origination_processor"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "11A8403F710267DE"
+				item: { count: 1, id: "appgen:generating_component_64m" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2707A8429A7C2037"]
+			id: "6847DFE092DFF237"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 256
+				id: "532543EF46A16FB3"
+				item: {
+					count: 1
+					id: "appgen:origination_processor"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "44A7E308257B7DE1"
+				item: { count: 1, id: "appgen:generating_component_256m" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["121A0E42845C13CD"]
+			id: "09249942C092EE12"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5C83ACD5EC0508E9"
+				item: {
+					count: 1
+					id: "appgen:ember_crystal"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6C23ACFED743ADE8"
+				item: { count: 1, id: "appgen:flux_generator_1k" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["6BF9CB8D46FC9709"]
+			id: "3AB163981FB1086C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "08B6CD935DCD4282"
+				item: {
+					count: 1
+					id: "appgen:ember_crystal"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "697A7936AA5FC647"
+				item: { count: 1, id: "appgen:flux_generator_4k" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["3B1AD954DBBCFDDC"]
+			id: "3136611AC7F26163"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 16
+				id: "494316969CDB533C"
+				item: {
+					count: 1
+					id: "appgen:ember_crystal"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "7A423858DB378BB1"
+				item: { count: 1, id: "appgen:flux_generator_16k" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["3E773787934ACC05"]
+			id: "585FF4D43AE23EF4"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 64
+				id: "0E7096D5D80864FB"
+				item: {
+					count: 1
+					id: "appgen:ember_crystal"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6A854EEEF7CC5EAE"
+				item: { count: 1, id: "appgen:flux_generator_64k" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["291909E362C409C4"]
+			id: "436A5A365F73B13C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 256
+				id: "0C6C1CDA7AF1907C"
+				item: {
+					count: 1
+					id: "appgen:ember_crystal"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "17E0A159E10AEEF2"
+				item: { count: 1, id: "appgen:flux_generator_256k" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["14B7B1B884187414"]
+			id: "4E2986E02A4449C0"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "71C0539D2553D55B"
+				item: {
+					count: 1
+					id: "appgen:origination_processor"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "1C4EA78EAB038097"
+				item: { count: 1, id: "appgen:flux_generator_1m" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["3AE67EA89C7ACDB1"]
+			id: "07014275C4626F89"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "720E238CF2082DFA"
+				item: {
+					count: 1
+					id: "appgen:origination_processor"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6696856C8988EE11"
+				item: { count: 1, id: "appgen:flux_generator_4m" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["3FCC70D604AC20E7"]
+			id: "19F6EDE53A537C7E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 16
+				id: "304DD83B332356F0"
+				item: {
+					count: 1
+					id: "appgen:origination_processor"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "301EBDB5974D920C"
+				item: { count: 1, id: "appgen:flux_generator_16m" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["2707A8429A7C2037"]
+			id: "2331B6301CE24B7E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 64
+				id: "72DF17CE5D9F3159"
+				item: {
+					count: 1
+					id: "appgen:origination_processor"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "317F5F8F74BD740B"
+				item: { count: 1, id: "appgen:flux_generator_64m" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["6847DFE092DFF237"]
+			id: "2BDE9D64AE151C23"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 256
+				id: "4CD3C5071B8E2B3E"
+				item: {
+					count: 1
+					id: "appgen:origination_processor"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "4478EEB9C0A5AB24"
+				item: { count: 1, id: "appgen:flux_generator_256m" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["121A0E42845C13CD"]
+			id: "665E065BEC73ADA7"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "52F387C1F8AD81D0"
+				item: {
+					count: 1
+					id: "appgen:ember_crystal"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "21E5FE546F1FDB73"
+				item: { count: 1, id: "appgen:singularity_generator_1k" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["6BF9CB8D46FC9709"]
+			id: "32CB8A91A1468E3A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "6C313104B8779372"
+				item: {
+					count: 1
+					id: "appgen:ember_crystal"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "103ED6329E614B84"
+				item: { count: 1, id: "appgen:singularity_generator_4k" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["3B1AD954DBBCFDDC"]
+			id: "658BB1244FDC8D4B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 16
+				id: "3803A310C18843DF"
+				item: {
+					count: 1
+					id: "appgen:ember_crystal"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "25F49519F1A21D60"
+				item: { count: 1, id: "appgen:singularity_generator_16k" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["3E773787934ACC05"]
+			id: "42884847DFF66AE2"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 64
+				id: "57C4BCBD94505AD3"
+				item: {
+					count: 1
+					id: "appgen:ember_crystal"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "39CB596E98093FDA"
+				item: { count: 1, id: "appgen:singularity_generator_64k" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["291909E362C409C4"]
+			id: "6385C69D48506856"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 256
+				id: "758EA37D8AACD3E7"
+				item: {
+					count: 1
+					id: "appgen:ember_crystal"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "3CE79D3D35B94A28"
+				item: { count: 1, id: "appgen:singularity_generator_256k" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["14B7B1B884187414"]
+			id: "725697D86B6BD6BD"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "2DF9C95E92C655A6"
+				item: {
+					count: 1
+					id: "appgen:origination_processor"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "0713A2FD7F59B762"
+				item: { count: 1, id: "appgen:singularity_generator_1m" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["3AE67EA89C7ACDB1"]
+			id: "091E62268AC63FA5"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "065DC6CD4C4E4720"
+				item: {
+					count: 1
+					id: "appgen:origination_processor"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "168A7F99C24AFF54"
+				item: { count: 1, id: "appgen:singularity_generator_4m" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["3FCC70D604AC20E7"]
+			id: "2E13ABE8E02AA089"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 16
+				id: "46CFA7DD32FA87C0"
+				item: {
+					count: 1
+					id: "appgen:origination_processor"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "679C0E24F31F8963"
+				item: { count: 1, id: "appgen:singularity_generator_16m" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["2707A8429A7C2037"]
+			id: "6CEC6B1D84360EA7"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 64
+				id: "3B73BA80DA8F37EA"
+				item: {
+					count: 1
+					id: "appgen:origination_processor"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "7C8CA139B9F4F487"
+				item: { count: 1, id: "appgen:singularity_generator_64m" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["6847DFE092DFF237"]
+			id: "0495DF8854127CA7"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 256
+				id: "64D11192B2B11F65"
+				item: {
+					count: 1
+					id: "appgen:origination_processor"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "1B30FD93E897554F"
+				item: { count: 1, id: "appgen:singularity_generator_256m" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: 1.0d
+		}
+	]
+}

@@ -1,0 +1,12 @@
+{
+	id: "0C51C7ED1E05DAB9"
+	loot_size: 1
+	order_index: 3
+	rewards: [
+		{ id: "19D5B83D04D5A529", item: { count: 1, id: "powah:steel_energized" } }
+		{ id: "62F47C3B610E0D27", item: { count: 1, id: "powah:crystal_blazing" } }
+		{ id: "2A65CC4C3F560654", item: { count: 1, id: "powah:crystal_niotic" } }
+		{ id: "6D5F5140EFB33296", item: { count: 1, id: "powah:crystal_spirited" } }
+		{ id: "3D9CAF27CCE5BC3D", item: { count: 1, id: "powah:crystal_blazing" } }
+	]
+}

@@ -1,0 +1,20 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "7a3b0c50b1c50b23"
+	group: "519CACE2AB78ED53"
+	icon: {
+		components: {
+			"ftbquests:missing_item": "molecularmanipulator:matter_fabrication_controller"
+		}
+		id: "ftbquests:missing_item"
+	}
+	id: "7A3B0C50B1C50B23"
+	images: [ ]
+	order_index: 9
+	quest_enhance_chapter_background: "ftbquests:textures/picture/beij.png"
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [ ]
+}

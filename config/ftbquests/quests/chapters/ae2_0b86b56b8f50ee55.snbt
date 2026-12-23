@@ -1,0 +1,243 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ae2_0b86b56b8f50ee55"
+	group: "519CACE2AB78ED53"
+	icon: {
+		id: "ae2mm:ae_factory_controller"
+	}
+	id: "0B86B56B8F50EE55"
+	images: [ ]
+	order_index: 7
+	quest_enhance_chapter_background: "ftbquests:textures/picture/beij.png"
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			id: "3DEB80EC147C7AFA"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "1833CC4BCF3675FA"
+				item: { count: 1, id: "ae2mm:ae_infusion_pedesta" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: -2.5d
+		}
+		{
+			id: "29848885C171A995"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "272E21722180BD80"
+				item: { count: 1, id: "ae2mm:ae_crafting_core" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: -2.5d
+		}
+		{
+			id: "724C08243BC318B6"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "39E4D1E2E269C3E4"
+				item: { count: 1, id: "ae2mm:ae_enchanting_table" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -2.5d
+		}
+		{
+			id: "4413EC889AC29C30"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "4C066062D070748D"
+				item: { count: 1, id: "ae2mm:ae_fish" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: -2.5d
+		}
+		{
+			id: "3834853935EA5BDB"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6926F58376B735EA"
+				item: { count: 1, id: "ae2mm:ae_brewing" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -2.5d
+		}
+		{
+			id: "1FA6FEF2A8D79D14"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					id: "098FB5F7A928023F"
+					item: { count: 1, id: "ae2mm:inscriber_x8" }
+					type: "item"
+				}
+				{
+					id: "43F1CD30AD4B095D"
+					item: { count: 1, id: "ae2mm:inscriber_x64" }
+					type: "item"
+				}
+			]
+			x: -1.0d
+			y: -1.0d
+		}
+		{
+			id: "3D4F326F71B2F208"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0C916319CE432001"
+				item: { count: 1, id: "ae2mm:ae_adaptive_compact_factory" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -4.0d
+		}
+		{
+			id: "6928E75E1A428464"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "22806E3E93A387BA"
+				item: { count: 1, id: "ae2mm:ae_hidden_backup_power" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: -4.0d
+		}
+		{
+			id: "138FE865BEE02FD6"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2B72DE81ABAA40FA"
+				item: { count: 1, id: "ae2mm:ae_energizing_orb" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: -1.0d
+		}
+		{
+			id: "141761698705A0D9"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "1C36BFD3A8E4487C"
+				item: { count: 1, id: "ae2mm:ae_factory_controller" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: -4.0d
+		}
+		{
+			id: "482336473D49D4BC"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "5408DB9455E5004A"
+				item: { count: 1, id: "ae2mm:ae_latex_extraction_processor" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			id: "793476C1CC5F6021"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6A9056C4614A4507"
+				item: { count: 1, id: "ae2mm:ae_dissolution_chamber_front" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: -1.0d
+		}
+		{
+			id: "7828BC5A0A1C7064"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "41E58AEC93A67210"
+				item: { count: 1, id: "ae2mm:ae_fluid_laser_base" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -1.0d
+		}
+		{
+			id: "1424DEFCA78244A8"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "4D8115E8B1A4ED16"
+				item: { count: 1, id: "ae2mm:ae_time_crystal_grower" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 0.5d
+		}
+		{
+			id: "69FAD84F2243FD7E"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "1DF2315AC2ACBAD7"
+				item: { count: 1, id: "ae2mm:ae_atomic_reconstructor" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 0.5d
+		}
+		{
+			id: "438795A6C1D280CB"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "02475FEE7C47767A"
+				item: { count: 1, id: "ae2mm:ae_world_interaction_machine" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -4.0d
+		}
+		{
+			id: "1775AEC13A1ECA0C"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0C6D87E652DFE812"
+				item: { count: 1, id: "ae2mm:ae_empowerer" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.5d
+		}
+		{
+			id: "6B5072FBE7AEA38C"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "31BF94C6DAA62DAE"
+				item: { count: 1, id: "ae2mm:ae_reactors_controller" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: -4.0d
+		}
+		{
+			id: "5CA896ADBCB26012"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "24A5B911E0D1D58D"
+				type: "checkmark"
+			}]
+			x: -2.5d
+			y: -4.0d
+		}
+		{
+			id: "22315950D413ED33"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2A72E0DA3088AD13"
+				type: "checkmark"
+			}]
+			x: -2.5d
+			y: -2.5d
+		}
+	]
+}

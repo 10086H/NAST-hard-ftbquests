@@ -1,0 +1,787 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "0438c9337b002dd2"
+	group: "4A2D5939B63E9A0F"
+	icon: {
+		components: {
+			"ftbquests:icon": "draconicevolution:item/tools/draconic_chestpiece"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "0438C9337B002DD2"
+	images: [{
+		click_action: "none:"
+		height: 100.0d
+		id: "2A43CC10CDCF85FB"
+		image: "ftbquests:textures/picture/beij.png"
+		quest_enhance_exclude_from_box_selection: 0b
+		rotation: 0.0d
+		width: 100.0d
+		x: -3.0d
+		y: -1.0d
+	}]
+	order_index: 3
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			id: "1EC346E27B2AD3E6"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "6E29C30D8FF67F86"
+				item: {
+					count: 1
+					id: "draconicevolution:draconium_ingot"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "03BCE2F6576D1E3E"
+				item: { count: 1, id: "draconicevolution:draconium_ingot" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1EC346E27B2AD3E6"]
+			id: "3CC7F1330DE3BE1A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 16
+				id: "1C59A1FB60F4FAC9"
+				item: {
+					count: 1
+					id: "draconicevolution:draconium_ingot"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "0F09DC9E60B6BD87"
+				item: { count: 1, id: "draconicevolution:draconium_core" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3CC7F1330DE3BE1A"]
+			id: "6180C119F1C88F22"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "08910C23BA2EE6DC"
+				item: {
+					count: 1
+					id: "minecraft:nether_star"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "150D7EF2C01D5984"
+				item: { count: 1, id: "draconicevolution:wyvern_core" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3CC7F1330DE3BE1A"]
+			id: "232913F0E8A140E0"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "4AC49F9C813FFBDF"
+				item: {
+					count: 1
+					id: "draconicevolution:draconium_ingot"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "7D6C692FA28545F2"
+				item: { count: 1, id: "draconicevolution:basic_crafting_injector" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["232913F0E8A140E0"]
+			id: "36077418F5387FC8"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 32
+				id: "06572163587F499E"
+				item: {
+					count: 1
+					id: "draconicevolution:draconium_ingot"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "426055C75398FDE0"
+				item: { count: 1, id: "draconicevolution:wyvern_crafting_injector" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["36077418F5387FC8"]
+			id: "58091A95E994C1FB"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 16
+				id: "2AE4F92E306802A3"
+				item: {
+					count: 1
+					id: "draconicevolution:awakened_draconium_ingot"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "15C1E741869D5CDC"
+				item: { count: 1, id: "draconicevolution:awakened_crafting_injector" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["58091A95E994C1FB"]
+			id: "1C61854B5355A97B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "08AEF9A382765507"
+				item: {
+					count: 1
+					id: "draconicevolution:chaotic_core"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6E7AF688CF542444"
+				item: { count: 1, id: "draconicevolution:chaotic_crafting_injector" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["6180C119F1C88F22"]
+			id: "317D509BC85B1875"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 4
+					id: "7E4E131299B35A02"
+					item: {
+						count: 1
+						id: "draconicevolution:wyvern_core"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "30358E984B2C9BC5"
+					item: {
+						count: 1
+						id: "draconicevolution:awakened_draconium_ingot"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "261BEF0D3DA1D61C"
+				item: { count: 1, id: "draconicevolution:awakened_core" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3CC7F1330DE3BE1A"]
+			id: "0802EE7E543F5DF8"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 8
+					id: "463957D275474190"
+					item: {
+						count: 1
+						id: "draconicevolution:draconium_ingot"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "40694C888F7D4D5D"
+					item: {
+						count: 1
+						id: "draconicevolution:draconium_core"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "3F592F02A55829F1"
+				item: { count: 1, id: "draconicevolution:wyvern_energy_core" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0802EE7E543F5DF8"]
+			id: "09AF64F3F5D6BD5D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4E69EC01E04119F8"
+				item: {
+					count: 1
+					id: "draconicevolution:wyvern_core"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "1F3089118022BD9C"
+				item: { count: 1, id: "draconicevolution:draconic_energy_core" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1FE8899F46D8A601"]
+			id: "318554DA7D0EF91C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "07FCA95E84F786DA"
+				type: "random"
+			}]
+			tasks: [{
+				id: "7918BA52B788ABD6"
+				item: { count: 1, id: "draconicevolution:wyvern_relay_crystal" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3CC7F1330DE3BE1A"]
+			id: "1FE8899F46D8A601"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "388E7CCC9A1E178D"
+				type: "random"
+			}]
+			tasks: [{
+				id: "77B1040BA3E7343C"
+				item: { count: 1, id: "draconicevolution:basic_relay_crystal" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["318554DA7D0EF91C"]
+			id: "206CC88A76BC803A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3D8A077EDABB7247"
+				type: "random"
+			}]
+			tasks: [{
+				id: "4D12AFF901176768"
+				item: { count: 1, id: "draconicevolution:draconic_relay_crystal" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["1FE8899F46D8A601"]
+			id: "79CE3750DC98E9C1"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "3F53A2DE51685F6B"
+				item: {
+					count: 1
+					id: "minecraft:ender_pearl"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "181831DA8A84A6BB"
+				item: { count: 1, id: "draconicevolution:basic_wireless_crystal" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["318554DA7D0EF91C"]
+			id: "7EAED4A2F244D968"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "58B78A44E155742A"
+				item: {
+					count: 1
+					id: "minecraft:ender_pearl"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "11DDE82345AD3EC8"
+				item: { count: 1, id: "draconicevolution:wyvern_wireless_crystal" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["206CC88A76BC803A"]
+			id: "1CD8AF05998A56AA"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "4D62ED0366358883"
+				item: {
+					count: 1
+					id: "minecraft:ender_pearl"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "4289EDD350EC1666"
+				item: { count: 1, id: "draconicevolution:draconic_wireless_crystal" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["36077418F5387FC8"]
+			id: "6680A605F2660FA1"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 8
+				id: "6D941AF7E5A2A27D"
+				item: {
+					count: 1
+					id: "draconicevolution:awakened_draconium_ingot"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "5846EA35AB1BE2B1"
+				item: { count: 1, id: "draconicevolution:awakened_draconium_ingot" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["6680A605F2660FA1"]
+			icon: {
+				id: "draconicevolution:reactor_core"
+			}
+			id: "2A54D959FBD4907F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 8
+				id: "0B57739BE8036EBA"
+				item: {
+					count: 1
+					id: "draconicevolution:awakened_draconium_block"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 4L
+					id: "3C735D824711F67E"
+					item: { count: 1, id: "draconicevolution:reactor_stabilizer" }
+					type: "item"
+				}
+				{
+					id: "3808A484241079EE"
+					item: { count: 1, id: "draconicevolution:reactor_injector" }
+					type: "item"
+				}
+				{
+					id: "6A4F1FF181ABD7D7"
+					item: { count: 1, id: "draconicevolution:reactor_core" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "751FA6F4C737CA81"
+					item: { count: 1, id: "draconicevolution:flux_gate" }
+					type: "item"
+				}
+			]
+			x: -1.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["2A54D959FBD4907F"]
+			id: "79F127ED92AD6813"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "2A97DADAEDCE5454"
+				item: {
+					count: 1
+					id: "draconicevolution:chaotic_core"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 5L
+				id: "58AED4B0DA072593"
+				item: { count: 1, id: "draconicevolution:large_chaos_frag" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["0802EE7E543F5DF8"]
+			id: "378B30AD035BF29C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "1B68C0AD5C771A79"
+				item: {
+					count: 1
+					id: "draconicevolution:wyvern_core"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "5F3F6CEFD8736783"
+				item: { components: { "draconicevolution:config_properties": [ ], "draconicevolution:module_entities": [ ], "draconicevolution:provider_identity": [I; 471812257, -100840665, -1504107736, -1301655662 ] }, count: 1, id: "draconicevolution:wyvern_chestpiece" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["0802EE7E543F5DF8"]
+			id: "3553FB001EA0444A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "73488CCB7FAB59D9"
+				item: {
+					count: 1
+					id: "draconicevolution:wyvern_energy_core"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "23EAB17E3AAFD2E8"
+				item: { components: { "draconicevolution:config_properties": [ [ { "": "BOOLEAN" }, { default_value: 0b, formatter: "true_false", name: "charge_held_item", show_on_hud: 1b, value: 0b } ], [ { "": "BOOLEAN" }, { default_value: 0b, formatter: "true_false", name: "charge_armor", show_on_hud: 1b, value: 0b } ], [ { "": "BOOLEAN" }, { default_value: 0b, formatter: "true_false", name: "charge_hot_bar", show_on_hud: 1b, value: 0b } ], [ { "": "BOOLEAN" }, { default_value: 0b, formatter: "true_false", name: "charge_main", show_on_hud: 1b, value: 0b } ], [ { "": "BOOLEAN" }, { default_value: 0b, formatter: "true_false", name: "charge_curios", show_on_hud: 1b, value: 0b } ] ], "draconicevolution:module_entities": [ ], "draconicevolution:provider_identity": [I; 1116665213, -1565833612, -1253476714, -1392746950 ] }, count: 1, id: "draconicevolution:wyvern_capacitor" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["09AF64F3F5D6BD5D"]
+			id: "70C143F040CDA37D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "350F57C084B0DC8B"
+					item: {
+						count: 1
+						id: "draconicevolution:draconic_energy_core"
+					}
+					type: "item"
+				}
+				{
+					id: "204C7109A5015DF6"
+					item: {
+						count: 1
+						id: "draconicevolution:awakened_core"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "7FEF9C940F454D9B"
+				item: { components: { "draconicevolution:attribute_data": { damage: 14.75d, speed: 1.0d }, "draconicevolution:config_properties": [[ { "": "DECIMAL" }, { formatter: "percent_1", max: 1.0d, min: 0.0d, name: "mining_speed", show_on_hud: 1b, value: 1.0d } ]], "draconicevolution:destroy_speed_data": { aoeSetting: 0.0f, multiplier: 0.0f, speedSetting: 1.0f }, "draconicevolution:module_entities": [ ], "draconicevolution:provider_identity": [I; -1325916685, 695420587, -1545309030, -220059263 ] }, count: 1, id: "draconicevolution:draconic_staff" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0408F0F6B1F88A56"]
+			id: "2B6123BD19B19396"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "7252AED039F24C48"
+				item: {
+					count: 1
+					id: "draconicevolution:large_chaos_frag"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "3EB71298AB7A29AD"
+				item: { components: { "draconicevolution:config_properties": [ ], "draconicevolution:module_entities": [ ], "draconicevolution:provider_identity": [I; 1391747413, -709013862, -1275939437, -514485834 ] }, count: 1, id: "draconicevolution:chaotic_chestpiece" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["70C143F040CDA37D"]
+			id: "03693C055D59984A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "602726ED326D02AD"
+					item: {
+						count: 1
+						id: "draconicevolution:chaotic_core"
+					}
+					type: "item"
+				}
+				{
+					id: "007D7BE5418EC083"
+					item: {
+						count: 1
+						id: "draconicevolution:item_chaotic_energy"
+					}
+					type: "item"
+				}
+				{
+					id: "78CB5AB21444F9D3"
+					item: {
+						count: 1
+						id: "draconicevolution:chaos_shard"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "5BBC33AFE6890791"
+				item: { components: { "draconicevolution:attribute_data": { damage: 21.5d, speed: 1.0d }, "draconicevolution:config_properties": [[ { "": "DECIMAL" }, { formatter: "percent_1", max: 1.0d, min: 0.0d, name: "mining_speed", show_on_hud: 1b, value: 1.0d } ]], "draconicevolution:destroy_speed_data": { aoeSetting: 0.0f, multiplier: 0.0f, speedSetting: 1.0f }, "draconicevolution:module_entities": [ ], "draconicevolution:provider_identity": [I; -536260443, -758101790, -1162969029, 1774391104 ] }, count: 1, id: "draconicevolution:chaotic_staff" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3553FB001EA0444A"]
+			id: "46899569BDC8E158"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "14D2229D3859F753"
+				item: {
+					count: 1
+					id: "draconicevolution:draconic_energy_core"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "69E7AF8CBD066823"
+				item: { components: { "draconicevolution:config_properties": [ [ { "": "BOOLEAN" }, { default_value: 0b, formatter: "true_false", name: "charge_held_item", show_on_hud: 1b, value: 0b } ], [ { "": "BOOLEAN" }, { default_value: 0b, formatter: "true_false", name: "charge_armor", show_on_hud: 1b, value: 0b } ], [ { "": "BOOLEAN" }, { default_value: 0b, formatter: "true_false", name: "charge_hot_bar", show_on_hud: 1b, value: 0b } ], [ { "": "BOOLEAN" }, { default_value: 0b, formatter: "true_false", name: "charge_main", show_on_hud: 1b, value: 0b } ], [ { "": "BOOLEAN" }, { default_value: 0b, formatter: "true_false", name: "charge_curios", show_on_hud: 1b, value: 0b } ] ], "draconicevolution:module_entities": [ ], "draconicevolution:provider_identity": [I; -1472233685, 877285300, -1807933755, -77384887 ] }, count: 1, id: "draconicevolution:draconic_capacitor" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["46899569BDC8E158"]
+			id: "247E8F714A197C06"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4E87C3BEEBA73D97"
+				item: {
+					count: 1
+					id: "draconicevolution:item_chaotic_energy"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "4E5592F484069274"
+				item: { components: { "draconicevolution:config_properties": [ [ { "": "BOOLEAN" }, { default_value: 0b, formatter: "true_false", name: "charge_held_item", show_on_hud: 1b, value: 0b } ], [ { "": "BOOLEAN" }, { default_value: 0b, formatter: "true_false", name: "charge_armor", show_on_hud: 1b, value: 0b } ], [ { "": "BOOLEAN" }, { default_value: 0b, formatter: "true_false", name: "charge_hot_bar", show_on_hud: 1b, value: 0b } ], [ { "": "BOOLEAN" }, { default_value: 0b, formatter: "true_false", name: "charge_main", show_on_hud: 1b, value: 0b } ], [ { "": "BOOLEAN" }, { default_value: 0b, formatter: "true_false", name: "charge_curios", show_on_hud: 1b, value: 0b } ] ], "draconicevolution:module_entities": [ ], "draconicevolution:provider_identity": [I; -186116388, 1958563817, -1539321019, 304834848 ] }, count: 1, id: "draconicevolution:chaotic_capacitor" }
+				type: "item"
+			}]
+			x: -7.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["378B30AD035BF29C"]
+			id: "0408F0F6B1F88A56"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "40F763EBEABE63A6"
+				item: {
+					count: 1
+					id: "draconicevolution:awakened_core"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "0800351BC62E7C46"
+				item: { components: { "draconicevolution:config_properties": [ ], "draconicevolution:module_entities": [ ], "draconicevolution:provider_identity": [I; 1867725284, 1463568228, -1742902364, 868425734 ] }, count: 1, id: "draconicevolution:draconic_chestpiece" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["1EC346E27B2AD3E6"]
+			id: "0084268435F2072D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 16
+				id: "6350760738667059"
+				item: {
+					count: 1
+					id: "minecraft:ender_pearl"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "239060AD2A307482"
+				item: { count: 1, id: "draconicevolution:advanced_dislocator" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["6680A605F2660FA1"]
+			icon: {
+				id: "draconicevolution:energy_core"
+			}
+			id: "18EF8810D3716C7D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 64
+				id: "62B5F7C1AAAAC7D6"
+				item: {
+					count: 1
+					id: "minecraft:nether_star"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "2A5356548907C287"
+					item: { count: 1, id: "draconicevolution:energy_core" }
+					type: "item"
+				}
+				{
+					count: 36L
+					id: "2A1E9438326ED9CF"
+					item: { count: 1, id: "draconicevolution:energy_core_stabilizer" }
+					type: "item"
+				}
+				{
+					count: 786L
+					id: "6CA94F2FCCA41C2D"
+					item: { count: 1, id: "draconicevolution:draconium_block" }
+					type: "item"
+				}
+				{
+					count: 378L
+					id: "3D0A9DE2E99C4BB0"
+					item: { count: 1, id: "draconicevolution:awakened_draconium_block" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "276A9D9D18686064"
+					item: { count: 1, id: "draconicevolution:energy_pylon" }
+					type: "item"
+				}
+			]
+			x: -2.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["0802EE7E543F5DF8"]
+			id: "56B77336BEE808FF"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "0E24F535B6A5E09C"
+				item: {
+					count: 1
+					id: "draconicevolution:wyvern_core"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "61F7AD7FAA3D9587"
+				item: { components: { "draconicevolution:config_properties": [ ], "draconicevolution:module_entities": [ ], "draconicevolution:provider_identity": [I; -1681253026, -902479749, -1717110135, 819940920 ] }, count: 1, id: "draconicevolution:wyvern_bow" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["56B77336BEE808FF"]
+			id: "21F5FC8E8A7516A3"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "094DEBD2C5F4B4F4"
+				item: {
+					count: 1
+					id: "draconicevolution:draconic_energy_core"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "04C0B56C5312CC36"
+				item: { components: { "draconicevolution:config_properties": [ ], "draconicevolution:module_entities": [ ], "draconicevolution:provider_identity": [I; 372664551, 1910721026, -1230250720, -1691869234 ] }, count: 1, id: "draconicevolution:draconic_bow" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["21F5FC8E8A7516A3"]
+			id: "61CB6B43292A6D49"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5EED71398A7DFF22"
+				item: {
+					count: 1
+					id: "draconicevolution:chaotic_energy_core"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "0F54AEA1BA7B0EB5"
+				item: { components: { "draconicevolution:config_properties": [ ], "draconicevolution:module_entities": [ ], "draconicevolution:provider_identity": [I; 1903675399, -791329479, -1666277219, 895005761 ] }, count: 1, id: "draconicevolution:chaotic_bow" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 3.0d
+		}
+		{
+			id: "47A5B1C93B5B3828"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "40B725B911D5C830"
+				type: "checkmark"
+			}]
+			x: 0.5d
+			y: 0.0d
+		}
+	]
+}

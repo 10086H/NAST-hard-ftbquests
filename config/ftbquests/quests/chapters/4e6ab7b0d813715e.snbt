@@ -1,0 +1,853 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "4e6ab7b0d813715e"
+	group: "4A2D5939B63E9A0F"
+	icon: {
+		id: "mekanismsun:artificial_sun_casing"
+	}
+	id: "4E6AB7B0D813715E"
+	images: [{
+		click_action: "none:"
+		height: 100.0d
+		id: "49108C23CBF647FD"
+		image: "ftbquests:textures/picture/beij.png"
+		quest_enhance_exclude_from_box_selection: 0b
+		rotation: 0.0d
+		width: 100.0d
+		x: 5.5d
+		y: -5.5d
+	}]
+	order_index: 9
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			id: "332CDF5059F52802"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6D2DB0D1B185F891"
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "12257427521C772C"
+					item: { count: 1, id: "mekanism:ingot_uranium" }
+					type: "item"
+				}
+				{
+					id: "6913A3F966B7A4D0"
+					item: { count: 1, id: "bigreactors:graphite_ingot" }
+					type: "item"
+				}
+			]
+			x: -4.5d
+			y: -6.5d
+		}
+		{
+			id: "695F1432ED9A7D26"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "63BFB421275654F1"
+				item: {
+					count: 1
+					id: "bigreactors:yellorium_block"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "27EE5CE586394B1A"
+					item: { count: 1, id: "bigreactors:basic_reactorpowertapfe_active" }
+					type: "item"
+				}
+				{
+					id: "2AB28B1DC4F24D91"
+					item: { count: 1, id: "bigreactors:basic_reactorcasing" }
+					type: "item"
+				}
+				{
+					id: "5148E81B71CB9E3E"
+					item: { count: 1, id: "bigreactors:basic_reactorcontroller" }
+					type: "item"
+				}
+				{
+					id: "2467957421D58772"
+					item: { count: 1, id: "bigreactors:basic_reactorcontrolrod" }
+					type: "item"
+				}
+				{
+					id: "49CFA6ED2FEE68AB"
+					item: { count: 1, id: "bigreactors:basic_reactorfuelrod" }
+					type: "item"
+				}
+				{
+					id: "06753530C6497BF1"
+					item: { count: 1, id: "bigreactors:basic_reactorsolidaccessport" }
+					type: "item"
+				}
+			]
+			x: -3.5d
+			y: -6.5d
+		}
+		{
+			id: "117B337CC55DE06E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 4
+					id: "1F41A5EE019987E6"
+					item: {
+						count: 1
+						id: "bigreactors:yellorium_block"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7B276453AC17CCB9"
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "12B825D3B5A0BA1C"
+					item: { count: 1, id: "bigreactors:reinforced_reactorpowertapfe_active" }
+					type: "item"
+				}
+				{
+					id: "2C9E2D856C91021A"
+					item: { count: 1, id: "bigreactors:reinforced_reactorsolidaccessport" }
+					type: "item"
+				}
+				{
+					id: "582009E74CE0F59B"
+					item: { count: 1, id: "bigreactors:reinforced_reactorcasing" }
+					type: "item"
+				}
+				{
+					id: "3BD1AE028484BB70"
+					item: { count: 1, id: "bigreactors:reinforced_reactorcontroller" }
+					type: "item"
+				}
+				{
+					id: "2B6ADA9F1F500203"
+					item: { count: 1, id: "bigreactors:reinforced_reactorcontrolrod" }
+					type: "item"
+				}
+				{
+					id: "469FD66A51346DDF"
+					item: { count: 1, id: "bigreactors:reinforced_reactorfuelrod" }
+					type: "item"
+				}
+				{
+					id: "2C44609ED4BF8BCA"
+					item: { count: 1, id: "bigreactors:reinforced_reactorfluidaccessport" }
+					type: "item"
+				}
+			]
+			x: -2.5d
+			y: -6.5d
+		}
+		{
+			id: "222439C45FF0B8AB"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "17A4B64152FA7B51"
+					item: {
+						count: 1
+						id: "bigreactors:yellorium_block"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4F708BAB01B47CCC"
+					type: "choice"
+				}
+			]
+			tasks: [
+				{
+					id: "50D5B577345A3AFB"
+					item: { count: 1, id: "bigreactors:fluidizercasing" }
+					type: "item"
+				}
+				{
+					id: "67053CB7260E169C"
+					item: { count: 1, id: "bigreactors:fluidizerpowerport" }
+					type: "item"
+				}
+				{
+					id: "6CC0B22E58B4F8D3"
+					item: { count: 1, id: "bigreactors:fluidizeroutputport" }
+					type: "item"
+				}
+				{
+					id: "2E9C01CB7B838A35"
+					item: { components: { "zerocore:itemstacks": { stacks: [{ }] } }, count: 1, id: "bigreactors:fluidizersolidinjector" }
+					type: "item"
+				}
+				{
+					id: "79201495419CD975"
+					item: { count: 1, id: "bigreactors:fluidizercontroller" }
+					type: "item"
+				}
+			]
+			x: -1.5d
+			y: -6.5d
+		}
+		{
+			id: "0043DF3EFD9C7B2E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "04250190AC8B7517"
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "60CBB19CF9BCCE75"
+					item: { count: 1, id: "bigreactors:reprocessorcontroller" }
+					type: "item"
+				}
+				{
+					id: "1FAFD15CCA0E93A6"
+					item: { count: 1, id: "bigreactors:reprocessorcasing" }
+					type: "item"
+				}
+				{
+					id: "3DA5B9F696115AA3"
+					item: { count: 1, id: "bigreactors:reprocessorcollector" }
+					type: "item"
+				}
+				{
+					id: "2381A186D95CB3EC"
+					item: { count: 1, id: "bigreactors:reprocessorwasteinjector" }
+					type: "item"
+				}
+				{
+					id: "00B5A22DD84EA391"
+					item: { count: 1, id: "bigreactors:reprocessorfluidinjector" }
+					type: "item"
+				}
+				{
+					id: "4A74616E88B2DD58"
+					item: { count: 1, id: "bigreactors:reprocessoroutputport" }
+					type: "item"
+				}
+				{
+					id: "19BEED61AE431323"
+					item: { count: 1, id: "bigreactors:reprocessorpowerport" }
+					type: "item"
+				}
+			]
+			x: -0.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["695F1432ED9A7D26"]
+			id: "3E8F581E2AAD022F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "630E3489514DA627"
+				item: {
+					count: 1
+					id: "bigreactors:cyanite_ingot"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "59CAB8E3F7F7CBDF"
+				item: { count: 1, id: "bigreactors:cyanite_ingot" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["3E8F581E2AAD022F"]
+			id: "6FFB3BBFB9E4432B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "5596F7717F5FE547"
+				item: {
+					count: 1
+					id: "bigreactors:blutonium_ingot"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "4F27FA539BDC0289"
+				item: { count: 1, id: "bigreactors:blutonium_ingot" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["6FFB3BBFB9E4432B"]
+			id: "7603152828FE3600"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "401059B1F2022ABF"
+				item: {
+					count: 1
+					id: "bigreactors:magentite_ingot"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "4B93A9CC25A69854"
+				item: { count: 1, id: "bigreactors:magentite_ingot" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -4.0d
+		}
+		{
+			id: "54FE42E1AFF92334"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "3F86E9DE238518DE"
+				type: "checkmark"
+			}]
+			x: -7.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["6D3E94C9C7E9DD83"]
+			id: "34887796FBF6BE55"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "362B4DA3F105B385"
+				item: {
+					count: 1
+					id: "bigreactors:ridiculite_ingot"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "7B80392CF1DBAB9E"
+				item: { count: 1, id: "bigreactors:ridiculite_ingot" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["6FFB3BBFB9E4432B"]
+			id: "6D3E94C9C7E9DD83"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "459F29CB4C29BD4B"
+				item: {
+					count: 1
+					id: "bigreactors:ludicrite_ingot"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "2C4139CEB5C50F8C"
+				item: { count: 1, id: "bigreactors:ludicrite_ingot" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["332CDF5059F52802"]
+			id: "4212AAAEED8CDDF0"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "10B4C080750EA1F1"
+				type: "random"
+			}]
+			tasks: [{
+				id: "543166EE44846F36"
+				item: { count: 1, id: "bigreactors:yellorium_ingot" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: -5.0d
+		}
+		{
+			dependencies: [
+				"4212AAAEED8CDDF0"
+				"6FFB3BBFB9E4432B"
+			]
+			hide_dependency_lines: true
+			id: "5A6E9944014CEA0C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "3020EF8837B941CD"
+				item: {
+					count: 1
+					id: "bigreactors:blutonium_ingot"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "77D6699627877AF4"
+				item: { count: 1, id: "bigreactors:verderium_bucket" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["5A6E9944014CEA0C"]
+			id: "416B909C4FA306A5"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "548B938091D9336F"
+				item: {
+					count: 1
+					id: "bigreactors:insanite_ingot"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "0F9F6A4F4E23BD57"
+				item: { count: 1, id: "bigreactors:rossinite_bucket" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["416B909C4FA306A5"]
+			hide_dependency_lines: true
+			id: "151C17B4CDC59D10"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 8
+				id: "6579B3F589224C36"
+				item: {
+					count: 1
+					id: "bigreactors:inanite_ingot"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "0BDD60714F8FDE90"
+				item: { count: 1, id: "bigreactors:inanite_ingot" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["416B909C4FA306A5"]
+			hide_dependency_lines: true
+			id: "4950C0A38CCEEE9F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 8
+				id: "33ACBF43DFB906FE"
+				item: {
+					count: 1
+					id: "bigreactors:insanite_ingot"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "1FB9673D55C71BF7"
+				item: { count: 1, id: "bigreactors:insanite_ingot" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -3.0d
+		}
+		{
+			id: "64802FA8C33686F3"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0688EB67C91BDC79"
+				type: "random"
+			}]
+			tasks: [{
+				id: "4ECB2B945E90DB25"
+				item: { count: 1, id: "bigreactors:benitoite_crystal" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: -5.0d
+		}
+		{
+			dependencies: [
+				"4950C0A38CCEEE9F"
+				"7603152828FE3600"
+			]
+			hide_dependency_lines: true
+			id: "1BC269FB2DA7481B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 64
+					id: "7E703F30D4AE425D"
+					item: {
+						count: 1
+						id: "bigreactors:yellorium_block"
+					}
+					type: "item"
+				}
+				{
+					id: "1AC69E6B61434BB6"
+					item: {
+						count: 1
+						id: "bigreactors:energycore"
+					}
+					type: "item"
+				}
+			]
+			size: 2.0d
+			tasks: [{
+				id: "25399039B9ABFF10"
+				item: { count: 1, id: "bigreactors:energycore" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["4950C0A38CCEEE9F"]
+			hide_dependency_lines: true
+			id: "56117363079BB3A5"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 64
+					id: "16E9590F104D3575"
+					item: {
+						count: 1
+						id: "bigreactors:yellorium_block"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "2E9F1BEE0BD58771"
+					item: {
+						count: 1
+						id: "bigreactors:energycore"
+					}
+					type: "item"
+				}
+			]
+			size: 2.0d
+			tasks: [{
+				id: "17514A0FDDB89D80"
+				item: { count: 1, id: "bigreactors:energizercell" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["117B337CC55DE06E"]
+			hide_dependency_lines: true
+			id: "425F38ED0F0934B6"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 8
+				id: "0926BA3A51729D5B"
+				item: {
+					count: 1
+					id: "bigreactors:insanite_ingot"
+				}
+				type: "item"
+			}]
+			size: 2.0d
+			tasks: [
+				{
+					id: "746C68269D45E33E"
+					item: { count: 1, id: "bigreactors:reinforced_turbinecontroller" }
+					type: "item"
+				}
+				{
+					count: 64L
+					id: "2FD2C61B804E3CA4"
+					item: { count: 1, id: "bigreactors:reinforced_turbinecasing" }
+					type: "item"
+				}
+				{
+					count: 64L
+					id: "575043B339D74CFF"
+					item: { count: 1, id: "bigreactors:reinforced_turbinecasing" }
+					type: "item"
+				}
+				{
+					count: 13L
+					id: "5935DF3A372DD70C"
+					item: { count: 1, id: "bigreactors:reinforced_turbinecasing" }
+					type: "item"
+				}
+				{
+					count: 64L
+					id: "2DE240E8589501CF"
+					item: { count: 1, id: "bigreactors:reinforced_turbineglass" }
+					type: "item"
+				}
+				{
+					count: 64L
+					id: "0402F8F04B282296"
+					item: { count: 1, id: "bigreactors:reinforced_turbineglass" }
+					type: "item"
+				}
+				{
+					count: 64L
+					id: "128B223A8DEAE0F8"
+					item: { count: 1, id: "bigreactors:reinforced_turbineglass" }
+					type: "item"
+				}
+				{
+					count: 20L
+					id: "1D40B6CF0E9F08F0"
+					item: { count: 1, id: "bigreactors:reinforced_turbineglass" }
+					type: "item"
+				}
+				{
+					id: "4C1097E684F5B345"
+					item: { count: 1, id: "bigreactors:reinforced_turbinerotorbearing" }
+					type: "item"
+				}
+				{
+					count: 11L
+					id: "516FDAD521D2967E"
+					item: { count: 1, id: "bigreactors:reinforced_turbinerotorshaft" }
+					type: "item"
+				}
+				{
+					count: 64L
+					id: "5C2C52B577CD0171"
+					item: { count: 1, id: "bigreactors:reinforced_turbinerotorblade" }
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "650AC7B12773A753"
+					item: { count: 1, id: "bigreactors:reinforced_turbinerotorblade" }
+					type: "item"
+				}
+				{
+					id: "7C1282922E89A1D8"
+					item: { count: 1, id: "bigreactors:reinforced_turbinefluidport_forge_active" }
+					type: "item"
+				}
+				{
+					id: "02894E6E4EAF5A8A"
+					item: { count: 1, id: "bigreactors:reinforced_turbinefluidport_forge_active" }
+					type: "item"
+				}
+				{
+					id: "260B4725AA06D892"
+					item: { count: 1, id: "bigreactors:reinforced_turbinefluidport_forge_passive" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "67C833B870AA1653"
+					item: { count: 1, id: "bigreactors:insanite_block" }
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: -10.0d
+		}
+		{
+			dependencies: ["6CEE55DADB929FFC"]
+			id: "3FA5D526AA5B340E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 16
+				id: "41A4E7737BDFB69E"
+				item: {
+					count: 1
+					id: "powah:uraninite_block"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "3553FEFEF9B25277"
+				item: { count: 1, id: "powah:reactor_basic" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -6.5d
+		}
+		{
+			id: "6CEE55DADB929FFC"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 8
+				id: "3F363BA861CB04B7"
+				item: {
+					count: 1
+					id: "powah:uraninite"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "24655BB12EE856B1"
+				item: { count: 1, id: "powah:reactor_starter" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["3FA5D526AA5B340E"]
+			id: "50F39D0A34A04449"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 32
+				id: "2738E26D040ACF98"
+				item: {
+					count: 1
+					id: "powah:uraninite"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "3209423171E270DD"
+				item: { count: 1, id: "powah:reactor_hardened" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["50F39D0A34A04449"]
+			id: "188E329F3DCDC210"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 64
+				id: "10ED09E4A15B8F0B"
+				item: {
+					count: 1
+					id: "powah:uraninite"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "675D64FF819484B8"
+				item: { count: 1, id: "powah:reactor_blazing" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["188E329F3DCDC210"]
+			id: "18E79D03161F7CE2"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 8
+				id: "17A3C9D8A3C747E7"
+				item: {
+					count: 1
+					id: "powah:uraninite_block"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "114474B02E93F474"
+				item: { count: 1, id: "powah:reactor_niotic" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["18E79D03161F7CE2"]
+			id: "324F9E87A508CCE2"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 32
+				id: "75117907EF8196DE"
+				item: {
+					count: 1
+					id: "powah:uraninite_block"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "4DA1C4F01DD3F70D"
+				item: { count: 1, id: "powah:reactor_spirited" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["324F9E87A508CCE2"]
+			id: "31BB037433188ED8"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 64
+				id: "452FB090047C3ADC"
+				item: {
+					count: 1
+					id: "powah:uraninite_block"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "3D803240AA3536BE"
+				item: { count: 1, id: "powah:reactor_nitro" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -3.5d
+		}
+		{
+			id: "3E0E259679124818"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "50C75E07BC649986"
+				item: {
+					count: 1
+					id: "draconicevolution:chaotic_core"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 8.0d
+			tasks: [
+				{
+					count: 60L
+					id: "39A284F5BE24DAAC"
+					item: { count: 1, id: "mekanismsun:artificial_sun_casing" }
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "70C09150B839264D"
+					item: { count: 1, id: "mekanismsun:artificial_sun_port" }
+					type: "item"
+				}
+				{
+					count: 123L
+					id: "4AA337066D5F85CA"
+					item: { count: 1, id: "mekanism:structural_glass" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: -5.5d
+		}
+	]
+}

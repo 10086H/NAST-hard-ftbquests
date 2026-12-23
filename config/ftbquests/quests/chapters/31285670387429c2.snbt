@@ -1,0 +1,694 @@
+{
+	autofocus_id: "008A78FED0994712"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "31285670387429c2"
+	group: ""
+	icon: {
+		components: {
+			"ftbquests:icon": "ftbquests:textures/picture/nast.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "31285670387429C2"
+	images: [
+		{
+			click_action: "none:quest_enhance:text_v3:1.0:17:minecraft:default！！！注意 ！！！"
+			color: 11141120
+			height: 0.4583333333333333d
+			id: "035778502910EB45"
+			image: ""
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 2.75d
+			x: 3.0d
+			y: -2.0d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:1.0:17:minecraft:default本整合包属于多模组魔改包，因此任务书会相对繁琐"
+			color: 16733695
+			height: 0.4583333333333333d
+			id: "720D2C1537DB6D3E"
+			image: ""
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 7.75d
+			x: 3.0d
+			y: -1.5d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:1.0:17:minecraft:uniform但请你一定要完整阅读，很多重要知识点是写在任务书里的"
+			color: 16733695
+			height: 0.4583333333333333d
+			id: "78D38D5B054C2803"
+			image: ""
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 8.75d
+			x: 3.0d
+			y: -1.0d
+		}
+	]
+	order_index: 0
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			can_repeat: true
+			dependencies: ["3BDA2DA0AB71CB40"]
+			icon: {
+				components: {
+					"mekanism:energy": {
+						energy_containers: [L;60000L]
+					}
+				}
+				id: "mekanism:network_reader"
+			}
+			id: "364AFD065377F548"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "460CA946E2232435"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [{
+				id: "1D19C9878782F9D2"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: -10.0d
+		}
+		{
+			dependencies: ["27EC1B62B29FE6A2"]
+			icon: {
+				components: {
+					"ftbquests:icon": "ftbquests:textures/picture/libao.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "14E825033096012D"
+			quest_enhance_disable_scroll_paging: false
+			quest_enhance_quest_view_background: "ftbquests:textures/picture/beij.png"
+			rewards: [
+				{
+					advancement: "minecraft:story/root"
+					criterion: ""
+					icon: {
+						components: {
+							"ftbquests:icon": "ftbquests:textures/picture/nast.png"
+						}
+						id: "ftbquests:custom_icon"
+					}
+					id: "56C09882B4F4D5FC"
+					type: "advancement"
+				}
+				{
+					auto: "enabled"
+					id: "7CEAB415937DA72F"
+					item: {
+						components: {
+							"ae2netanalyser:tick_config": {
+								duration: 60
+								op1: 1b
+								op2: 1b
+								op3: 1b
+								op4: 1b
+							}
+						}
+						count: 1
+						id: "ae2netanalyser:tick_analyser"
+					}
+					type: "item"
+				}
+				{
+					auto: "enabled"
+					id: "62560BE4358C1453"
+					item: {
+						components: {
+							"minecraft:enchantments": {
+								levels: {
+									"minecraft:efficiency": 9
+									"minecraft:sharpness": 9
+								}
+							}
+							"minecraft:unbreakable": { }
+						}
+						count: 1
+						id: "mekanismtools:osmium_paxel"
+					}
+					type: "item"
+				}
+				{
+					auto: "enabled"
+					id: "7BF75DD345302BAE"
+					item: {
+						components: {
+							"minecraft:container": [
+								{
+									item: {
+										count: 1
+										id: "mekanism:ultimate_energy_cube"
+									}
+									slot: 0
+								}
+								{
+									item: {
+										count: 64
+										id: "mekanism:basic_universal_cable"
+									}
+									slot: 1
+								}
+								{
+									item: {
+										count: 10
+										id: "mekanismgenerators:wind_generator"
+									}
+									slot: 2
+								}
+								{
+									item: {
+										count: 1
+										id: "ae2:wireless_crafting_terminal"
+									}
+									slot: 3
+								}
+								{
+									item: {
+										count: 64
+										id: "ae2:logic_processor"
+									}
+									slot: 4
+								}
+								{
+									item: {
+										count: 64
+										id: "ae2:calculation_processor"
+									}
+									slot: 5
+								}
+								{
+									item: {
+										count: 64
+										id: "ae2:engineering_processor"
+									}
+									slot: 6
+								}
+								{
+									item: {
+										count: 10
+										id: "ae2:cell_component_4k"
+									}
+									slot: 7
+								}
+								{
+									item: {
+										count: 10
+										id: "ae2:item_cell_housing"
+									}
+									slot: 8
+								}
+								{
+									item: {
+										count: 64
+										id: "ae2:formation_core"
+									}
+									slot: 9
+								}
+								{
+									item: {
+										count: 64
+										id: "ae2:annihilation_core"
+									}
+									slot: 10
+								}
+								{
+									item: {
+										count: 64
+										id: "ae2:fluix_smart_cable"
+									}
+									slot: 11
+								}
+								{
+									item: {
+										count: 64
+										id: "ae2:purple_glass_cable"
+									}
+									slot: 12
+								}
+								{
+									item: {
+										count: 64
+										id: "ae2:fluix_smart_dense_cable"
+									}
+									slot: 13
+								}
+								{
+									item: {
+										count: 1
+										id: "ae2:crafting_terminal"
+									}
+									slot: 14
+								}
+								{
+									item: {
+										count: 1
+										id: "ae2:terminal"
+									}
+									slot: 15
+								}
+								{
+									item: {
+										count: 5
+										id: "ae2:inscriber"
+									}
+									slot: 16
+								}
+								{
+									item: {
+										count: 1
+										id: "ae2:wireless_access_point"
+									}
+									slot: 17
+								}
+								{
+									item: {
+										count: 5
+										id: "ae2:charger"
+									}
+									slot: 18
+								}
+								{
+									item: {
+										count: 8
+										id: "ae2:controller"
+									}
+									slot: 19
+								}
+								{
+									item: {
+										count: 1
+										id: "ae2:drive"
+									}
+									slot: 20
+								}
+								{
+									item: {
+										count: 10
+										id: "ae2:interface"
+									}
+									slot: 21
+								}
+								{
+									item: {
+										count: 10
+										id: "ae2:pattern_provider"
+									}
+									slot: 22
+								}
+								{
+									item: {
+										count: 10
+										id: "ae2:molecular_assembler"
+									}
+									slot: 23
+								}
+							]
+						}
+						count: 1
+						id: "minecraft:chest"
+					}
+					type: "item"
+				}
+				{
+					auto: "enabled"
+					id: "2CB5DAA0B2F80BA8"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:diamond_backpack"
+					}
+					type: "item"
+				}
+				{
+					auto: "enabled"
+					id: "1A538C6965F0C318"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:advanced_magnet_upgrade"
+					}
+					type: "item"
+				}
+				{
+					auto: "enabled"
+					count: 2
+					id: "00064193B4F7FBE0"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:stack_upgrade_tier_2"
+					}
+					type: "item"
+				}
+				{
+					count: 64
+					id: "796D5460E01B1524"
+					item: {
+						count: 1
+						id: "minecraft:golden_carrot"
+					}
+					type: "item"
+				}
+				{
+					id: "673D7A20A3D5C116"
+					item: {
+						count: 1
+						id: "tiab:time_in_a_bottle"
+					}
+					type: "item"
+				}
+				{
+					id: "1D97598D1D8922A4"
+					item: {
+						components: {
+							"ftbquests:missing_item": "treeoflight:exploration_controller"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "23FFBC72D43AB9B0"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["008A78FED0994712"]
+			icon: {
+				id: "ftbquests:book"
+			}
+			id: "1B203F4E0F4B838B"
+			quest_enhance_disable_scroll_paging: false
+			quest_enhance_quest_view_background: "ftbquests:textures/picture/beij.png"
+			rewards: [{
+				id: "7EBEB72472F829A0"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "3DEF9513228AECE2"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["3BDA2DA0AB71CB40"]
+			icon: {
+				id: "ae2netanalyser:tick_analyser"
+			}
+			id: "157B65154C503B8B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "42313374B2825069"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "0A63ADD548AC1886"
+					type: "checkmark"
+				}
+				{
+					id: "1F6CE50BC94E6551"
+					item: { count: 1, id: "ae2netanalyser:tick_analyser" }
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: -10.0d
+		}
+		{
+			dependencies: ["008A78FED0994712"]
+			id: "3BDA2DA0AB71CB40"
+			quest_enhance_disable_scroll_paging: false
+			quest_enhance_quest_view_background: "ftbquests:textures/picture/beij.png"
+			tasks: [{
+				id: "49D0E789CEA62212"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: -10.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "ftbquests:textures/picture/nast.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "008A78FED0994712"
+			quest_enhance_disable_scroll_paging: false
+			quest_enhance_quest_view_background: "ftbquests:textures/picture/beij.png"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/gamerule keepInventory true"
+					id: "364ABA15086F2896"
+					permission_level: 4
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					command: "/gamerule mobGriefing false"
+					id: "2DCD8819636A8905"
+					permission_level: 4
+					type: "command"
+				}
+			]
+			shape: "gear"
+			size: 2.6875d
+			tasks: [{
+				id: "45B7BA54A2283741"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["008A78FED0994712"]
+			icon: {
+				components: {
+					"ftbquests:icon": "ftbquests:textures/picture/tweakerge.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "41693969C059BFDE"
+			quest_enhance_disable_scroll_paging: false
+			quest_enhance_quest_view_background: "ftbquests:textures/picture/beij.png"
+			rewards: [{
+				id: "29C8D84AB8A98FF4"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "422C3476C915FDBF"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["008A78FED0994712"]
+			icon: {
+				components: {
+					"ftbquests:icon": "ftbquests:textures/picture/simple_backups.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "564D930BDDC87650"
+			quest_enhance_disable_scroll_paging: false
+			quest_enhance_quest_view_background: "ftbquests:textures/picture/beij.png"
+			rewards: [{
+				id: "43D93579F9B46109"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "1798F362F7B94CB9"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: -10.0d
+		}
+		{
+			dependencies: ["008A78FED0994712"]
+			icon: {
+				components: {
+					"ftbquests:icon": "ftbquests:textures/picture/ftbe.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "7450AB5826EFF47C"
+			quest_enhance_disable_scroll_paging: false
+			quest_enhance_quest_view_background: "ftbquests:textures/picture/beij.png"
+			rewards: [{
+				id: "5BF373CCD4686D49"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "435A9B916E28788D"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["008A78FED0994712"]
+			icon: {
+				id: "explorerscompass:explorerscompass"
+			}
+			id: "1CDD4BE54AC3D63B"
+			quest_enhance_disable_scroll_paging: false
+			quest_enhance_quest_view_background: "ftbquests:textures/picture/beij.png"
+			rewards: [
+				{
+					id: "25F3C2D40AEE5DA0"
+					item: {
+						count: 1
+						id: "naturescompass:naturescompass"
+					}
+					type: "item"
+				}
+				{
+					id: "7E5A770A3EC9E7E8"
+					item: {
+						count: 1
+						id: "explorerscompass:explorerscompass"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "6D15C0FFE1A3548E"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: -8.5d
+		}
+		{
+			dependencies: ["008A78FED0994712"]
+			icon: {
+				components: {
+					"ftbquests:icon": "ftbquests:textures/picture/ftb_chunks.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "0BE66612E2426645"
+			quest_enhance_disable_scroll_paging: false
+			quest_enhance_quest_view_background: "ftbquests:textures/picture/beij.png"
+			rewards: [{
+				id: "47864C4353AE110F"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "2B94FF3C30E212D8"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -8.5d
+		}
+		{
+			dependencies: ["008A78FED0994712"]
+			icon: {
+				components: {
+					"ftbquests:icon": "visual_keybinder:textures/gui/sprites/icon_highlighted.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "02114DA689D92B33"
+			quest_enhance_disable_scroll_paging: false
+			quest_enhance_quest_view_background: "ftbquests:textures/picture/beij.png"
+			rewards: [{
+				id: "484DDF15C0F67A92"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "3525AF119C29BF0B"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["008A78FED0994712"]
+			hide_dependency_lines: false
+			icon: {
+				components: {
+					"ftbquests:icon": "ftbquests:textures/picture/baike.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "284BBD86ADA8A752"
+			quest_enhance_disable_scroll_paging: false
+			quest_enhance_quest_view_background: "ftbquests:textures/picture/beij.png"
+			rewards: [{
+				id: "3B12DE8DE708D699"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "0E88CC078C62B2B7"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -10.0d
+		}
+		{
+			dependencies: [
+				"1CDD4BE54AC3D63B"
+				"0BE66612E2426645"
+				"284BBD86ADA8A752"
+				"41693969C059BFDE"
+				"3BDA2DA0AB71CB40"
+				"7450AB5826EFF47C"
+				"02114DA689D92B33"
+				"1B203F4E0F4B838B"
+				"564D930BDDC87650"
+				"008A78FED0994712"
+			]
+			hide_dependency_lines: true
+			id: "27EC1B62B29FE6A2"
+			quest_enhance_disable_scroll_paging: false
+			quest_enhance_quest_view_background: "ftbquests:textures/picture/beij.png"
+			tasks: [{
+				id: "6C045B61794F0385"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["14E825033096012D"]
+			id: "5ABAD08AF7E54A8A"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "45E6198A201E6292"
+				item: { components: { "ftbquests:missing_item": "treeoflight:exploration_controller" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: -2.0d
+		}
+	]
+}

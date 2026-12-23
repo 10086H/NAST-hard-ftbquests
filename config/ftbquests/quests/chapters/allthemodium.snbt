@@ -1,0 +1,737 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "allthemodium"
+	group: "43AE318F3A0FBFA1"
+	icon: {
+		id: "allthemodium:allthemodium_ingot"
+	}
+	id: "5A660F68FA74385C"
+	images: [ ]
+	order_index: 6
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			id: "07234A68EFEF624F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "31D18BAD8330BCF7"
+				type: "random"
+			}]
+			tasks: [{
+				id: "7E3B53932D2E6DF6"
+				item: { count: 1, id: "allthemodium:allthemodium_ingot" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["07234A68EFEF624F"]
+			id: "07D6960D7526B5E6"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "02804EFFAEB82EC3"
+				type: "random"
+			}]
+			tasks: [{
+				id: "04D3ABE641C49037"
+				item: { count: 1, id: "allthemodium:allthemodium_apple" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["07234A68EFEF624F"]
+			id: "6815466EFEEBA46E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6B1E21F8101A1D3D"
+				type: "random"
+			}]
+			tasks: [{
+				id: "1D77E798EB6FA115"
+				item: { count: 1, id: "allthemodium:allthemodium_carrot" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["07234A68EFEF624F"]
+			id: "3BCDAA14A4F39EB6"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5CACBFE31DA71EA0"
+				type: "random"
+			}]
+			tasks: [{
+				id: "1084A5074FD5EA38"
+				item: { count: 1, id: "allthemodium:allthemodium_sword" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["07234A68EFEF624F"]
+			id: "464495076D978C00"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "06E480F496D82670"
+				type: "random"
+			}]
+			tasks: [{
+				id: "02940554AB65D3FB"
+				item: { count: 1, id: "allthemodium:allthemodium_pickaxe" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["07234A68EFEF624F"]
+			id: "15BADDF80A41D4AA"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "567A5683363499C1"
+				type: "random"
+			}]
+			tasks: [{
+				id: "2D94285876EDE7BF"
+				item: { count: 1, id: "allthemodium:allthemodium_helmet" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["07234A68EFEF624F"]
+			id: "23D0589BC0A453CE"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "37B057EF03C82DC7"
+				type: "random"
+			}]
+			tasks: [{
+				id: "547BD85A918E1B7D"
+				item: { count: 1, id: "allthemodium:allthemodium_chestplate" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["07234A68EFEF624F"]
+			id: "764D15910184E9E7"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "14289A07214658B1"
+				type: "random"
+			}]
+			tasks: [{
+				id: "1ABA6EBE9F9CC30A"
+				item: { count: 1, id: "allthemodium:allthemodium_axe" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["07234A68EFEF624F"]
+			id: "727C6C94FF4B12B5"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "116B85454125F143"
+				type: "random"
+			}]
+			tasks: [{
+				id: "12051C225EA3E6EF"
+				item: { count: 1, id: "allthemodium:allthemodium_leggings" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["07234A68EFEF624F"]
+			id: "48329E6F550EB922"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3BD529E1C74547CB"
+				type: "random"
+			}]
+			tasks: [{
+				id: "5BE40394A3505661"
+				item: { count: 1, id: "allthemodium:allthemodium_boots" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["07234A68EFEF624F"]
+			id: "56000193DCB52848"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1332D96EFF6B684C"
+				type: "random"
+			}]
+			tasks: [{
+				id: "66C853BAFA6273A0"
+				item: { count: 1, id: "allthemodium:allthemodium_shovel" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["65437E15F081340F"]
+			id: "16F746247FD8377E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0661EEFCC3EBF2DB"
+				type: "random"
+			}]
+			tasks: [{
+				id: "607D3708007F4FC0"
+				item: { count: 1, id: "allthemodium:vibranium_sword" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["65437E15F081340F"]
+			id: "2D2AA65ED5B2E3A8"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "17E7D81B59E6D496"
+				type: "random"
+			}]
+			tasks: [{
+				id: "105EC06B672E9204"
+				item: { count: 1, id: "allthemodium:vibranium_helmet" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["65437E15F081340F"]
+			id: "1BC6F2EADD8354E8"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2B44161F0790C9BA"
+				type: "random"
+			}]
+			tasks: [{
+				id: "7D442CA753DAC227"
+				item: { count: 1, id: "allthemodium:vibranium_chestplate" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["65437E15F081340F"]
+			id: "533F598BB5802DD2"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7B5994161DBB48AD"
+				type: "random"
+			}]
+			tasks: [{
+				id: "018F4E9DAA63BA71"
+				item: { count: 1, id: "allthemodium:vibranium_pickaxe" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["65437E15F081340F"]
+			id: "63483E197B591D49"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "18F5BC9BB099B1C0"
+				type: "random"
+			}]
+			tasks: [{
+				id: "42084713BFD951DF"
+				item: { count: 1, id: "allthemodium:vibranium_axe" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["65437E15F081340F"]
+			id: "76BD77E982C54F8B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "27BA51B48E3CBD3B"
+				type: "random"
+			}]
+			tasks: [{
+				id: "34F19936F79BFF42"
+				item: { count: 1, id: "allthemodium:vibranium_leggings" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["65437E15F081340F"]
+			id: "57301135D09E11DD"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0C34F300D145F1E0"
+				type: "random"
+			}]
+			tasks: [{
+				id: "65B5BFB04F84E00B"
+				item: { count: 1, id: "allthemodium:vibranium_boots" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["65437E15F081340F"]
+			id: "32B1B6306FFFA229"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "64C3140E22CF7137"
+				type: "random"
+			}]
+			tasks: [{
+				id: "2DECDC09B5A4295C"
+				item: { count: 1, id: "allthemodium:vibranium_shovel" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["07234A68EFEF624F"]
+			id: "65437E15F081340F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "347284F5975E4CD1"
+				item: {
+					count: 1
+					id: "allthemodium:vibranium_ingot"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "5D1491A227BB50E7"
+				item: { count: 1, id: "allthemodium:vibranium_ingot" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["65437E15F081340F"]
+			id: "0E8963D7342FDD7A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5E442A397212E12B"
+				item: {
+					count: 1
+					id: "allthemodium:unobtainium_ingot"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "03644971A420B37A"
+				item: { count: 1, id: "allthemodium:unobtainium_ingot" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["0E8963D7342FDD7A"]
+			id: "3AD98777D09C8B58"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5EC8AC3118720BEC"
+				item: {
+					count: 1
+					id: "allthemodium:piglich_heart"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "7F47DAC3ACD0B041"
+				item: { count: 1, id: "allthemodium:piglich_heart" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["3AD98777D09C8B58"]
+			id: "5E12FBDA244A9DC1"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "54B50A06888DACEE"
+				item: {
+					count: 1
+					id: "allthemodium:piglich_heart_block"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "6035FDCD837DB0D0"
+					item: { count: 1, id: "allthemodium:vibranium_allthemodium_alloy_block" }
+					type: "item"
+				}
+				{
+					id: "065761D2D1314CAC"
+					item: { count: 1, id: "allthemodium:unobtainium_allthemodium_alloy_block" }
+					type: "item"
+				}
+				{
+					id: "574E94451011E152"
+					item: { count: 1, id: "allthemodium:unobtainium_vibranium_alloy_block" }
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["0E8963D7342FDD7A"]
+			id: "5A804A932E488277"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "50A523BE03E19F01"
+				type: "random"
+			}]
+			tasks: [{
+				id: "3965195AB1C92DF9"
+				item: { count: 1, id: "allthemodium:unobtainium_sword" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["0E8963D7342FDD7A"]
+			id: "30DF14F2B3FD930B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4764052A8981541E"
+				type: "random"
+			}]
+			tasks: [{
+				id: "0B6A841C1F25AE30"
+				item: { count: 1, id: "allthemodium:unobtainium_helmet" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["0E8963D7342FDD7A"]
+			id: "55D505B9FF1CFC73"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2409FFCAB7621CC7"
+				type: "random"
+			}]
+			tasks: [{
+				id: "07F9BD1E8ABB0F28"
+				item: { count: 1, id: "allthemodium:unobtainium_pickaxe" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["0E8963D7342FDD7A"]
+			id: "4E3B618F311B0F4F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7A7875521E20E478"
+				type: "random"
+			}]
+			tasks: [{
+				id: "10042708D39DE394"
+				item: { count: 1, id: "allthemodium:unobtainium_chestplate" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["0E8963D7342FDD7A"]
+			id: "6BE38FF9C5819DD6"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7FC45782FD8E604D"
+				type: "random"
+			}]
+			tasks: [{
+				id: "5570A94B3E74105A"
+				item: { count: 1, id: "allthemodium:unobtainium_axe" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["0E8963D7342FDD7A"]
+			id: "326862EC686A17BD"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1D93148513ACD019"
+				type: "random"
+			}]
+			tasks: [{
+				id: "37861BFA47741CF5"
+				item: { count: 1, id: "allthemodium:unobtainium_leggings" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["0E8963D7342FDD7A"]
+			id: "2D30FFA756AA87EC"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7F13DAB2B16763FA"
+				type: "random"
+			}]
+			tasks: [{
+				id: "050DDEFB63D8E9FD"
+				item: { count: 1, id: "allthemodium:unobtainium_shovel" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["0E8963D7342FDD7A"]
+			id: "3AC0F97798A9D3BF"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5C0BD7482590106D"
+				type: "random"
+			}]
+			tasks: [{
+				id: "403E96C37D952C25"
+				item: { count: 1, id: "allthemodium:unobtainium_boots" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"23EF04E0D4B795BC"
+				"1B80D5B1AD973852"
+				"3D709E5E372F0219"
+				"3805EF76EC7F0B36"
+			]
+			id: "62E023EFF8DDC119"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "4482AB75FF1CC7D6"
+					type: "choice"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "72DC3703BFB72FF8"
+					type: "choice"
+				}
+				{
+					count: 4
+					id: "7BFFF9A214B8930D"
+					item: {
+						count: 1
+						id: "draconicevolution:draconium_core"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "019711F74CCD16A5"
+				item: { count: 1, id: "allthemodium:alloy_paxel" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["5E12FBDA244A9DC1"]
+			id: "3D709E5E372F0219"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5C51CCCD3125C3D6"
+					type: "choice"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "02F808385AF74AEE"
+					type: "choice"
+				}
+				{
+					count: 4
+					id: "438E976FD42A712E"
+					item: {
+						count: 1
+						id: "draconicevolution:draconium_core"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "46C64AD45F4DCD97"
+				item: { count: 1, id: "allthemodium:alloy_shovel" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["5E12FBDA244A9DC1"]
+			id: "3805EF76EC7F0B36"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1B00195685A0D916"
+					type: "choice"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "20CADD00D0874386"
+					type: "choice"
+				}
+				{
+					count: 4
+					id: "3AB1104ACBB2D701"
+					item: {
+						count: 1
+						id: "draconicevolution:draconium_core"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "797333E00AC7FD2C"
+				item: { count: 1, id: "allthemodium:alloy_pick" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["5E12FBDA244A9DC1"]
+			id: "1B80D5B1AD973852"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "7D798D04BA531A1D"
+					type: "choice"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "68F501BF5971173A"
+					type: "choice"
+				}
+				{
+					count: 4
+					id: "208F90B87B8F4515"
+					item: {
+						count: 1
+						id: "draconicevolution:draconium_core"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "6418E8A4A1E43365"
+				item: { count: 1, id: "allthemodium:alloy_axe" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["5E12FBDA244A9DC1"]
+			id: "23EF04E0D4B795BC"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "445D8F2C8ABC7CFD"
+					type: "choice"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "75414CDB961519DD"
+					type: "choice"
+				}
+				{
+					count: 4
+					id: "01AD375D8105EF77"
+					item: {
+						count: 1
+						id: "draconicevolution:draconium_core"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "652C143BE19F9F9A"
+				item: { count: 1, id: "allthemodium:alloy_sword" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: 5.0d
+		}
+	]
+}

@@ -1,0 +1,351 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "479eb3dea7738fbe"
+	group: "4A2D5939B63E9A0F"
+	icon: {
+		components: {
+			"ftbquests:icon": "hostilenetworks:block/simulation_chamber_north"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "479EB3DEA7738FBE"
+	images: [{
+		click_action: "none:"
+		height: 100.0d
+		id: "31A6FBC709FBFBC7"
+		image: "ftbquests:textures/picture/beij.png"
+		quest_enhance_exclude_from_box_selection: 0b
+		rotation: 0.0d
+		width: 100.0d
+		x: 0.5d
+		y: -1.5d
+	}]
+	order_index: 5
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			id: "0DCB55EC48B8F5EF"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "330D5C65565D6568"
+				type: "random"
+			}]
+			tasks: [{
+				id: "2F4E9F4E27D77F8C"
+				item: { count: 1, id: "hostilenetworks:sim_chamber" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			id: "6073F2C5542A1C0D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "22BF595767F21F71"
+				type: "random"
+			}]
+			tasks: [{
+				id: "2F6024E255F59B17"
+				item: { count: 1, id: "hostilenetworks:loot_fabricator" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0DCB55EC48B8F5EF"]
+			id: "754CE7124F9CA2DA"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "03CED20BB1126DCC"
+				type: "random"
+			}]
+			tasks: [{
+				id: "7305ED2E3DB82BA6"
+				item: { count: 1, id: "extrahnn:ultimate_sim_chamber_v1" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["754CE7124F9CA2DA"]
+			id: "293C2877B6DC12C4"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "696146DBEAE19B6C"
+				type: "random"
+			}]
+			tasks: [{
+				id: "352C98429242BC38"
+				item: { count: 1, id: "extrahnn:ultimate_sim_chamber_v2" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["293C2877B6DC12C4"]
+			id: "50628F4E8F20EDAC"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2D168A610356BE2D"
+				type: "random"
+			}]
+			tasks: [{
+				id: "386551700D71D2F0"
+				item: { count: 1, id: "extrahnn:ultimate_sim_chamber_v3" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["50628F4E8F20EDAC"]
+			id: "3343AC72EEFC30A3"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2B30D0A7A4469AD3"
+				type: "random"
+			}]
+			tasks: [{
+				id: "384347E139803483"
+				item: { count: 1, id: "extrahnn:ultimate_sim_chamber_v4" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["6073F2C5542A1C0D"]
+			id: "6D33F77AAB1D2D91"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3238C7D278FD7BB5"
+				type: "random"
+			}]
+			tasks: [{
+				id: "071AE164DAFE7AEC"
+				item: { count: 1, id: "extrahnn:ultimate_loot_fabricator_v1" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["6D33F77AAB1D2D91"]
+			id: "1805AC4063FC723B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "14228F0E1E3788F5"
+				type: "random"
+			}]
+			tasks: [{
+				id: "2BB1E6245C8B04A4"
+				item: { count: 1, id: "extrahnn:ultimate_loot_fabricator_v2" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1805AC4063FC723B"]
+			id: "7C0F578B6C36D09E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6104E63F8C71B7D5"
+				type: "random"
+			}]
+			tasks: [{
+				id: "12A80EC45A119B69"
+				item: { count: 1, id: "extrahnn:ultimate_loot_fabricator_v3" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["7C0F578B6C36D09E"]
+			id: "7F7D8F7213724591"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "592794B07AF432B1"
+				type: "random"
+			}]
+			tasks: [{
+				id: "6313946B73368EFE"
+				item: { count: 1, id: "extrahnn:ultimate_loot_fabricator_v4" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: -4.0d
+		}
+		{
+			id: "5A29BE0D3DFCCD55"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "404B51FE99450FD7"
+				type: "random"
+			}]
+			tasks: [{
+				id: "7DFC3AD1E6281EC2"
+				item: { count: 1, id: "hostilenetworks:blank_data_model" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A29BE0D3DFCCD55"]
+			id: "09F21DAE3DAEC8F6"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 16
+				id: "216E08B49D5E3B93"
+				item: {
+					count: 1
+					id: "hostilenetworks:prediction_matrix"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "073059BF236F94CC"
+				item: { count: 1, id: "extrahnn:blank_extra_data_model" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["09F21DAE3DAEC8F6"]
+			id: "09AF38509C903BDA"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2CF419AC7E06C7B6"
+				type: "random"
+			}]
+			tasks: [{
+				id: "598656797D250DE5"
+				item: { count: 1, id: "extrahnn:blank_extra_data_model" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["09F21DAE3DAEC8F6"]
+			id: "18DF0415A73380DD"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "31643A7B1977B513"
+				type: "random"
+			}]
+			tasks: [{
+				id: "094C2C2C3D2755EE"
+				item: { count: 1, id: "extrahnn:upgrade_data_kill" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["09F21DAE3DAEC8F6"]
+			id: "324BC6B7A0DCD0EA"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6B4D4F9EF1D3F481"
+				type: "random"
+			}]
+			tasks: [{
+				id: "3C4B335853F0DEDE"
+				item: { count: 1, id: "extrahnn:upgrade_module_stack" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["09F21DAE3DAEC8F6"]
+			id: "75F67F1DE98180FE"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5CD6FECF9E608053"
+				type: "random"
+			}]
+			tasks: [{
+				id: "778CC85F669F1D38"
+				item: { count: 1, id: "extrahnn:upgrade_speed" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 1.5d
+		}
+		{
+			id: "7D6A5A8AD0B10C69"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2D3FDCACD3953C48"
+				type: "random"
+			}]
+			tasks: [{
+				id: "12D75D7DC229C2BA"
+				item: { count: 1, id: "hostilenetworks:prediction_matrix" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			id: "054891B20A98FF66"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "591ED6A2FA6F12A3"
+				type: "random"
+			}]
+			tasks: [{
+				id: "1BBBDCBA5BB1DEEA"
+				item: { count: 1, id: "extrahnn:simulator_modeling" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -4.0d
+		}
+		{
+			id: "3451243C808519AB"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2A9C523672B7CB55"
+				type: "random"
+			}]
+			tasks: [{
+				id: "7B176F92CAEB9D2F"
+				item: { count: 1, id: "extrahnn:merger_camera" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -3.0d
+		}
+	]
+}

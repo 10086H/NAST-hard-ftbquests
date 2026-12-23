@@ -1,0 +1,112 @@
+{
+	autofocus_id: "2363EFE6B882F98B"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "3c305a484f201d6d"
+	group: "3C5DA0A8216DE944"
+	icon: {
+		id: "mmcr:fission_reactor_controller_controller"
+	}
+	id: "3C305A484F201D6D"
+	images: [{
+		click_action: "none:"
+		height: 10.0d
+		id: "12363A445CC83318"
+		image: "ftbquests:textures/picture/mmcr_fanyingdui.png"
+		quest_enhance_exclude_from_box_selection: 0b
+		rotation: 0.0d
+		width: 10.0d
+		x: -3.0d
+		y: -2.0d
+	}]
+	order_index: 0
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "laboratoryblocks:laboratory_glass"
+			}
+			id: "60B0577C0DE5541C"
+			quest_enhance_disable_scroll_paging: false
+			size: 0.5d
+			tasks: [{
+				id: "0ED0F2A13A134A8B"
+				type: "checkmark"
+			}]
+			x: -2.25d
+			y: 1.25d
+		}
+		{
+			icon: {
+				id: "mmcr:fission_reactor_controller_controller"
+			}
+			id: "2363EFE6B882F98B"
+			quest_enhance_disable_scroll_paging: false
+			size: 0.5d
+			tasks: [{
+				id: "3ECC1D8D071C3C82"
+				type: "checkmark"
+			}]
+			x: -3.0d
+			y: 1.25d
+		}
+		{
+			icon: {
+				id: "laboratoryblocks:reinforced_laboratory_block"
+			}
+			id: "2682834C4B4D4414"
+			quest_enhance_disable_scroll_paging: false
+			size: 0.5d
+			tasks: [{
+				id: "0AC2C5342C33A2D3"
+				type: "checkmark"
+			}]
+			x: -3.0d
+			y: 2.0d
+		}
+		{
+			icon: {
+				id: "somakeblocks:lime_graphene_line"
+			}
+			id: "5AEBD173CA05F43A"
+			quest_enhance_disable_scroll_paging: false
+			size: 0.5d
+			tasks: [{
+				id: "1E3878C2723D04B5"
+				type: "checkmark"
+			}]
+			x: -2.45d
+			y: -0.4d
+		}
+		{
+			icon: {
+				id: "minecraft:diamond_block"
+			}
+			id: "5ED98387525B8CAB"
+			quest_enhance_disable_scroll_paging: false
+			size: 0.5d
+			tasks: [{
+				id: "60E0082447696EDB"
+				type: "checkmark"
+			}]
+			x: -0.8d
+			y: 0.15d
+		}
+		{
+			dependencies: ["60B0577C0DE5541C"]
+			icon: {
+				id: "mmcr:eae_me_oversize_stocking_input_interface"
+			}
+			id: "64239200A79C2472"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "1EFF0B01C51BA33F"
+				type: "checkmark"
+			}]
+			x: -2.0d
+			y: 3.5d
+		}
+	]
+}

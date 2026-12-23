@@ -1,0 +1,174 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "449c62372daae296"
+	group: ""
+	icon: {
+		components: {
+			"ftbquests:icon": "ftbquests:textures/gui/shop.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "449C62372DAAE296"
+	images: [ ]
+	order_index: 1
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			can_repeat: true
+			icon: {
+				components: {
+					"ftbquests:missing_item": "mmcr:pigmee_blast_furnace_controller"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "1C57CA98316CE3BA"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "20BFED38C4D67913"
+					item: {
+						components: {
+							"ftbquests:missing_item": "mmcr:pigmee_blast_furnace_controller"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "40413D9CB9F67CC1"
+					item: {
+						count: 1
+						id: "gt_deco_materials:eternity_coil_block"
+					}
+					type: "item"
+				}
+				{
+					count: 14
+					id: "034CD52DD442B0FB"
+					item: {
+						count: 1
+						id: "pigmeecraft:pigmee_building_block"
+					}
+					type: "item"
+				}
+				{
+					id: "11B7BBA0DF3CCFC6"
+					item: {
+						count: 1
+						id: "mmcr:upgrade_bus_normal"
+					}
+					type: "item"
+				}
+				{
+					id: "7429C4B8ED996185"
+					item: {
+						count: 1
+						id: "mmcr:item_input_bus_ludicrous"
+					}
+					type: "item"
+				}
+				{
+					id: "5D6150E99F466E24"
+					item: {
+						count: 1
+						id: "mmcr:item_output_bus_ludicrous"
+					}
+					type: "item"
+				}
+				{
+					id: "5CE0C72CB9EF3EA0"
+					item: {
+						count: 1
+						id: "pigmeecraft:pigmee_fumo"
+					}
+					type: "item"
+				}
+				{
+					id: "0F7E9C81ADD0359F"
+					item: {
+						count: 1
+						id: "mmcr:factory_controller"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 1024L
+				id: "2CFF177DB96321CB"
+				item: { count: 1, id: "minecraft:furnace" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: -4.5d
+		}
+		{
+			can_repeat: true
+			icon: {
+				components: {
+					"pylons:potion": {
+						amplifier: 0
+						duration: 72000
+						effect: "minecraft:saturation"
+					}
+				}
+				id: "pylons:potion_filter"
+			}
+			id: "2ADD034911A5D1C2"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				auto: "disabled"
+				id: "228EE14455B5C3B5"
+				item: {
+					components: {
+						"pylons:potion": {
+							amplifier: 0
+							duration: 72000
+							effect: "minecraft:saturation"
+						}
+					}
+					count: 1
+					id: "pylons:potion_filter"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 128L
+				disable_toast: true
+				id: "55448D9A3524F7C5"
+				item: { count: 1, id: "allthemodium:allthemodium_carrot" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -4.5d
+		}
+		{
+			can_repeat: true
+			icon: {
+				id: "alltheores:platinum_ore_hammer"
+			}
+			id: "0A2DE37A1C0EDF46"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "538A2A9C4D9E7A8F"
+				item: {
+					count: 1
+					id: "alltheores:platinum_ore_hammer"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "3144F179BC47343B"
+				item: { count: 1, id: "minecraft:copper_block" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: -4.5d
+		}
+	]
+}

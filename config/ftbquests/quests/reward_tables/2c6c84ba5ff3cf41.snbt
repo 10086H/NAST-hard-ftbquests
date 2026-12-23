@@ -1,0 +1,84 @@
+{
+	id: "2C6C84BA5FF3CF41"
+	loot_size: 1
+	order_index: 2
+	rewards: [
+		{
+			count: 8
+			id: "2AD515857390FECB"
+			item: {
+				count: 1
+				id: "mekanism:alloy_infused"
+			}
+		}
+		{
+			count: 4
+			id: "7549EADCEFBD207D"
+			item: {
+				count: 1
+				id: "mekanism:alloy_reinforced"
+			}
+			weight: 0.8f
+		}
+		{
+			count: 2
+			id: "393E222006672EC1"
+			item: {
+				count: 1
+				id: "mekanism:alloy_atomic"
+			}
+			weight: 0.5f
+		}
+		{
+			count: 8
+			id: "2A136F3FB7B73D8D"
+			item: {
+				count: 1
+				id: "mekanism:basic_control_circuit"
+			}
+		}
+		{
+			count: 4
+			id: "1E7E4333B6447B14"
+			item: {
+				count: 1
+				id: "mekanism:advanced_control_circuit"
+			}
+			weight: 0.3f
+		}
+		{
+			count: 4
+			id: "2CD3B5BC3BF2DB45"
+			item: {
+				count: 1
+				id: "mekanism:elite_control_circuit"
+			}
+			weight: 0.2f
+		}
+		{
+			count: 2
+			id: "06E3140E39F23720"
+			item: {
+				count: 1
+				id: "mekanism:ultimate_control_circuit"
+			}
+			weight: 0.1f
+		}
+		{
+			id: "1E6408938AE78DE0"
+			item: {
+				count: 1
+				id: "mekanism:basic_induction_provider"
+			}
+			weight: 0.01f
+		}
+		{
+			id: "7358A47E68779764"
+			item: {
+				count: 1
+				id: "mekanism:basic_induction_cell"
+			}
+			weight: 0.01f
+		}
+	]
+}

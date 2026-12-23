@@ -1,0 +1,576 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "088bddfe7d7107e4"
+	group: "43AE318F3A0FBFA1"
+	icon: {
+		components: {
+			"ftbquests:icon": "mysticalagriculture:item/awakened_supremium_essence"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "088BDDFE7D7107E4"
+	images: [{
+		click_action: "none:"
+		height: 100.0d
+		id: "72FEE573CE24CCE1"
+		image: "ftbquests:textures/picture/beij.png"
+		quest_enhance_exclude_from_box_selection: 0b
+		rotation: 0.0d
+		width: 100.0d
+		x: -5.0d
+		y: 2.0d
+	}]
+	order_index: 4
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			id: "2B2C8C1D278996D5"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "696E620490162C29"
+				item: {
+					count: 1
+					id: "mysticalagriculture:prosperity_shard"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "5EF68ADB49298889"
+				item: { count: 1, id: "mysticalagriculture:prosperity_shard" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -0.5d
+		}
+		{
+			id: "6FB0A1A0041E11E3"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "1593A77DA5CCFCE0"
+				item: {
+					count: 1
+					id: "mysticalagriculture:inferium_essence"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "487E388BECDEEE38"
+				item: { count: 1, id: "mysticalagriculture:inferium_essence" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: -0.5d
+		}
+		{
+			dependencies: [
+				"6FB0A1A0041E11E3"
+				"10A88092283FF909"
+			]
+			id: "5A2446E78C98FFCA"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "70805CD1C38C7C4A"
+				item: {
+					count: 1
+					id: "mysticalagriculture:prudentium_essence"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "79F4B79B392133E2"
+				item: { count: 1, id: "mysticalagriculture:prudentium_essence" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["5A2446E78C98FFCA"]
+			id: "5EE8FC1F94D8B788"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "18B4B42332A94E47"
+				item: {
+					count: 1
+					id: "mysticalagriculture:tertium_essence"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "39F514C9E15826DB"
+				item: { count: 1, id: "mysticalagriculture:tertium_essence" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["5EE8FC1F94D8B788"]
+			id: "7B63C1461DDB8760"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "1A3D85F7B750D63D"
+				item: {
+					count: 1
+					id: "mysticalagriculture:imperium_essence"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "3784748E8E0F2572"
+				item: { count: 1, id: "mysticalagriculture:imperium_essence" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["7B63C1461DDB8760"]
+			id: "1F91706A776BF9F8"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7FB57D432222C0DD"
+				item: {
+					count: 1
+					id: "mysticalagriculture:supremium_essence"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "525E3E1C13D30A47"
+				item: { count: 1, id: "mysticalagriculture:supremium_essence" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["1F91706A776BF9F8"]
+			id: "5BB36C5ACAEA1C05"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "5D7F16E05A774A8E"
+				item: {
+					count: 1
+					id: "mysticalagriculture:supremium_essence"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "1C29B058FDD57F3D"
+				item: { count: 1, id: "mysticalagradditions:insanium_essence" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["2B2C8C1D278996D5"]
+			id: "2AE71ACE953B1F0E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "23821EAE0B86B832"
+				item: {
+					count: 1
+					id: "mysticalagriculture:prosperity_seed_base"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "090309BCE47CED32"
+				item: { count: 1, id: "mysticalagriculture:prosperity_seed_base" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["2AE71ACE953B1F0E"]
+			id: "1605CEE9A1F00F7F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5A0B76203288E1A9"
+				item: {
+					count: 1
+					id: "mysticalagriculture:soulium_seed_base"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "41DE727136F3C419"
+				item: { count: 1, id: "mysticalagriculture:soulium_seed_base" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 1.5d
+		}
+		{
+			id: "5FE630B5F9026A0D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1366623A19F7190C"
+				type: "random"
+			}]
+			tasks: [{
+				id: "35832878BA2A5EDE"
+				item: { count: 1, id: "mysticalagriculture:watering_can" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 3.5d
+		}
+		{
+			id: "360D8E8ADD3B6237"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "42F66026201A8EB4"
+				type: "random"
+			}]
+			tasks: [{
+				id: "0EC94F9269A480A5"
+				item: { count: 1, id: "mysticalagriculture:diamond_scythe" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["360D8E8ADD3B6237"]
+			id: "72A925143F0007C1"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "0BD6F789E4F302F6"
+				item: {
+					count: 1
+					id: "mysticalagriculture:inferium_ingot"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "3BAF3AA0A46F6480"
+				item: { count: 1, id: "mysticalagriculture:inferium_scythe" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["72A925143F0007C1"]
+			id: "43CAEA6FF7775C2F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "63E1D270F93D840C"
+					item: {
+						count: 1
+						id: "mysticalagriculture:tertium_essence"
+					}
+					type: "item"
+				}
+				{
+					id: "681491E2834BD7CE"
+					item: {
+						count: 1
+						id: "mysticalagriculture:prudentium_ingot"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "6BC915688A357D57"
+				item: { count: 1, id: "mysticalagriculture:prudentium_scythe" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["43CAEA6FF7775C2F"]
+			id: "40976B4A48E549BA"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "038861F8CDE051D2"
+				item: {
+					count: 1
+					id: "mysticalagriculture:tertium_ingot"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "74CCAF11DDFC5EE9"
+				item: { count: 1, id: "mysticalagriculture:tertium_scythe" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["40976B4A48E549BA"]
+			id: "4BC1435350E5C014"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "24785D21B70C6FEB"
+				item: {
+					count: 1
+					id: "mysticalagriculture:imperium_ingot"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6FFE74010F7522E5"
+				item: { count: 1, id: "mysticalagriculture:imperium_scythe" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["4BC1435350E5C014"]
+			id: "1A461A15A66D757D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "72E4C6AF4F945E85"
+				item: {
+					count: 1
+					id: "mysticalagriculture:supremium_ingot"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "45B9E16DFB2424C9"
+				item: { count: 1, id: "mysticalagriculture:supremium_scythe" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["5FE630B5F9026A0D"]
+			id: "681361418E8EE728"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "30414849057E63E7"
+				item: {
+					count: 1
+					id: "mysticalagriculture:inferium_ingot"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "61B640509833521A"
+				item: { count: 1, id: "mysticalagriculture:inferium_watering_can" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["681361418E8EE728"]
+			id: "65C78C869798AF5B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "30D635E522420FB6"
+					item: {
+						count: 1
+						id: "mysticalagriculture:tertium_essence"
+					}
+					type: "item"
+				}
+				{
+					id: "24FDEDDFD1EEA936"
+					item: {
+						count: 1
+						id: "mysticalagriculture:prudentium_ingot"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "6A3EE88A936C5257"
+				item: { count: 1, id: "mysticalagriculture:prudentium_watering_can" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["65C78C869798AF5B"]
+			id: "75B3B72379590F96"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "1AD4D8C750BB24DE"
+				item: {
+					count: 1
+					id: "mysticalagriculture:tertium_ingot"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6EAD6DBCF38842CE"
+				item: { count: 1, id: "mysticalagriculture:tertium_watering_can" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["75B3B72379590F96"]
+			id: "4689883C01744AB3"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "029040FE021D4432"
+				item: {
+					count: 1
+					id: "mysticalagriculture:imperium_ingot"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "0374F2522A33F876"
+				item: { count: 1, id: "mysticalagriculture:imperium_watering_can" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["4689883C01744AB3"]
+			id: "1B6FD28085F5FC5A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "54473472FDA6E9A5"
+				item: {
+					count: 1
+					id: "mysticalagriculture:supremium_ingot"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "21B666F855A3BCD4"
+				item: { count: 1, id: "mysticalagriculture:supremium_watering_can" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 3.5d
+		}
+		{
+			id: "09B4B3DDE51B460A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2E2DEC611F4AA783"
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "668CFBF80EDC00DF"
+					item: { count: 1, id: "mysticalagriculture:infusion_altar" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "15B13B1558E45DAA"
+					item: { count: 1, id: "mysticalagriculture:infusion_pedestal" }
+					type: "item"
+				}
+			]
+			x: -7.0d
+			y: -0.5d
+		}
+		{
+			id: "0D237006110B4F58"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1DEBE11FAB28B664"
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "7CA7FDB93B4A5A7C"
+					item: { count: 1, id: "mysticalagriculture:awakening_altar" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "04C7797824762354"
+					item: { count: 1, id: "mysticalagriculture:awakening_pedestal" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "6E47AA1F6B214A8C"
+					item: { count: 1, id: "mysticalagriculture:essence_vessel" }
+					type: "item"
+				}
+			]
+			x: -7.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["0D237006110B4F58"]
+			id: "5C3F08C0A73E2BDC"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 4
+					id: "5A5F190583575182"
+					item: {
+						count: 1
+						id: "mysticalagriculture:supremium_ingot"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "770686C42C1726A2"
+					item: {
+						count: 1
+						id: "mysticalagriculture:supremium_essence"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "20587658BE81BD8F"
+					item: {
+						count: 1
+						id: "mysticalagriculture:supremium_gemstone"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "22247C916E830DE5"
+				item: { count: 1, id: "mysticalagriculture:awakened_supremium_block" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["6FB0A1A0041E11E3"]
+			id: "10A88092283FF909"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "7838900AD0DACCF3"
+				item: { count: 1, id: "mysticalagriculture:infusion_crystal" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 0.5d
+		}
+	]
+}

@@ -1,0 +1,31 @@
+{
+	id: "051974B9834B4FA1"
+	loot_crate: {
+		color: 16777215
+		drops: {
+			boss: 0
+			monster: 0
+			passive: 0
+		}
+		string_id: "obsidian_furnance"
+	}
+	loot_size: 1
+	order_index: 0
+	rewards: [
+		{
+			count: 5
+			id: "60D0BE0FA4B8383C"
+			item: {
+				count: 1
+				id: "ironfurnaces:obsidian_furnace"
+			}
+			weight: 0.1f
+		}
+		{
+			description: ""
+			id: "510D85BE76596573"
+			type: "toast"
+			weight: 0.9f
+		}
+	]
+}

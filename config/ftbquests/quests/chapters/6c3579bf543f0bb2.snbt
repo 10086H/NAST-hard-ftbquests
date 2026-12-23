@@ -1,0 +1,586 @@
+{
+	autofocus_id: "72334B4F5715C6C2"
+	consume_items: false
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "6c3579bf543f0bb2"
+	group: "42A028A30195363C"
+	icon: {
+		id: "ae2:creative_storage_cell"
+	}
+	id: "6C3579BF543F0BB2"
+	images: [ ]
+	order_index: 3
+	progression_mode: "linear"
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			hide_lock_icon: true
+			id: "408579B180B1FC58"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 128
+				id: "573691E6841AA84F"
+				item: {
+					count: 1
+					id: "extendedae_plus:infinity_core"
+				}
+				type: "item"
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "7AE11952E3D20AFA"
+				item: { count: 1, id: "ae2omnicells:creative_ae_cell_long" }
+				type: "item"
+			}]
+			x: -10.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1A7BB84552B0CC5F"]
+			id: "18E553B799BAE248"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 64
+					id: "4162011D3399887D"
+					item: {
+						count: 1
+						id: "mekanism_extras:alloy_spectrum"
+					}
+					type: "item"
+				}
+				{
+					count: 64
+					id: "1F2F11DE6DBCE366"
+					item: {
+						count: 1
+						id: "mekanism_extras:infinite_control_circuit"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "53A574B42F6BB595"
+				item: { count: 1, id: "ae2lt:infinite_storage_cell" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["589C746585F7AD32"]
+			dependency_requirement: "one_completed"
+			icon: {
+				id: "draconicevolution:creative_op_capacitor"
+			}
+			id: "0C51A60E03FC7997"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7AEC84E88DD149A6"
+				item: {
+					components: {
+						"mekanism:energy": {
+							energy_containers: [L;9223372036854775807L]
+						}
+						"mekanism:side_config": {
+							config: {
+								energy: {
+									eject: 1b
+									side: {
+										back: "output"
+										bottom: "output"
+										front: "output"
+										left: "output"
+										right: "output"
+										top: "output"
+									}
+								}
+								items: {
+									side: {
+										back: "input"
+										bottom: "input"
+										front: "output"
+										left: "input"
+										right: "input"
+										top: "input"
+									}
+								}
+							}
+						}
+					}
+					count: 1
+					id: "mekanism:creative_energy_cube"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "15C7106FAA2E868C"
+				item: { count: 1, id: "draconicevolution:creative_op_capacitor" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			id: "23BB6B43CC2D64F0"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 512
+				id: "70CDB3D40EE6F845"
+				item: {
+					count: 1
+					id: "mekanism:pellet_antimatter"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "00C9BBF5501DFCF6"
+				item: { count: 1, id: "ae2:creative_energy_cell" }
+				type: "item"
+			}]
+			x: -7.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"2D45A8D98D1D75FE"
+				"55FFD676CF1A5FA6"
+				"47A0CC6DE8A540B9"
+				"160B6E83A6222443"
+			]
+			id: "72334B4F5715C6C2"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "6D8E34D6DA800B78"
+				item: {
+					components: {
+						"ftbquests:missing_item": "treeoflight:nast_trophy_obj"
+					}
+					count: 1
+					id: "ftbquests:missing_item"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 5.0d
+			tasks: [{
+				id: "7E2E8D6E9A9794DA"
+				item: { components: { "ftbquests:missing_item": "treeoflight:technology_itself" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 7.5d
+		}
+		{
+			dependencies: [
+				"23BB6B43CC2D64F0"
+				"410F90DFC50A4BA6"
+			]
+			id: "589C746585F7AD32"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 64
+					id: "41AAEBA13948C3D5"
+					item: {
+						count: 1
+						id: "mekanism_extras:infinite_induction_provider"
+					}
+					type: "item"
+				}
+				{
+					count: 64
+					id: "1CA700971F083777"
+					item: {
+						count: 1
+						id: "mekanism_extras:infinite_induction_cell"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "5EE74E2EE3B2355F"
+				item: { count: 1, id: "kubejs:fake_creative_op_capacitor" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["1D8BE0F8A4F8A747"]
+			id: "432B2CBEC837E5B7"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 64
+				id: "2C0C39CD0E2498A0"
+				item: {
+					count: 1
+					id: "mekanism_extras:alloy_spectrum"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "7E4607CE7E398F9F"
+				item: { count: 1, id: "mekanism_extras:upgrade_creative" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -2.5d
+		}
+		{
+			id: "1D8BE0F8A4F8A747"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 8
+				id: "745F7F5F5773142C"
+				item: {
+					count: 1
+					id: "ae2lt:perfect_electro_chime_crystal"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "0B5816050B4AE755"
+				item: { count: 1, id: "pipez:infinity_upgrade" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["408579B180B1FC58"]
+			id: "64A54D87F54E6032"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 32
+				id: "2594D1F4AD017A31"
+				item: {
+					count: 1
+					id: "bigreactors:energizercell"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "47169C6645F08FA9"
+				item: { components: { "minecraft:custom_data": { CellType: 1b } }, count: 1, id: "ae2lt:mysterious_cell" }
+				type: "item"
+			}]
+			x: -7.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["64A54D87F54E6032"]
+			id: "410F90DFC50A4BA6"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "0B47FD7BC773065F"
+				item: {
+					count: 1
+					id: "ae2:creative_energy_cell"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "047D1E87A34A5D67"
+				item: { components: { "minecraft:custom_data": { CellType: 2b } }, count: 1, id: "ae2lt:mysterious_cell" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["18E553B799BAE248"]
+			id: "00582946029C3CEA"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "1617DD849A541E1E"
+				item: {
+					count: 1
+					id: "draconicevolution:creative_op_capacitor"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "4438FBBBC29C7F17"
+				item: { components: { "minecraft:custom_data": { cell4name: "无限矿石元件", cell4tag: ["c:ores"] } }, count: 1, id: "cell4:infinity_tag_cell" }
+				match_components: "strict"
+				type: "item"
+			}]
+			x: -0.5d
+			y: 0.0d
+		}
+		{
+			id: "0F49C39B2A10C58D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 64
+				id: "163E3A7A82E3C458"
+				item: {
+					count: 1
+					id: "mekanism:pellet_antimatter"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "5BAD9071C5C46CBC"
+				item: { components: { "minecraft:custom_data": { cell4item: ["mekanism:dust_lithium"], cell4name: "无限锂元件" } }, count: 1, id: "cell4:infinity_item_cell" }
+				match_components: "strict"
+				type: "item"
+			}]
+			x: 9.5d
+			y: -2.0d
+		}
+		{
+			id: "51A47D8E80E1346C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 64
+				id: "14ED87D58FAD04E9"
+				item: {
+					count: 1
+					id: "mekanism:pellet_antimatter"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6961A48B08CF321A"
+				item: { components: { "minecraft:custom_data": { cell4item: ["ae2lt:overload_crystal_block"], cell4name: "过载水晶块无限元件" } }, count: 1, id: "cell4:infinity_item_cell" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 9.5d
+			y: 1.0d
+		}
+		{
+			id: "3AC8F9225F807ABF"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 64
+				id: "3754D3ABC6E67743"
+				item: {
+					count: 1
+					id: "mekanism:pellet_antimatter"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "09180B38724E74AB"
+				item: { components: { "minecraft:custom_data": { cell4item: ["mekanism:energy_tablet"], cell4name: "无限能量板元件" } }, count: 1, id: "cell4:infinity_item_cell" }
+				match_components: "strict"
+				type: "item"
+			}]
+			x: 9.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["408579B180B1FC58"]
+			hide_dependency_lines: true
+			id: "5FBD21B3A562DBAC"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 64
+				id: "02BA40D02A99D42D"
+				item: {
+					count: 1
+					id: "mekanism:pellet_antimatter"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "067A9201B1417057"
+				item: { components: { "minecraft:custom_data": { cell4blacklist: [ "minecraft:infested_deepslate", "minecraft:infested_stone" ], cell4name: "无限自然方块元件", cell4tag: ["productivebees:flowers/quarry"] } }, count: 1, id: "cell4:infinity_tag_cell" }
+				match_components: "strict"
+				type: "item"
+			}]
+			x: 9.5d
+			y: 0.0d
+		}
+		{
+			hide_dependency_lines: true
+			id: "1A7BB84552B0CC5F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 64
+				id: "198E2DF3CF4A73C3"
+				item: {
+					components: {
+						"ftbquests:missing_item": "data_energistics:data_storage_component_256m"
+					}
+					count: 1
+					id: "ftbquests:missing_item"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 64L
+				id: "0F5D5C9F6086E3B5"
+				item: { count: 1, id: "neoecoae:eco_infinite_cell_component" }
+				type: "item"
+			}]
+			x: -7.0d
+			y: -2.5d
+		}
+		{
+			id: "67188D3CBB504ABD"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 64
+					id: "320659E4FB556403"
+					item: {
+						count: 1
+						id: "mekanismsun:supernova_alloy"
+					}
+					type: "item"
+				}
+				{
+					count: 64
+					id: "72194C987C87E168"
+					item: {
+						count: 1
+						id: "mekanismsun:supernova_control_circuit"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "293E05BE709BAB88"
+				item: { components: { "minecraft:custom_data": { cell4item: ["data_energistics:data_crystal_block"], cell4name: "无限数据水晶块元件" } }, count: 1, id: "cell4:infinity_item_cell" }
+				match_components: "strict"
+				type: "item"
+			}]
+			x: 9.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["1A7BB84552B0CC5F"]
+			id: "55AD604D82C0B6B1"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 32
+				id: "38C44F46698E4835"
+				item: {
+					count: 1
+					id: "bigreactors:energizercell"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "650FF97D4995D970"
+				item: { count: 1, id: "ae2lt:tianshu_multidimensional_main_core" }
+				type: "item"
+			}]
+			x: -10.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["23BB6B43CC2D64F0"]
+			id: "5E137058DBED7FFE"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 32
+				id: "59521DDD5343945E"
+				item: {
+					count: 1
+					id: "bigreactors:energizercell"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "1984FB45613F06B6"
+				item: { count: 1, id: "ae2lt:matter_warping_matrix_multidimensional_main_core" }
+				type: "item"
+			}]
+			x: -10.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["410F90DFC50A4BA6"]
+			id: "5E2760ED48716F32"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "78117FA4EAAFE5CE"
+				item: {
+					count: 1
+					id: "ae2:creative_energy_cell"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "5D5B3B4AE057175B"
+				item: { count: 1, id: "mekmm:replicator" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 2.5d
+		}
+		{
+			id: "29D0C570801068EE"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "05D0A20F5F0C1209"
+				item: { count: 1, id: "ae2:creative_storage_cell" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			id: "2D45A8D98D1D75FE"
+			quest_enhance_disable_scroll_paging: false
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "37C32C9C88AE03D9"
+				item: { components: { "ftbquests:missing_item": "treeoflight:essence_machine" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 4.0d
+		}
+		{
+			id: "160B6E83A6222443"
+			quest_enhance_disable_scroll_paging: false
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "6DA0E073F6462CC7"
+				item: { components: { "ftbquests:missing_item": "treeoflight:essence_storage" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 11.0d
+		}
+		{
+			id: "47A0CC6DE8A540B9"
+			quest_enhance_disable_scroll_paging: false
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "0E4AA042293FCE20"
+				item: { components: { "ftbquests:missing_item": "treeoflight:essence_energy" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: 11.0d
+		}
+		{
+			id: "55FFD676CF1A5FA6"
+			quest_enhance_disable_scroll_paging: false
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "0CA81913036D4E55"
+				item: { components: { "ftbquests:missing_item": "treeoflight:essence_infinity" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: 4.0d
+		}
+	]
+}

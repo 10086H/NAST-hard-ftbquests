@@ -1,0 +1,248 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "rts_building"
+	group: "43AE318F3A0FBFA1"
+	icon: {
+		id: "rtsbuilding:rts_control_core"
+	}
+	id: "22B44425B421F2A5"
+	images: [{
+		click_action: "none:"
+		height: 100.0d
+		id: "2B6CE85D72DD4799"
+		image: "ftbquests:textures/picture/beij.png"
+		quest_enhance_exclude_from_box_selection: 0b
+		rotation: 0.0d
+		width: 100.0d
+		x: 1.5d
+		y: 3.0d
+	}]
+	order_index: 0
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			id: "210E10DA19C61B9B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "682CFCA00033003E"
+				type: "random"
+			}]
+			size: 2.0d
+			tasks: [{
+				id: "1E262863F0298227"
+				item: { count: 1, id: "rtsbuilding:rts_control_core" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["210E10DA19C61B9B"]
+			id: "47F2D04818103DC1"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4164C917E7A2139F"
+				type: "random"
+			}]
+			tasks: [{
+				id: "75716C46246E1ED3"
+				item: { count: 1, id: "rtsbuilding:remote_control_plugin" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["210E10DA19C61B9B"]
+			id: "29A44B25F6C521FC"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7277E5AD9584EB02"
+				type: "random"
+			}]
+			tasks: [{
+				id: "6565500A19431ECB"
+				item: { count: 1, id: "rtsbuilding:storage_integration_plugin" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["210E10DA19C61B9B"]
+			id: "61807FA2E2F6F40E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7A5E9612912D5DB6"
+				type: "random"
+			}]
+			tasks: [{
+				id: "62F6A71CDE79CED8"
+				item: { count: 1, id: "rtsbuilding:craft_terminal_plugin" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["210E10DA19C61B9B"]
+			id: "13CCCD82A64AEFDD"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3F667980236D2544"
+				type: "random"
+			}]
+			tasks: [{
+				id: "2F9D97776F4E39C5"
+				item: { count: 1, id: "rtsbuilding:chain_break_plugin" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["210E10DA19C61B9B"]
+			id: "4F79CAEBFC7FC9CA"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5A3244CEE6D20C07"
+				type: "random"
+			}]
+			tasks: [{
+				id: "3FD2EED082BE979F"
+				item: { count: 1, id: "rtsbuilding:area_destroy_plugin" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["210E10DA19C61B9B"]
+			id: "3BAFB6F5E2947AD3"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "23039D62B7708EE8"
+				type: "random"
+			}]
+			tasks: [{
+				id: "4D3723F3674FF694"
+				item: { count: 1, id: "rtsbuilding:blueprint_plugin" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["210E10DA19C61B9B"]
+			id: "7575806A70C3C4C9"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7B839432069764C8"
+				type: "random"
+			}]
+			tasks: [{
+				id: "76BBA7E01F7977C8"
+				item: { count: 1, id: "rtsbuilding:range_culling_plugin" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["210E10DA19C61B9B"]
+			id: "005CBBB134E6CDBD"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4EB259DA50248341"
+				type: "random"
+			}]
+			tasks: [{
+				id: "36058CE677CBFA65"
+				item: { count: 1, id: "rtsbuilding:field_deployment_plugin" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["210E10DA19C61B9B"]
+			id: "3C928A223E98A7C6"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6738C98D6D80CD7B"
+				type: "random"
+			}]
+			tasks: [{
+				id: "0C7DEC2668A530F4"
+				item: { count: 1, id: "rtsbuilding:range_extension_i" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C928A223E98A7C6"]
+			id: "27CB040E78D95621"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "041AF4068CB74037"
+				type: "random"
+			}]
+			tasks: [{
+				id: "38F74D0D20F3ABF0"
+				item: { count: 1, id: "rtsbuilding:range_extension_ii" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["27CB040E78D95621"]
+			id: "39D2DA52AF11C497"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1EF730323D1B9F93"
+				type: "random"
+			}]
+			tasks: [{
+				id: "1281368F4A843EE1"
+				item: { count: 1, id: "rtsbuilding:range_extension_iii" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["39D2DA52AF11C497"]
+			id: "6003F5C215B849AF"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1CCFEBD641C7FAE5"
+				type: "random"
+			}]
+			tasks: [{
+				id: "2CF6151D4847707E"
+				item: { count: 1, id: "rtsbuilding:range_extension_max" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+	]
+}

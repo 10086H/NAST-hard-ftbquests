@@ -1,0 +1,16 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "42a9097bd7b1eef4"
+	group: "3C5DA0A8216DE944"
+	icon: {
+		id: "ae2lt:tianshu_supercomputer_controller"
+	}
+	id: "42A9097BD7B1EEF4"
+	images: [ ]
+	order_index: 1
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [ ]
+}

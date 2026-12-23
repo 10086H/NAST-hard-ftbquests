@@ -1,0 +1,1191 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "3ee219cf5f22088f"
+	group: "42A028A30195363C"
+	icon: {
+		components: {
+			"ftbquests:icon": "mekanism:liquid/energy"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "3EE219CF5F22088F"
+	images: [{
+		click_action: "none:"
+		height: 100.0d
+		id: "40973AE7BFA149D0"
+		image: "ftbquests:textures/picture/beij.png"
+		quest_enhance_exclude_from_box_selection: 0b
+		rotation: 0.0d
+		width: 100.0d
+		x: 0.0d
+		y: 1.0d
+	}]
+	order_index: 2
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["6CBA1F67CAE830B3"]
+			icon: {
+				id: "mekanismgenerators:turbine_blade"
+			}
+			id: "43D9BF9C7A80C3D6"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2EBC741F50E21539"
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "17D4DF7F7C57CF5B"
+					item: { count: 1, id: "mekanismgenerators:electromagnetic_coil" }
+					type: "item"
+				}
+				{
+					id: "1AB3194F04C2330C"
+					item: { count: 1, id: "mekanismgenerators:rotational_complex" }
+					type: "item"
+				}
+				{
+					id: "3E166D473514A904"
+					item: { count: 1, id: "mekanismgenerators:turbine_rotor" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "4764CF25F94A5130"
+					item: { count: 1, id: "mekanismgenerators:turbine_blade" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "0A44198E67518F7B"
+					item: { count: 1, id: "mekanismgenerators:turbine_valve" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "133A7389AD4B3E32"
+					item: { count: 1, id: "mekanism:pressure_disperser" }
+					type: "item"
+				}
+				{
+					count: 10L
+					id: "79B321B1E7697814"
+					item: { count: 1, id: "mekanism:structural_glass" }
+					type: "item"
+				}
+				{
+					count: 33L
+					id: "3E34F4D75D8DEBB8"
+					item: { count: 1, id: "mekanismgenerators:turbine_vent" }
+					type: "item"
+				}
+				{
+					count: 53L
+					id: "7EAB07226CDA0221"
+					item: { count: 1, id: "mekanismgenerators:turbine_casing" }
+					type: "item"
+				}
+			]
+			x: -1.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["330366B8BF5B2E15"]
+			icon: {
+				id: "mekanismgenerators:fission_reactor_logic_adapter"
+			}
+			id: "6CBA1F67CAE830B3"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5D2C8857D547C75F"
+				type: "random"
+			}]
+			tasks: [
+				{
+					count: 2L
+					id: "4B0FAF99D5F8C1A3"
+					item: { count: 1, id: "mekanismgenerators:fission_reactor_logic_adapter" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "1748C3560679DA1A"
+					item: { count: 1, id: "mekanismgenerators:fission_reactor_port" }
+					type: "item"
+				}
+				{
+					count: 5L
+					id: "220EA5A02742DB81"
+					item: { count: 1, id: "mekanismgenerators:control_rod_assembly" }
+					type: "item"
+				}
+				{
+					count: 10L
+					id: "04F1CB72D5928C8E"
+					item: { count: 1, id: "mekanismgenerators:fission_fuel_assembly" }
+					type: "item"
+				}
+				{
+					count: 31L
+					id: "2CD3E8567854B124"
+					item: { count: 1, id: "mekanismgenerators:reactor_glass" }
+					type: "item"
+				}
+				{
+					count: 61L
+					id: "6534425E56E82B51"
+					item: { count: 1, id: "mekanismgenerators:fission_reactor_casing" }
+					type: "item"
+				}
+				{
+					id: "2ADD8A68902784CA"
+					item: { components: { "ftbquests:missing_item": "create:powered_toggle_latch" }, count: 1, id: "ftbquests:missing_item" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "6F2E5CE125FE1CD4"
+					item: { count: 1, id: "minecraft:redstone" }
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: 1.0d
+		}
+		{
+			icon: {
+				id: "mekanism:boiler_valve"
+			}
+			id: "330366B8BF5B2E15"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "23AACD877DAC9DF9"
+				type: "random"
+			}]
+			tasks: [
+				{
+					count: 4L
+					id: "6BEA46989CE3C48E"
+					item: { count: 1, id: "mekanism:boiler_valve" }
+					type: "item"
+				}
+				{
+					count: 9L
+					id: "53C447CB4AAEB9C6"
+					item: { count: 1, id: "mekanism:superheating_element" }
+					type: "item"
+				}
+				{
+					count: 9L
+					id: "4D9894DC5D80460E"
+					item: { count: 1, id: "mekanism:pressure_disperser" }
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "1112E0E25AE42AD7"
+					item: { count: 1, id: "mekanism:structural_glass" }
+					type: "item"
+				}
+				{
+					count: 53L
+					id: "264483D6606EE553"
+					item: { count: 1, id: "mekanism:boiler_casing" }
+					type: "item"
+				}
+			]
+			x: -1.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["6CBA1F67CAE830B3"]
+			id: "27BC575FEB3CD215"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "7A5F5B0F0B6C5AFE"
+				item: {
+					count: 1
+					id: "mekanism:pellet_polonium"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "3EA2161C487DE277"
+					item: { count: 1, id: "mekanismgenerators:fusion_reactor_controller" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "31CE18C01AAD69D5"
+					item: { count: 1, id: "mekanismgenerators:fusion_reactor_port" }
+					type: "item"
+				}
+				{
+					count: 61L
+					id: "75F4C46BB4A9CFC4"
+					item: { count: 1, id: "mekanismgenerators:fusion_reactor_frame" }
+					type: "item"
+				}
+			]
+			x: -1.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["27BC575FEB3CD215"]
+			id: "22FE644A817FA67B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 8
+				id: "525BE32240C0507A"
+				item: {
+					count: 1
+					id: "mekanism:pellet_polonium"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "5FB4850C6EAA18BF"
+				item: { count: 1, id: "compactmekanismmachinesplus:compact_fusion_reactor" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["6CBA1F67CAE830B3"]
+			id: "3A93E53E461D2369"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 8
+				id: "59EA14C1D24FE6EA"
+				item: {
+					count: 1
+					id: "mekanism:pellet_polonium"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "1E1593D02A2610A0"
+				item: { count: 1, id: "compactmekanismmachines:compact_fission_reactor" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["6CBA1F67CAE830B3"]
+			id: "38E4BE174433EB6A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 64
+				id: "33FC98D111B997AE"
+				item: {
+					count: 1
+					id: "mekanism:pellet_polonium"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "621B228CF293E031"
+					item: { count: 1, id: "bigreactors:reinforced_reactorcontroller" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "110BD78D35C8DBBF"
+					item: { count: 1, id: "bigreactors:reinforced_reactorsolidaccessport" }
+					type: "item"
+				}
+				{
+					count: 5L
+					id: "1520A521010B6F2B"
+					item: { count: 1, id: "bigreactors:reinforced_reactorcontrolrod" }
+					type: "item"
+				}
+				{
+					count: 15L
+					id: "6BBA3502E6FE9EE1"
+					item: { count: 1, id: "bigreactors:reinforced_reactorfuelrod" }
+					type: "item"
+				}
+				{
+					count: 33L
+					id: "34CAE9C086D80291"
+					item: { count: 1, id: "bigreactors:reinforced_reactorglass" }
+					type: "item"
+				}
+				{
+					count: 57L
+					id: "4234A41035E2012F"
+					item: { count: 1, id: "bigreactors:reinforced_reactorcasing" }
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["38E4BE174433EB6A"]
+			id: "2A02B310D3E9C150"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "4A66D2087933AB78"
+					type: "choice"
+				}
+				{
+					count: 8
+					id: "67ECD6A8558F79E5"
+					item: {
+						count: 1
+						id: "bigreactors:insanite_block"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "011C70BDA1C583F7"
+					item: { count: 1, id: "bigreactors:reinforced_turbinecontroller" }
+					type: "item"
+				}
+				{
+					id: "64964C8EF9F414D3"
+					item: { count: 1, id: "bigreactors:reinforced_turbinerotorbearing" }
+					type: "item"
+				}
+				{
+					id: "24B4BECFE5ECC8CB"
+					item: { count: 1, id: "bigreactors:reinforced_turbinefluidport_forge_active" }
+					type: "item"
+				}
+				{
+					id: "090EAD1A11606C4F"
+					item: { count: 1, id: "bigreactors:reinforced_turbinefluidport_forge_passive" }
+					type: "item"
+				}
+				{
+					count: 5L
+					id: "71C978C451ECB56F"
+					item: { count: 1, id: "bigreactors:reinforced_turbinepowertapfe_active" }
+					type: "item"
+				}
+				{
+					count: 5L
+					id: "0AFE6468072CFF7E"
+					item: { count: 1, id: "bigreactors:reinforced_turbinepowertapfe_active" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "5DC1AAF45A568CBA"
+					item: { count: 1, id: "bigreactors:insanite_block" }
+					type: "item"
+				}
+				{
+					count: 11L
+					id: "28B7B9CE50692EFF"
+					item: { count: 1, id: "bigreactors:reinforced_turbinerotorshaft" }
+					type: "item"
+				}
+				{
+					count: 64L
+					id: "31B7DA975E063807"
+					item: { count: 1, id: "bigreactors:reinforced_turbinerotorblade" }
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "3E5AA7E817DB22C7"
+					item: { count: 1, id: "bigreactors:reinforced_turbinerotorblade" }
+					type: "item"
+				}
+				{
+					count: 64L
+					id: "280871D2C0048AE9"
+					item: { count: 1, id: "bigreactors:reinforced_turbinecasing" }
+					type: "item"
+				}
+				{
+					count: 64L
+					id: "254C5B2B42891D96"
+					item: { count: 1, id: "bigreactors:reinforced_turbinecasing" }
+					type: "item"
+				}
+				{
+					count: 13L
+					id: "5B796F26B007CEFD"
+					item: { count: 1, id: "bigreactors:reinforced_turbinecasing" }
+					type: "item"
+				}
+				{
+					count: 64L
+					id: "0C287AA21E34883C"
+					item: { count: 1, id: "bigreactors:reinforced_turbineglass" }
+					type: "item"
+				}
+				{
+					count: 64L
+					id: "60F880CFD4B0B1D4"
+					item: { count: 1, id: "bigreactors:reinforced_turbineglass" }
+					type: "item"
+				}
+				{
+					count: 64L
+					id: "563681EF681E6D38"
+					item: { count: 1, id: "bigreactors:reinforced_turbineglass" }
+					type: "item"
+				}
+				{
+					count: 24L
+					id: "7F4F6183B0EEA713"
+					item: { count: 1, id: "bigreactors:reinforced_turbineglass" }
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["6CBA1F67CAE830B3"]
+			id: "78F2E1ACAC7BC960"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "5C2F55606FCB12D9"
+				item: {
+					count: 1
+					id: "mekanism:pellet_antimatter"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "332D15B9FF70495D"
+					item: { count: 1, id: "mekanism_extras:naquadah_reactor_controller" }
+					type: "item"
+				}
+				{
+					count: 5L
+					id: "6A7AF3D5A0F6A50E"
+					item: { count: 1, id: "mekanism_extras:naquadah_reactor_port" }
+					type: "item"
+				}
+				{
+					count: 44L
+					id: "0C3AC2DD7B5CECAA"
+					item: { count: 1, id: "mekanism_extras:naquadah_reactor_casing" }
+					type: "item"
+				}
+				{
+					count: 44L
+					id: "1415350465FB27B0"
+					item: { count: 1, id: "mekanism_extras:naquadah_reactor_casing" }
+					type: "item"
+				}
+				{
+					id: "7673315FAE1325C1"
+					item: { count: 1, id: "mekanism_extras:lead_coated_laser_focus_matrix" }
+					type: "item"
+				}
+				{
+					count: 64L
+					id: "6863F1983AB638D6"
+					item: { count: 1, id: "mekanismgenerators:reactor_glass" }
+					type: "item"
+				}
+				{
+					count: 64L
+					id: "2C288F4CF12E54DB"
+					item: { count: 1, id: "mekanismgenerators:reactor_glass" }
+					type: "item"
+				}
+				{
+					count: 64L
+					id: "199B6ED66DAA8718"
+					item: { count: 1, id: "mekanismgenerators:reactor_glass" }
+					type: "item"
+				}
+				{
+					count: 23L
+					id: "2ED978F4CA04128E"
+					item: { count: 1, id: "mekanismgenerators:reactor_glass" }
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"22FE644A817FA67B"
+				"78F2E1ACAC7BC960"
+				"2A02B310D3E9C150"
+				"5B9D1A574851131D"
+			]
+			id: "6E28104CB18F4824"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 8
+				id: "5FB62E411E6719D7"
+				item: {
+					count: 1
+					id: "mekanism:pellet_antimatter"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "2B32C6E764B111E5"
+				item: { count: 1, id: "bigreactors:energizercell" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 1.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:missing_item": "mbd2:bee_craft"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "458AA3E486F32323"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "745D4BA9B9C6EC74"
+				type: "choice"
+			}]
+			tasks: [{
+				id: "48C289983E62585A"
+				type: "checkmark"
+			}]
+			x: -5.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["458AA3E486F32323"]
+			id: "7ADE6C7E8686DC14"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "03BC67F87CE67720"
+				type: "all_table"
+			}]
+			tasks: [{
+				id: "0892C1B49B4090E6"
+				item: { count: 1, id: "productivebeesgenesis:mek_apiary" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: -3.5d
+		}
+		{
+			icon: {
+				id: "jdte:bio_factory"
+			}
+			id: "38D1077F50AEEB87"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6C09DAA99247E394"
+				type: "choice"
+			}]
+			tasks: [{
+				id: "047A7CCFB476B00C"
+				type: "checkmark"
+			}]
+			x: -5.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["38D1077F50AEEB87"]
+			icon: {
+				id: "jdte:large_greenhouse"
+			}
+			id: "0681C2EDCA6D2D8E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "42A85E756ED62074"
+				type: "choice"
+			}]
+			tasks: [{
+				id: "02B31E442F130023"
+				type: "checkmark"
+			}]
+			x: -3.0d
+			y: -2.0d
+		}
+		{
+			icon: {
+				id: "jdte:mineral_extractor"
+			}
+			id: "2BDD3970E0EB5B2C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0D2CA6C0DEE589BA"
+				type: "choice"
+			}]
+			tasks: [{
+				id: "0911C8B02DF940D9"
+				item: { count: 1, id: "jdte:mineral_survey" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["2BDD3970E0EB5B2C"]
+			icon: {
+				id: "jdte:large_mineral_extractor"
+			}
+			id: "04C7648C92735B89"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4366D1AE701421B0"
+				type: "choice"
+			}]
+			tasks: [{
+				id: "66B7CAA31B59AA2D"
+				type: "checkmark"
+			}]
+			x: 1.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["7ADE6C7E8686DC14"]
+			id: "275EBAD49FFED081"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "2CDEFB93E38D1358"
+					type: "choice"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4A160ECE30267434"
+					type: "all_table"
+				}
+			]
+			tasks: [{
+				id: "53984739DE56BD4A"
+				item: { count: 1, id: "productivebeesgenesis:mek_centrifuge" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: -3.5d
+		}
+		{
+			id: "029D2B20F3C049BF"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5DAD99830AD7F73B"
+					type: "all_table"
+				}
+				{
+					id: "41F51D61185B7433"
+					item: {
+						count: 1
+						id: "mekanism:pellet_antimatter"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "6187ECF1E6C842A8"
+				item: { count: 1, id: "mekanism_extras:infinite_planting_factory" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -3.5d
+		}
+		{
+			dependencies: [
+				"78F2E1ACAC7BC960"
+				"7FC35B1B389DEF06"
+			]
+			icon: {
+				id: "mekanism_extras:naquadah_reactor_casing"
+			}
+			id: "63D3CB9DA416C774"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "1D33FB18A0191472"
+				item: {
+					components: {
+						"minecraft:custom_data": {
+							CellType: 1b
+						}
+					}
+					count: 1
+					id: "ae2lt:mysterious_cell"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "5DABD74478584421"
+					item: { components: { "ftbquests:missing_item": "mbd2:sun_guiy" }, count: 1, id: "ftbquests:missing_item" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "28616C398C7DCBF4"
+					item: { components: { "ftbquests:missing_item": "mbd2:sun_in" }, count: 1, id: "ftbquests:missing_item" }
+					type: "item"
+				}
+				{
+					count: 254L
+					id: "6511BD9E315B1799"
+					item: { count: 1, id: "mekanism_extras:naquadah_reactor_casing" }
+					type: "item"
+				}
+				{
+					count: 327L
+					id: "0AEE58B4981D1E2F"
+					item: { count: 1, id: "mekanismsun:artificial_sun_casing" }
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 2.5d
+		}
+		{
+			icon: {
+				id: "mekmm:large_heat_generator"
+			}
+			id: "64F72A238DF2ECA4"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4B40F0E119538DBF"
+				type: "choice"
+			}]
+			tasks: [{
+				id: "1E004474D5EA48B9"
+				type: "checkmark"
+			}]
+			x: -5.0d
+			y: -0.5d
+		}
+		{
+			icon: {
+				id: "mekmm:large_wind_generator"
+			}
+			id: "724A7FF3984C6978"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7C73AF396A8EA7DD"
+				type: "choice"
+			}]
+			tasks: [{
+				id: "214F0915FC3F1604"
+				type: "checkmark"
+			}]
+			x: -5.0d
+			y: 1.0d
+		}
+		{
+			icon: {
+				id: "mekmm:large_gas_burning_generator"
+			}
+			id: "755D9BF0E8239345"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6A11CCEF322279F1"
+				type: "choice"
+			}]
+			tasks: [{
+				id: "4B225BAC682A843B"
+				type: "checkmark"
+			}]
+			x: -5.0d
+			y: 2.5d
+		}
+		{
+			id: "7FC35B1B389DEF06"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "42E0DBE71F1F3FA7"
+				type: "random"
+			}]
+			tasks: [{
+				id: "288BB591F7C93E4E"
+				item: { count: 1, id: "mbd2:mbd_gadgets" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["63D3CB9DA416C774"]
+			id: "6E221B07E4C57460"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 64
+				id: "7C398E90E1F6F82B"
+				item: {
+					count: 1
+					id: "mekanism:pellet_antimatter"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "2A6541DE9D5CF799"
+				item: { count: 1, id: "useless_mod:advanced_alloy_furnace_block" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["6E221B07E4C57460"]
+			id: "3379C390BF2BBE1F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 64
+				id: "2A53545EAB818CDD"
+				item: {
+					count: 1
+					id: "bigreactors:energizercell"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "7E4F831BB2097FC3"
+					item: { count: 1, id: "useless_mod:useless_ingot_tier_1" }
+					type: "item"
+				}
+				{
+					id: "6C5D05C1434325C4"
+					item: { count: 1, id: "useless_mod:useless_ingot_tier_2" }
+					type: "item"
+				}
+				{
+					id: "2F2463D9ED163E52"
+					item: { count: 1, id: "useless_mod:useless_ingot_tier_3" }
+					type: "item"
+				}
+				{
+					id: "5CAFB8C02AE0D9C0"
+					item: { count: 1, id: "useless_mod:useless_ingot_tier_4" }
+					type: "item"
+				}
+				{
+					id: "1CA945335BCBE7B1"
+					item: { count: 1, id: "useless_mod:useless_ingot_tier_5" }
+					type: "item"
+				}
+				{
+					id: "32B359BD850A0327"
+					item: { count: 1, id: "useless_mod:useless_ingot_tier_6" }
+					type: "item"
+				}
+				{
+					id: "5D3854B5A0CE0F5D"
+					item: { count: 1, id: "useless_mod:useless_ingot_tier_7" }
+					type: "item"
+				}
+				{
+					id: "151C5CF39E99CC62"
+					item: { count: 1, id: "useless_mod:useless_ingot_tier_8" }
+					type: "item"
+				}
+				{
+					id: "20D8A4A336304896"
+					item: { count: 1, id: "useless_mod:useless_ingot_tier_9" }
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["3379C390BF2BBE1F"]
+			id: "0F89A014CB535AB7"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 128
+				id: "3362F4BC66C6EA03"
+				item: {
+					count: 1
+					id: "bigreactors:energizercell"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "1FD1377A49F0AC77"
+				item: { count: 1, id: "useless_mod:possible_useful_ingot" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["0F89A014CB535AB7"]
+			id: "2ACEEE7DE924E662"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "33D57A719941D7EE"
+				item: {
+					count: 1
+					id: "useless_mod:useful_ingot"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "24E58E8AD7968472"
+				item: { count: 1, id: "useless_mod:useful_ingot" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["2ACEEE7DE924E662"]
+			id: "1F7A3A114A0AA982"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "6390E9FD4F74FFD7"
+				item: {
+					components: {
+						"minecraft:custom_data": {
+							CellType: 1b
+						}
+					}
+					count: 1
+					id: "ae2lt:mysterious_cell"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "10327B2C1DE956E6"
+				item: { components: { "minecraft:enchantments": { levels: { "minecraft:looting": 10, "minecraft:silk_touch": 1 } } }, count: 1, id: "useless_mod:endless_beaf_item" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["5B9D1A574851131D"]
+			id: "781123B9DE542205"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "0C5AB7E8F2EA8A88"
+				item: {
+					components: {
+						"draconicevolution:config_properties": [
+							[
+								{
+									"": "BOOLEAN"
+								}
+								{
+									default_value: 0b
+									formatter: "true_false"
+									name: "charge_held_item"
+									show_on_hud: 1b
+									value: 0b
+								}
+							]
+							[
+								{
+									"": "BOOLEAN"
+								}
+								{
+									default_value: 0b
+									formatter: "true_false"
+									name: "charge_armor"
+									show_on_hud: 1b
+									value: 0b
+								}
+							]
+							[
+								{
+									"": "BOOLEAN"
+								}
+								{
+									default_value: 0b
+									formatter: "true_false"
+									name: "charge_hot_bar"
+									show_on_hud: 1b
+									value: 0b
+								}
+							]
+							[
+								{
+									"": "BOOLEAN"
+								}
+								{
+									default_value: 0b
+									formatter: "true_false"
+									name: "charge_main"
+									show_on_hud: 1b
+									value: 0b
+								}
+							]
+							[
+								{
+									"": "BOOLEAN"
+								}
+								{
+									default_value: 0b
+									formatter: "true_false"
+									name: "charge_curios"
+									show_on_hud: 1b
+									value: 0b
+								}
+							]
+						]
+						"draconicevolution:module_entities": [ ]
+						"draconicevolution:provider_identity": [I;
+							153990552
+							-1202437039
+							-1480144521
+							-2073411687
+						]
+					}
+					count: 1
+					id: "draconicevolution:creative_capacitor"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "5B159D08C93A3CAB"
+				item: { count: 1, id: "jdte:creative_upgrade" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["6E221B07E4C57460"]
+			id: "0E0BA0F5C1D93853"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "06867B8C110FB68B"
+				item: {
+					count: 1
+					id: "ae2:creative_energy_cell"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "2B09AA54A696E0DF"
+					item: { count: 1, id: "useless_mod:multiblock_alloy_furnace_core" }
+					type: "item"
+				}
+				{
+					id: "79E55F7EA762B65C"
+					item: { count: 1, id: "useless_mod:multiblock_alloy_furnace_core" }
+					type: "item"
+				}
+				{
+					id: "375141438945F789"
+					item: { count: 1, id: "useless_mod:me_pattern_assembly" }
+					type: "item"
+				}
+				{
+					count: 15L
+					id: "130E6BA1F3DBB2A3"
+					item: { count: 1, id: "useless_mod:omniversal_furnace_casing" }
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "6D046790E92B0C37"
+					item: { count: 1, id: "useless_mod:useful_coil" }
+					type: "item"
+				}
+			]
+			x: -5.0d
+			y: 6.5d
+		}
+		{
+			icon: {
+				id: "mmcr:extreme_assembly_controller"
+			}
+			id: "5B9D1A574851131D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "2C674AE8D82DDD5C"
+					item: {
+						count: 1
+						id: "mmcr:extended_item_input_bus_ultimate"
+					}
+					type: "item"
+				}
+				{
+					id: "65192C76A226E3C5"
+					item: {
+						count: 1
+						id: "mmcr:extended_item_output_bus_ultimate"
+					}
+					type: "item"
+				}
+				{
+					id: "736947A81035F84D"
+					item: {
+						count: 1
+						id: "mmcr:appflux_me_flux_input_interface"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "2336F4B8D7340ACF"
+					item: { count: 1, id: "mmcr:extreme_assembly_controller" }
+					type: "item"
+				}
+				{
+					count: 73L
+					id: "1EA9E7CCE6A18AF0"
+					item: { count: 1, id: "mmcr:basic_casing" }
+					type: "item"
+				}
+				{
+					count: 21L
+					id: "4AB8155010B6AB59"
+					item: { count: 1, id: "laboratoryblocks:laboratory_glass" }
+					type: "item"
+				}
+				{
+					count: 21L
+					id: "0798267CAA55570B"
+					item: { count: 1, id: "bigreactors:insanite_block" }
+					type: "item"
+				}
+				{
+					id: "2DA319C3FD0ACF0A"
+					item: { components: { "mmcr:terminal_data": { controller: { dimension: "minecraft:overworld", pos: [I; -12, 57, -43 ] }, inventory_mode: "inventory", preview_enabled: 0b, preview_layer: 2147483647, selected_levels: { }, stage: 1 } }, count: 1, id: "mmcr:terminal" }
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: -0.5d
+		}
+	]
+}

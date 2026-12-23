@@ -1,0 +1,290 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "0dfbc78b09695937"
+	group: "42A028A30195363C"
+	icon: {
+		id: "allthemodium:allthemodium_ingot"
+	}
+	id: "0DFBC78B09695937"
+	images: [{
+		click_action: "none:"
+		height: 100.0d
+		id: "00D109E268F98058"
+		image: "ftbquests:textures/picture/beij.png"
+		quest_enhance_exclude_from_box_selection: 0b
+		rotation: 0.0d
+		width: 100.0d
+		x: -9.5d
+		y: 0.5d
+	}]
+	order_index: 1
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			id: "0F184A79A691DDAD"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0A2B6C9AF0C75A84"
+				type: "choice"
+			}]
+			tasks: [{
+				id: "30741FC43858E397"
+				item: { count: 1, id: "mekanismgenerators:heat_generator" }
+				type: "item"
+			}]
+			x: -11.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["0F184A79A691DDAD"]
+			id: "6F3A76312FCC2866"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0D6BA763D4C1AF15"
+				type: "choice"
+			}]
+			tasks: [
+				{
+					id: "05E6E8DE04C021F0"
+					item: { count: 1, id: "rftoolsbuilder:builder" }
+					type: "item"
+				}
+				{
+					id: "714B55260DB85FBE"
+					item: { count: 1, id: "rftoolsbuilder:shape_card_quarry" }
+					type: "item"
+				}
+				{
+					id: "5170ED464FF5EE7E"
+					item: { count: 1, id: "rftoolsbase:filter_module" }
+					type: "item"
+				}
+			]
+			x: -9.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["6F3A76312FCC2866"]
+			id: "151CE4F73108734D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "67F8154CD4E7CE53"
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "3DF971B490653669"
+					item: { count: 1, id: "bigreactors:basic_reactorcontroller" }
+					type: "item"
+				}
+				{
+					id: "3803F9EFBAFD7536"
+					item: { count: 1, id: "bigreactors:basic_reactorcontrolrod" }
+					type: "item"
+				}
+				{
+					id: "1FC139ECF8A7A483"
+					item: { count: 1, id: "bigreactors:basic_reactorfuelrod" }
+					type: "item"
+				}
+				{
+					id: "64079CB7B9C7DCAA"
+					item: { count: 1, id: "bigreactors:basic_reactorpowertapfe_active" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "3B1A68EBE401C05A"
+					item: { count: 1, id: "bigreactors:basic_reactorsolidaccessport" }
+					type: "item"
+				}
+				{
+					count: 21L
+					id: "4CFDEFD163F0C957"
+					item: { count: 1, id: "bigreactors:basic_reactorcasing" }
+					type: "item"
+				}
+			]
+			x: -5.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["3BECEAB564717A0F"]
+			icon: {
+				id: "hostilenetworks:sim_chamber"
+			}
+			id: "7C970D87090989E1"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "125AB66381EB821E"
+				type: "choice"
+			}]
+			tasks: [
+				{
+					id: "7E63D053AB067984"
+					item: { count: 1, id: "extrahnn:simulator_modeling" }
+					type: "item"
+				}
+				{
+					id: "593DF1058CB87E1F"
+					item: { count: 1, id: "hostilenetworks:loot_fabricator" }
+					type: "item"
+				}
+				{
+					id: "1D7035B0F051C7C7"
+					item: { count: 1, id: "hostilenetworks:sim_chamber" }
+					type: "item"
+				}
+				{
+					id: "15C490F69272F8FE"
+					item: { count: 1, id: "hostilenetworks:blank_data_model" }
+					type: "item"
+				}
+				{
+					count: 64L
+					id: "62E1F41286AE72EF"
+					item: { count: 1, id: "hostilenetworks:prediction_matrix" }
+					type: "item"
+				}
+			]
+			x: -7.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["0F5B0332191AFB55"]
+			id: "3BECEAB564717A0F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0EB413EEE26A9178"
+				type: "choice"
+			}]
+			tasks: [
+				{
+					id: "5C6EDC94B8E3FDC7"
+					item: { count: 1, id: "mysticalagriculture:earth_seeds" }
+					type: "item"
+				}
+				{
+					id: "0D46E398A68268B2"
+					item: { count: 1, id: "mysticalagriculture:water_seeds" }
+					type: "item"
+				}
+			]
+			x: -9.5d
+			y: 3.5d
+		}
+		{
+			id: "0F5B0332191AFB55"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2F034451F25260AA"
+				type: "choice"
+			}]
+			tasks: [{
+				id: "63AEB2652CC60115"
+				item: { count: 1, id: "botanypots:terracotta_hopper_botany_pot" }
+				type: "item"
+			}]
+			x: -11.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["7C970D87090989E1"]
+			id: "7DA3EAFEF3DDA12D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "01AA3E983B8346CF"
+				type: "choice"
+			}]
+			tasks: [{
+				id: "40D000CE7D3667BD"
+				item: { count: 1, id: "minecraft:nether_star" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["7DA3EAFEF3DDA12D"]
+			hide_dependency_lines: false
+			id: "107BC4EF3828FF4E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7CF0804B5197DAEA"
+				type: "choice"
+			}]
+			tasks: [{
+				id: "369E76D2FE3BEACE"
+				item: { count: 1, id: "quarryplus:adv_quarry" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: 1.5d
+		}
+		{
+			id: "0C971980DDA513A1"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "06523EB7BD03B183"
+				type: "random"
+			}]
+			tasks: [{
+				id: "626E6A07165F4736"
+				item: { count: 1, id: "naturescompass:naturescompass" }
+				type: "item"
+			}]
+			x: -13.5d
+			y: 0.5d
+		}
+		{
+			id: "379A082FC0E279EA"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0320572A1D5A2BB3"
+				type: "random"
+			}]
+			tasks: [{
+				id: "42D35AC9B8213FA7"
+				item: { count: 1, id: "explorerscompass:explorerscompass" }
+				type: "item"
+			}]
+			x: -13.5d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"107BC4EF3828FF4E"
+				"7DA3EAFEF3DDA12D"
+			]
+			icon: {
+				id: "industrialforegoing:hydroponic_bed"
+			}
+			id: "2C0022F07D7EA605"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "572B7F77F39C6282"
+				type: "random"
+			}]
+			tasks: [{
+				id: "3E4417A8E49C125C"
+				type: "checkmark"
+			}]
+			x: -3.0d
+			y: 1.5d
+		}
+	]
+}
