@@ -1,0 +1,9 @@
+/*
+!/.gitignore
+
+!/config/
+/config/*
+!/config/ftbquests/
+/config/ftbquests/*
+!/config/ftbquests/quests/
+!/kubejs/
