@@ -1,5 +1,4 @@
 {
-	autofocus_id: "002C7774AFDDE8E1"
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "neo_ae_eco"
@@ -11,46 +10,479 @@
 		id: "ftbquests:custom_icon"
 	}
 	id: "0B95A484D54448CF"
-	images: [{
-		click_action: "none:"
-		height: 100.0d
-		id: "44601E36B3DD2732"
-		image: "ftbquests:textures/picture/beij.png"
-		quest_enhance_exclude_from_box_selection: 0b
-		rotation: 0.0d
-		width: 100.0d
-		x: -3.0d
-		y: 1.0d
-	}]
-	order_index: 6
+	images: [
+		{
+			click_action: "none:quest_enhance:text_v3:1.0:17:minecraft:default章节编写人：OneBot"
+			dev: 1b
+			height: 9.625d
+			id: "3D3585BACEA11281"
+			image: ""
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 16.125d
+			x: -13.5d
+			y: -4.5d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:1.0:17:minecraft:defaultECO多方块结构"
+			height: 8.0d
+			id: "247E71BE28DE4515"
+			image: ""
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 8.9375d
+			x: -17.5d
+			y: 11.0d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:1.0:17:minecraft:defaultECO - 集成工作站"
+			height: 0.9166666666666666d
+			id: "4442CE8F9C0A7C27"
+			image: ""
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 5.75d
+			x: -18.5d
+			y: 15.0d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:1.0:17:minecraft:defaultECO - 可拓展存储子系统"
+			color: 5636095
+			height: 0.9166666666666666d
+			id: "70099648CD56DBD9"
+			image: ""
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 5.75d
+			x: -18.0d
+			y: 21.0d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:1.0:17:minecraft:defaultECO - 可拓展合成子系统"
+			color: 5636095
+			height: 0.9166666666666666d
+			id: "1F95C21D7229A669"
+			image: ""
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 5.75d
+			x: -18.0d
+			y: 27.0d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:1.0:17:minecraft:defaultECO - 可拓展计算子系统"
+			color: 5636095
+			height: 0.9166666666666666d
+			id: "073743CCAFC54462"
+			image: ""
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 5.75d
+			x: -18.0d
+			y: 33.0d
+		}
+		{
+			height: 10.8125d
+			id: "544EDDBB5FC08D2D"
+			image: "ftbquests:textures/picture/neoaeeco_main_1.png"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 15.875d
+			x: -18.5d
+			y: 1.5d
+		}
+		{
+			click_action: "none:"
+			height: 5.625d
+			id: "4E6A96B85F78B289"
+			image: "ftbquests:textures/picture/neoaeeco_dxjc_2.png"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 7.875d
+			x: -10.0d
+			y: 15.0d
+		}
+		{
+			height: 4.125d
+			id: "43BF5523FA1F4A2F"
+			image: "ftbquests:textures/picture/neoaeeco_cczxt_3.png"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 14.8125d
+			x: -21.0d
+			y: 21.0d
+		}
+		{
+			click_action: "none:"
+			height: 4.0625d
+			id: "3A2E47780549E4C4"
+			image: "ftbquests:textures/picture/neoaeeco_hczxt_4.png"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 14.625d
+			x: -21.0d
+			y: 27.0d
+		}
+		{
+			click_action: "none:"
+			height: 4.1875d
+			id: "10811579B0818AB7"
+			image: "ftbquests:textures/picture/neoaeeco_jszxt_5.png"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 14.8125d
+			x: -21.0d
+			y: 33.0d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:1.0:17:minecraft:default存"
+			height: 1.8333333333333333d
+			id: "3F86FA7CFFA6E066"
+			image: ""
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.6666666666666667d
+			x: 5.5d
+			y: 15.0d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:1.0:17:minecraft:default储"
+			height: 1.8333333333333333d
+			id: "50E7791753959E3C"
+			image: ""
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.6666666666666667d
+			x: 5.5d
+			y: 16.5d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:1.0:17:minecraft:default阵"
+			height: 1.8333333333333333d
+			id: "7290E0498B247DE9"
+			image: ""
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 3.0d
+			x: 5.5d
+			y: 18.0d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:1.0:17:minecraft:default矩"
+			height: 1.8333333333333333d
+			id: "4CE0F308596256A6"
+			image: ""
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 3.0d
+			x: 5.5d
+			y: 19.5d
+		}
+		{
+			height: 2.5d
+			id: "68F4A1C7797119F5"
+			image: "ftbquests:textures/picture/neoecoae_djcgui_8.png"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 5.0d
+			x: -10.0d
+			y: 11.5d
+		}
+	]
+	order_index: 9
+	quest_enhance_chapter_background: "ftbquests:textures/picture/beij.png"
 	quest_enhance_decorative_lines: [ ]
-	quest_enhance_hidden_dependency_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [
+		{
+			dependency: "q:68b60af6fdde5fa0"
+			reveal_on_hover: 1b
+			source: "q:23b4283212130b1f"
+		}
+		{
+			dependency: "q:36f3e1aec1c9c76"
+			reveal_on_hover: 1b
+			source: "q:23b4283212130b1f"
+		}
+		{
+			dependency: "q:417e50a0b61bcb63"
+			reveal_on_hover: 1b
+			source: "q:4af46df390d86cc5"
+		}
+		{
+			dependency: "q:36f3e1aec1c9c76"
+			reveal_on_hover: 1b
+			source: "q:4af46df390d86cc5"
+		}
+		{
+			dependency: "q:e7c7db6b9d13139"
+			reveal_on_hover: 0b
+			source: "q:36bc132bca1c8494"
+		}
+		{
+			dependency: "q:e7c7db6b9d13139"
+			reveal_on_hover: 1b
+			source: "q:21225acd4bce9789"
+		}
+		{
+			dependency: "q:e7c7db6b9d13139"
+			reveal_on_hover: 1b
+			source: "q:335087608320bb88"
+		}
+		{
+			dependency: "q:e7c7db6b9d13139"
+			reveal_on_hover: 1b
+			source: "q:55f0e37c8a6d7225"
+		}
+		{
+			dependency: "q:36f3e1aec1c9c76"
+			reveal_on_hover: 0b
+			source: "q:7b7c4b8cbd04df66"
+		}
+		{
+			dependency: "q:e7c7db6b9d13139"
+			reveal_on_hover: 1b
+			source: "q:7b7c4b8cbd04df66"
+		}
+		{
+			dependency: "q:30a992b91b3f5fad"
+			reveal_on_hover: 1b
+			source: "q:7b7c4b8cbd04df66"
+		}
+		{
+			dependency: "q:e7c7db6b9d13139"
+			reveal_on_hover: 1b
+			source: "q:5c98af4a3a3ae813"
+		}
+		{
+			dependency: "q:36f3e1aec1c9c76"
+			reveal_on_hover: 1b
+			source: "q:45cfdeecb7fc565d"
+		}
+		{
+			dependency: "q:36f3e1aec1c9c76"
+			reveal_on_hover: 1b
+			source: "q:2079007a24429a5e"
+		}
+		{
+			dependency: "q:36f3e1aec1c9c76"
+			reveal_on_hover: 1b
+			source: "q:2a70741583de8a81"
+		}
+		{
+			dependency: "q:e7c7db6b9d13139"
+			reveal_on_hover: 1b
+			source: "q:2e7e49b480424563"
+		}
+		{
+			dependency: "q:36f3e1aec1c9c76"
+			reveal_on_hover: 1b
+			source: "q:538f52edc8995e15"
+		}
+		{
+			dependency: "q:36f3e1aec1c9c76"
+			reveal_on_hover: 1b
+			source: "q:5c702edae9363de5"
+		}
+		{
+			dependency: "q:36f3e1aec1c9c76"
+			reveal_on_hover: 1b
+			source: "q:224d5309bbbd8e6e"
+		}
+		{
+			dependency: "q:b9ca61af90328e6"
+			reveal_on_hover: 1b
+			source: "q:224d5309bbbd8e6e"
+		}
+		{
+			dependency: "q:36f3e1aec1c9c76"
+			reveal_on_hover: 1b
+			source: "q:a9c633d01330ed0"
+		}
+		{
+			dependency: "q:36f3e1aec1c9c76"
+			reveal_on_hover: 1b
+			source: "q:5c2b9f4bac4891dd"
+		}
+		{
+			dependency: "q:e7c7db6b9d13139"
+			reveal_on_hover: 1b
+			source: "q:63b2e7cb1fb27c12"
+		}
+		{
+			dependency: "q:e7c7db6b9d13139"
+			reveal_on_hover: 1b
+			source: "q:70d2b614697558a3"
+		}
+		{
+			dependency: "q:e7c7db6b9d13139"
+			reveal_on_hover: 1b
+			source: "q:1f78a8322eb9f05e"
+		}
+		{
+			dependency: "q:e7c7db6b9d13139"
+			reveal_on_hover: 1b
+			source: "q:56af3efc3175f65c"
+		}
+		{
+			dependency: "q:e7c7db6b9d13139"
+			reveal_on_hover: 1b
+			source: "q:6152bc4994e8b69b"
+		}
+		{
+			dependency: "q:e7c7db6b9d13139"
+			reveal_on_hover: 1b
+			source: "q:3e8c7c6ce44d1756"
+		}
+		{
+			dependency: "q:e7c7db6b9d13139"
+			reveal_on_hover: 1b
+			source: "q:2889c2b4486f8a47"
+		}
+		{
+			dependency: "q:e7c7db6b9d13139"
+			reveal_on_hover: 1b
+			source: "q:1951a41b864c6f22"
+		}
+		{
+			dependency: "q:e7c7db6b9d13139"
+			reveal_on_hover: 1b
+			source: "q:3f7a5445d52272f6"
+		}
+		{
+			dependency: "q:e7c7db6b9d13139"
+			reveal_on_hover: 1b
+			source: "q:4ccfd5da4a52de0e"
+		}
+		{
+			dependency: "q:e7c7db6b9d13139"
+			reveal_on_hover: 1b
+			source: "q:608ecd37b6177851"
+		}
+		{
+			dependency: "q:e7c7db6b9d13139"
+			reveal_on_hover: 1b
+			source: "q:b591fe4faf9b3c2"
+		}
+		{
+			dependency: "q:e7c7db6b9d13139"
+			reveal_on_hover: 1b
+			source: "q:5a1628e8d90f3ee"
+		}
+		{
+			dependency: "q:e7c7db6b9d13139"
+			reveal_on_hover: 1b
+			source: "q:c15a35a83711374"
+		}
+		{
+			dependency: "q:e7c7db6b9d13139"
+			reveal_on_hover: 1b
+			source: "q:5b8fdf0b8614ec61"
+		}
+		{
+			dependency: "q:e7c7db6b9d13139"
+			reveal_on_hover: 1b
+			source: "q:34a085be2122d875"
+		}
+		{
+			dependency: "q:e7c7db6b9d13139"
+			reveal_on_hover: 1b
+			source: "q:1086432b53c3179f"
+		}
+		{
+			dependency: "q:e7c7db6b9d13139"
+			reveal_on_hover: 1b
+			source: "q:7321691864f36321"
+		}
+		{
+			dependency: "q:b9ca61af90328e6"
+			reveal_on_hover: 1b
+			source: "q:3f9d93d7d0ac3d30"
+		}
+		{
+			dependency: "q:3f9d93d7d0ac3d30"
+			reveal_on_hover: 1b
+			source: "q:6a16beaa3bb561b7"
+		}
+		{
+			dependency: "q:6a16beaa3bb561b7"
+			reveal_on_hover: 1b
+			source: "q:36bc132bca1c8494"
+		}
+		{
+			dependency: "q:6a16beaa3bb561b7"
+			reveal_on_hover: 1b
+			source: "q:335087608320bb88"
+		}
+		{
+			dependency: "q:6a16beaa3bb561b7"
+			reveal_on_hover: 1b
+			source: "q:7f99f0a3bb689d51"
+		}
+		{
+			dependency: "q:6a16beaa3bb561b7"
+			reveal_on_hover: 1b
+			source: "q:5c98af4a3a3ae813"
+		}
+		{
+			dependency: "q:36f3e1aec1c9c76"
+			reveal_on_hover: 1b
+			source: "q:2cd5e25d4ce76aed"
+		}
+		{
+			dependency: "q:1086432b53c3179f"
+			reveal_on_hover: 1b
+			source: "q:6cf23f69c165e4b8"
+		}
+		{
+			dependency: "q:5c702edae9363de5"
+			reveal_on_hover: 1b
+			source: "q:6cf23f69c165e4b8"
+		}
+		{
+			dependency: "q:538f52edc8995e15"
+			reveal_on_hover: 1b
+			source: "q:6cf23f69c165e4b8"
+		}
+	]
 	quest_links: [ ]
 	quests: [
 		{
+			dependencies: ["40BD661CA678060C"]
 			id: "1FB5A1AF33928C1E"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
-				exclude_from_claim_all: true
-				id: "72054272DBF8EBE4"
-				type: "random"
+				count: 64
+				id: "27ABCEF61C5388FB"
+				item: {
+					count: 1
+					id: "neoecoae:energized_fluix_crystal_block"
+				}
+				type: "item"
 			}]
 			tasks: [{
 				id: "5B0115C46D14A20A"
 				item: { count: 1, id: "neoecoae:energized_fluix_crystal" }
 				type: "item"
 			}]
-			x: -6.5d
+			x: -4.5d
 			y: -2.0d
 		}
 		{
-			dependencies: ["002C7774AFDDE8E1"]
+			dependencies: [
+				"4B627DC97C042991"
+				"6FBADB671BDE63F5"
+			]
+			dependency_requirement: "one_completed"
 			id: "572916F8DC5F8C36"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
-				exclude_from_claim_all: true
-				id: "11E2A5167A423DE3"
-				type: "random"
+				count: 64
+				id: "299DE5EE954230CC"
+				item: {
+					count: 1
+					id: "neoecoae:energized_crystal_block"
+				}
+				type: "item"
 			}]
 			tasks: [{
 				id: "463613E0E87F9777"
@@ -65,9 +497,13 @@
 			id: "40BD661CA678060C"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
-				exclude_from_claim_all: true
-				id: "3D4A3E9A6A890DCB"
-				type: "random"
+				count: 64
+				id: "74107C0C2438CF8C"
+				item: {
+					count: 1
+					id: "neoecoae:energized_crystal_dust"
+				}
+				type: "item"
 			}]
 			tasks: [{
 				id: "1CE0BC39EEF0F1FE"
@@ -82,16 +518,20 @@
 			id: "2F6CC10420AD657A"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
-				exclude_from_claim_all: true
-				id: "6D48FA7532355023"
-				type: "random"
+				count: 64
+				id: "10886C28660D3CA2"
+				item: {
+					count: 1
+					id: "neoecoae:energized_fluix_crystal_dust"
+				}
+				type: "item"
 			}]
 			tasks: [{
 				id: "57A7CA66517ABDA6"
 				item: { count: 1, id: "neoecoae:energized_fluix_crystal_dust" }
 				type: "item"
 			}]
-			x: -4.5d
+			x: -2.5d
 			y: -2.0d
 		}
 		{
@@ -99,10 +539,11 @@
 			id: "39E6BD5BCB8FA8DE"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
-				id: "23CB99457F332203"
+				count: 16
+				id: "3A8165A36AFB51A3"
 				item: {
 					count: 1
-					id: "neoecoae:energized_superconductive_ingot"
+					id: "neoecoae:energized_superconductive_block"
 				}
 				type: "item"
 			}]
@@ -111,7 +552,7 @@
 				item: { count: 1, id: "neoecoae:energized_superconductive_ingot" }
 				type: "item"
 			}]
-			x: -2.5d
+			x: -0.5d
 			y: -2.0d
 		}
 		{
@@ -119,6 +560,7 @@
 			id: "06187DDFC02760C9"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
+				count: 64
 				id: "5B226BF7C9AA552F"
 				item: {
 					count: 1
@@ -135,14 +577,18 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["06187DDFC02760C9"]
+			dependencies: [
+				"06187DDFC02760C9"
+				"0268CBAA801AA98B"
+			]
 			id: "67139FEB800ABBE2"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
-				id: "227C4163B0597EFA"
+				count: 16
+				id: "6568F4C6CD9130C3"
 				item: {
 					count: 1
-					id: "neoecoae:crystal_ingot"
+					id: "neoecoae:aluminum_alloy_casing"
 				}
 				type: "item"
 			}]
@@ -151,18 +597,19 @@
 				item: { count: 1, id: "neoecoae:aluminum_alloy_casing" }
 				type: "item"
 			}]
-			x: -4.5d
-			y: 2.0d
+			x: -2.5d
+			y: 4.0d
 		}
 		{
 			dependencies: ["06187DDFC02760C9"]
 			id: "1F178F95E50565B9"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
+				count: 16
 				id: "4157CD511E65340E"
 				item: {
 					count: 1
-					id: "neoecoae:crystal_ingot"
+					id: "neoecoae:crystal_matrix"
 				}
 				type: "item"
 			}]
@@ -175,14 +622,18 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["1F178F95E50565B9"]
+			dependencies: [
+				"1F178F95E50565B9"
+				"39E6BD5BCB8FA8DE"
+			]
 			id: "2F5017D747CB5D8C"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
-				id: "79878CBDE4CDEE67"
+				count: 16
+				id: "47091202919FB8C6"
 				item: {
 					count: 1
-					id: "neoecoae:crystal_matrix"
+					id: "neoecoae:superconducting_processor"
 				}
 				type: "item"
 			}]
@@ -191,18 +642,23 @@
 				item: { count: 1, id: "neoecoae:superconducting_processor" }
 				type: "item"
 			}]
-			x: -0.5d
-			y: 2.0d
+			x: 1.5d
+			y: -1.0d
 		}
 		{
-			dependencies: ["2F5017D747CB5D8C"]
+			dependencies: [
+				"67139FEB800ABBE2"
+				"2F5017D747CB5D8C"
+			]
+			hide_dependency_lines: true
 			id: "0B9CA61AF90328E6"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
-				id: "79B17C664E567AF9"
+				count: 8
+				id: "02A5610ADD079676"
 				item: {
 					count: 1
-					id: "neoecoae:crystal_matrix"
+					id: "neoecoae:large_integrated_working_station_casing"
 				}
 				type: "item"
 			}]
@@ -212,770 +668,86 @@
 				item: { count: 1, id: "neoecoae:integrated_working_station" }
 				type: "item"
 			}]
-			x: 2.0d
-			y: 0.0d
+			x: -14.0d
+			y: 15.0d
 		}
 		{
-			dependencies: ["0B9CA61AF90328E6"]
+			dependencies: ["036F3E1AEC1C9C76"]
 			id: "65247EB3FEB56B0C"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
-				count: 4
-				id: "5CB71F6EEB09BF25"
+				count: 8
+				id: "7BAB72B1BA3690F1"
 				item: {
 					count: 1
-					id: "neoecoae:crystal_matrix"
+					id: "neoecoae:eco_cell_component_16m"
 				}
 				type: "item"
 			}]
+			size: 1.5d
 			tasks: [{
 				id: "5494CC8221A2D6B5"
 				item: { count: 1, id: "neoecoae:eco_cell_component_16m" }
 				type: "item"
 			}]
-			x: 4.0d
-			y: -1.0d
+			x: -6.5d
+			y: 15.0d
 		}
 		{
-			dependencies: ["0B9CA61AF90328E6"]
+			dependencies: ["65247EB3FEB56B0C"]
 			id: "40182BD6CAE9F9AA"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
-				count: 4
-				id: "6CB7AF72AAFDDBD5"
+				count: 8
+				id: "58D5B2E7CD39837B"
 				item: {
 					count: 1
-					id: "neoecoae:crystal_matrix"
+					id: "neoecoae:eco_cell_component_64m"
 				}
 				type: "item"
 			}]
+			size: 1.5d
 			tasks: [{
 				id: "48D9B5335A02F4CA"
 				item: { count: 1, id: "neoecoae:eco_cell_component_64m" }
 				type: "item"
 			}]
-			x: 4.0d
-			y: 0.0d
+			x: -3.5d
+			y: 15.0d
 		}
 		{
-			dependencies: ["0B9CA61AF90328E6"]
+			dependencies: ["40182BD6CAE9F9AA"]
 			id: "78DD02CC01D29A64"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
-				count: 4
-				id: "3A71A00AE45AAF7D"
+				count: 8
+				id: "7BC956B86BE2971D"
 				item: {
 					count: 1
-					id: "neoecoae:crystal_matrix"
+					id: "neoecoae:eco_cell_component_256m"
 				}
 				type: "item"
 			}]
+			size: 1.5d
 			tasks: [{
 				id: "6AABB9FC22112BC5"
 				item: { count: 1, id: "neoecoae:eco_cell_component_256m" }
 				type: "item"
 			}]
-			x: 4.0d
-			y: 1.0d
+			x: -0.5d
+			y: 15.0d
 		}
 		{
-			dependencies: ["78DD02CC01D29A64"]
-			hide_dependency_lines: true
-			icon: {
-				id: "neoecoae:storage_system_l9"
-			}
-			id: "1646C0831081651C"
-			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				id: "1EBF895FD0D4A6C8"
-				item: {
-					count: 1
-					id: "neoecoae:eco_cell_component_256m"
-				}
-				type: "item"
-			}]
-			tasks: [
-				{
-					id: "6F40AF6140437A89"
-					item: { count: 1, id: "neoecoae:storage_system_l9" }
-					type: "item"
-				}
-				{
-					count: 24L
-					id: "07B5C1FD39500B43"
-					item: { count: 1, id: "neoecoae:energy_cell_l9" }
-					type: "item"
-				}
-				{
-					count: 36L
-					id: "4080CB3B33765AA9"
-					item: { count: 1, id: "neoecoae:eco_drive" }
-					type: "item"
-				}
-				{
-					count: 16L
-					id: "60536A4E5AECA065"
-					item: { count: 1, id: "neoecoae:storage_casing" }
-					type: "item"
-				}
-				{
-					count: 12L
-					id: "3C79843563784724"
-					item: { count: 1, id: "neoecoae:storage_vent" }
-					type: "item"
-				}
-				{
-					id: "56BB59685555B9E5"
-					item: { count: 1, id: "neoecoae:storage_interface" }
-					type: "item"
-				}
-			]
-			x: 5.5d
-			y: 1.0d
-		}
-		{
-			dependencies: ["40182BD6CAE9F9AA"]
-			hide_dependency_lines: true
-			icon: {
-				id: "neoecoae:storage_system_l6"
-			}
-			id: "3BA79430E2BA33B9"
-			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				id: "105D6FA031D2FA09"
-				item: {
-					count: 1
-					id: "neoecoae:eco_cell_component_64m"
-				}
-				type: "item"
-			}]
-			tasks: [
-				{
-					id: "4A8F028736265160"
-					item: { count: 1, id: "neoecoae:storage_system_l6" }
-					type: "item"
-				}
-				{
-					count: 24L
-					id: "4F2EDD5A409CA7C3"
-					item: { count: 1, id: "neoecoae:energy_cell_l6" }
-					type: "item"
-				}
-				{
-					count: 36L
-					id: "13E78131B0B6063E"
-					item: { count: 1, id: "neoecoae:eco_drive" }
-					type: "item"
-				}
-				{
-					count: 16L
-					id: "1659A3149B41C168"
-					item: { count: 1, id: "neoecoae:storage_casing" }
-					type: "item"
-				}
-				{
-					count: 12L
-					id: "49AB56A182F858F0"
-					item: { count: 1, id: "neoecoae:storage_vent" }
-					type: "item"
-				}
-				{
-					id: "66CD92D94BE8E9E7"
-					item: { count: 1, id: "neoecoae:storage_interface" }
-					type: "item"
-				}
-			]
-			x: 5.5d
-			y: 0.0d
-		}
-		{
-			dependencies: ["65247EB3FEB56B0C"]
-			hide_dependency_lines: true
-			icon: {
-				id: "neoecoae:storage_system_l4"
-			}
-			id: "7F55FAFA18AED217"
-			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				id: "238F6BC10F5A5E55"
-				item: {
-					count: 1
-					id: "neoecoae:eco_cell_component_16m"
-				}
-				type: "item"
-			}]
-			tasks: [
-				{
-					id: "5E84B58C52956792"
-					item: { count: 1, id: "neoecoae:storage_system_l4" }
-					type: "item"
-				}
-				{
-					count: 24L
-					id: "5C764015ED0DA712"
-					item: { count: 1, id: "neoecoae:energy_cell_l4" }
-					type: "item"
-				}
-				{
-					count: 16L
-					id: "7BC496B17936CE84"
-					item: { count: 1, id: "neoecoae:eco_drive" }
-					type: "item"
-				}
-				{
-					count: 16L
-					id: "31953BE355E7CC93"
-					item: { count: 1, id: "neoecoae:storage_casing" }
-					type: "item"
-				}
-				{
-					count: 12L
-					id: "70CCA903196C7E2A"
-					item: { count: 1, id: "neoecoae:storage_vent" }
-					type: "item"
-				}
-				{
-					id: "1E9FD071AB51FCAA"
-					item: { count: 1, id: "neoecoae:storage_interface" }
-					type: "item"
-				}
-			]
-			x: 5.5d
-			y: -1.0d
-		}
-		{
-			dependencies: ["65247EB3FEB56B0C"]
-			hide_dependency_lines: true
-			icon: {
-				id: "neoecoae:crafting_system_l4"
-			}
-			id: "593F86C5BD37B56A"
-			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				id: "1277BA4628942EA7"
-				item: {
-					count: 1
-					id: "neoecoae:eco_cell_component_16m"
-				}
-				type: "item"
-			}]
-			tasks: [
-				{
-					id: "198CD1F4F16B4419"
-					item: { count: 1, id: "neoecoae:crafting_system_l4" }
-					type: "item"
-				}
-				{
-					count: 22L
-					id: "515EE01ED9C82284"
-					item: { count: 1, id: "neoecoae:crafting_parallel_core_l4" }
-					type: "item"
-				}
-				{
-					id: "3467017C115C932C"
-					item: { count: 1, id: "neoecoae:input_hatch" }
-					type: "item"
-				}
-				{
-					id: "4534CD6721C1AE87"
-					item: { count: 1, id: "neoecoae:output_hatch" }
-					type: "item"
-				}
-				{
-					id: "46530C03832C1229"
-					item: { count: 1, id: "neoecoae:crafting_interface" }
-					type: "item"
-				}
-				{
-					count: 11L
-					id: "76D9CF2D92B22A1B"
-					item: { count: 1, id: "neoecoae:crafting_worker" }
-					type: "item"
-				}
-				{
-					count: 20L
-					id: "74F3850C9326B4FC"
-					item: { count: 1, id: "neoecoae:crafting_casing" }
-					type: "item"
-				}
-				{
-					count: 22L
-					id: "6E018699D39A6CAE"
-					item: { count: 1, id: "neoecoae:crafting_pattern_bus" }
-					type: "item"
-				}
-				{
-					count: 11L
-					id: "33E3B364255A12ED"
-					item: { count: 1, id: "neoecoae:crafting_vent" }
-					type: "item"
-				}
-			]
-			x: 7.0d
-			y: -1.0d
-		}
-		{
-			dependencies: ["40182BD6CAE9F9AA"]
-			hide_dependency_lines: true
-			icon: {
-				id: "neoecoae:crafting_system_l6"
-			}
-			id: "51B4AFD8DDF56A95"
-			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				id: "35FD8441B719DA3B"
-				item: {
-					count: 1
-					id: "neoecoae:eco_cell_component_64m"
-				}
-				type: "item"
-			}]
-			tasks: [
-				{
-					id: "7FD3A0ABD3C71245"
-					item: { count: 1, id: "neoecoae:crafting_system_l6" }
-					type: "item"
-				}
-				{
-					count: 22L
-					id: "5664B230833AF1F0"
-					item: { count: 1, id: "neoecoae:crafting_parallel_core_l6" }
-					type: "item"
-				}
-				{
-					id: "28B634FFC154A1B1"
-					item: { count: 1, id: "neoecoae:input_hatch" }
-					type: "item"
-				}
-				{
-					id: "74BF2E137B9C36E8"
-					item: { count: 1, id: "neoecoae:output_hatch" }
-					type: "item"
-				}
-				{
-					id: "29FFFE277CCA8881"
-					item: { count: 1, id: "neoecoae:crafting_interface" }
-					type: "item"
-				}
-				{
-					count: 11L
-					id: "336AAA66577194F2"
-					item: { count: 1, id: "neoecoae:crafting_worker" }
-					type: "item"
-				}
-				{
-					count: 20L
-					id: "0F01468D642397F2"
-					item: { count: 1, id: "neoecoae:crafting_casing" }
-					type: "item"
-				}
-				{
-					count: 22L
-					id: "499CE8A7484BA8CD"
-					item: { count: 1, id: "neoecoae:crafting_pattern_bus" }
-					type: "item"
-				}
-				{
-					count: 11L
-					id: "22B920058A5E2539"
-					item: { count: 1, id: "neoecoae:crafting_vent" }
-					type: "item"
-				}
-			]
-			x: 7.0d
-			y: 0.0d
-		}
-		{
-			dependencies: ["78DD02CC01D29A64"]
-			hide_dependency_lines: true
-			icon: {
-				id: "neoecoae:crafting_system_l9"
-			}
-			id: "6DB08C53DCF87F6F"
-			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				id: "789D443B819FE4BC"
-				item: {
-					count: 1
-					id: "neoecoae:eco_cell_component_256m"
-				}
-				type: "item"
-			}]
-			tasks: [
-				{
-					id: "2A24DE40E5AE984F"
-					item: { count: 1, id: "neoecoae:crafting_system_l9" }
-					type: "item"
-				}
-				{
-					count: 22L
-					id: "40BAD2C6ECCD316A"
-					item: { count: 1, id: "neoecoae:crafting_parallel_core_l9" }
-					type: "item"
-				}
-				{
-					id: "0CB4C2F27D176481"
-					item: { count: 1, id: "neoecoae:input_hatch" }
-					type: "item"
-				}
-				{
-					id: "3C83CF84D612834D"
-					item: { count: 1, id: "neoecoae:output_hatch" }
-					type: "item"
-				}
-				{
-					id: "6E7A2E4F383037B1"
-					item: { count: 1, id: "neoecoae:crafting_interface" }
-					type: "item"
-				}
-				{
-					count: 11L
-					id: "237AFCACDF0C3174"
-					item: { count: 1, id: "neoecoae:crafting_worker" }
-					type: "item"
-				}
-				{
-					count: 20L
-					id: "29DDF44092B3168D"
-					item: { count: 1, id: "neoecoae:crafting_casing" }
-					type: "item"
-				}
-				{
-					count: 22L
-					id: "04554CBFCDFAE7E0"
-					item: { count: 1, id: "neoecoae:crafting_pattern_bus" }
-					type: "item"
-				}
-				{
-					count: 11L
-					id: "63D757998FF28534"
-					item: { count: 1, id: "neoecoae:crafting_vent" }
-					type: "item"
-				}
-			]
-			x: 7.0d
-			y: 1.0d
-		}
-		{
-			dependencies: ["65247EB3FEB56B0C"]
-			icon: {
-				id: "neoecoae:computation_system_l4"
-			}
-			id: "002AF0DF83E6A4C8"
-			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				id: "75AAB634FC3071D9"
-				item: {
-					count: 1
-					id: "neoecoae:eco_cell_component_16m"
-				}
-				type: "item"
-			}]
-			tasks: [
-				{
-					id: "5AC58227A033D23F"
-					item: { count: 1, id: "neoecoae:computation_system_l4" }
-					type: "item"
-				}
-				{
-					id: "0347F131410F83A4"
-					item: { count: 1, id: "neoecoae:computation_transmitter" }
-					type: "item"
-				}
-				{
-					count: 22L
-					id: "2B15788A8A858B15"
-					item: { count: 1, id: "neoecoae:computation_drive" }
-					type: "item"
-				}
-				{
-					count: 22L
-					id: "2C3F943075C352E1"
-					item: { count: 1, id: "neoecoae:computation_parallel_core_l4" }
-					type: "item"
-				}
-				{
-					count: 11L
-					id: "46A1C359413E019E"
-					item: { count: 1, id: "neoecoae:computation_threading_core_l4" }
-					type: "item"
-				}
-				{
-					id: "6C033C2A76EA90FC"
-					item: { count: 1, id: "neoecoae:computation_cooling_controller_l4" }
-					type: "item"
-				}
-				{
-					count: 21L
-					id: "4D98FD74453D6877"
-					item: { count: 1, id: "neoecoae:computation_casing" }
-					type: "item"
-				}
-				{
-					id: "54789F0D359DE866"
-					item: { count: 1, id: "neoecoae:computation_interface" }
-					type: "item"
-				}
-			]
-			x: 8.5d
-			y: -1.0d
-		}
-		{
-			dependencies: ["40182BD6CAE9F9AA"]
-			icon: {
-				id: "neoecoae:computation_system_l6"
-			}
-			id: "2D99CFA300F3F82E"
-			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				id: "4FDDFA349C2D8B7E"
-				item: {
-					count: 1
-					id: "neoecoae:eco_cell_component_64m"
-				}
-				type: "item"
-			}]
-			tasks: [
-				{
-					id: "416783FABE6B6D23"
-					item: { count: 1, id: "neoecoae:computation_system_l6" }
-					type: "item"
-				}
-				{
-					count: 11L
-					id: "61C433EF37429F27"
-					item: { count: 1, id: "neoecoae:computation_transmitter" }
-					type: "item"
-				}
-				{
-					count: 22L
-					id: "1304F38773763A30"
-					item: { count: 1, id: "neoecoae:computation_drive" }
-					type: "item"
-				}
-				{
-					count: 22L
-					id: "7AB548B711FBC790"
-					item: { count: 1, id: "neoecoae:computation_parallel_core_l6" }
-					type: "item"
-				}
-				{
-					count: 11L
-					id: "78BD76170B267E9D"
-					item: { count: 1, id: "neoecoae:computation_threading_core_l6" }
-					type: "item"
-				}
-				{
-					count: 11L
-					id: "31CE68335E7E2AFC"
-					item: { count: 1, id: "neoecoae:computation_threading_core_l6" }
-					type: "item"
-				}
-				{
-					count: 21L
-					id: "131B2DC209ADAC12"
-					item: { count: 1, id: "neoecoae:computation_casing" }
-					type: "item"
-				}
-				{
-					id: "2F4E5AD5B1C4E4F2"
-					item: { count: 1, id: "neoecoae:computation_interface" }
-					type: "item"
-				}
-			]
-			x: 8.5d
-			y: 0.0d
-		}
-		{
-			dependencies: ["78DD02CC01D29A64"]
-			icon: {
-				id: "neoecoae:computation_system_l9"
-			}
-			id: "63B30D5B60FE9C80"
-			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				id: "08F99A31F1D39940"
-				item: {
-					count: 1
-					id: "neoecoae:eco_cell_component_256m"
-				}
-				type: "item"
-			}]
-			tasks: [
-				{
-					id: "0F26FED2A82C422D"
-					item: { count: 1, id: "neoecoae:computation_system_l9" }
-					type: "item"
-				}
-				{
-					count: 11L
-					id: "71A5E4E873A72348"
-					item: { count: 1, id: "neoecoae:computation_transmitter" }
-					type: "item"
-				}
-				{
-					count: 22L
-					id: "47B7590ECDD44C33"
-					item: { count: 1, id: "neoecoae:computation_drive" }
-					type: "item"
-				}
-				{
-					count: 22L
-					id: "2DFD83777823FB2D"
-					item: { count: 1, id: "neoecoae:computation_parallel_core_l9" }
-					type: "item"
-				}
-				{
-					count: 11L
-					id: "44F4B34EAC887EB5"
-					item: { count: 1, id: "neoecoae:computation_threading_core_l9" }
-					type: "item"
-				}
-				{
-					id: "248A4740A94743EC"
-					item: { count: 1, id: "neoecoae:computation_cooling_controller_l9" }
-					type: "item"
-				}
-				{
-					id: "1E84E8F6BBE560A7"
-					item: { count: 1, id: "neoecoae:computation_interface" }
-					type: "item"
-				}
-				{
-					count: 21L
-					id: "1201BDEF6B772D07"
-					item: { count: 1, id: "neoecoae:computation_casing" }
-					type: "item"
-				}
-			]
-			x: 8.5d
-			y: 1.0d
-		}
-		{
-			dependencies: ["002AF0DF83E6A4C8"]
-			id: "227E8A14C5AF36C6"
-			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				id: "1086771020A87276"
-				item: {
-					count: 1
-					id: "neoecoae:eco_cell_component_16m"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "72E57340BDFFB61A"
-				item: { count: 1, id: "neoecoae:eco_computation_cell_l4" }
-				type: "item"
-			}]
-			x: 10.0d
-			y: -1.0d
-		}
-		{
-			dependencies: ["2D99CFA300F3F82E"]
-			id: "159C05F260274DB8"
-			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				id: "62687DFBC2310428"
-				item: {
-					count: 1
-					id: "neoecoae:eco_cell_component_64m"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "6C93899B3760431A"
-				item: { count: 1, id: "neoecoae:eco_computation_cell_l6" }
-				type: "item"
-			}]
-			x: 10.0d
-			y: 0.0d
-		}
-		{
-			dependencies: ["63B30D5B60FE9C80"]
-			id: "0C2AE9D5A889102C"
-			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				id: "213E3EEE6715D150"
-				item: {
-					count: 1
-					id: "neoecoae:eco_cell_component_256m"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "4D551A998B3B4EFE"
-				item: { count: 1, id: "neoecoae:eco_computation_cell_l9" }
-				type: "item"
-			}]
-			x: 10.0d
-			y: 1.0d
-		}
-		{
-			id: "002C7774AFDDE8E1"
-			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				id: "3F585CD46FABA06D"
-				item: {
-					count: 1
-					id: "neoecoae:flawless_budding_energized_crystal"
-				}
-				type: "item"
-			}]
-			size: 1.0d
-			tasks: [
-				{
-					id: "2337119A26B2F166"
-					item: { count: 1, id: "ae2:flawless_budding_quartz" }
-					type: "item"
-				}
-				{
-					id: "1766973A30669226"
-					item: { count: 1, id: "powah:charged_snowball" }
-					type: "item"
-				}
-			]
-			x: -6.5d
-			y: 2.0d
-		}
-		{
-			dependencies: [
-				"7C7B247472D2A22B"
-				"6BD19C918B186962"
-			]
-			icon: {
-				id: "useless_mod:advanced_alloy_furnace_block"
-			}
-			id: "6AE73BFC782E01DA"
-			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				id: "484D1A4D328414D4"
-				item: {
-					count: 1
-					id: "useless_mod:advanced_alloy_furnace_block"
-				}
-				type: "item"
-			}]
-			shape: "gear"
-			size: 2.0d
-			tasks: [{
-				id: "1306C539F06D4E43"
-				type: "checkmark"
-			}]
-			x: 4.0d
-			y: 6.5d
-		}
-		{
-			dependencies: ["6DB08C53DCF87F6F"]
+			dependencies: ["036F3E1AEC1C9C76"]
 			hide_dependency_lines: true
 			id: "6AF1DD87FB947D92"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
-				count: 64
-				id: "12BD4FC16A8FE7C4"
+				count: 7
+				id: "166EEB26996ECD8B"
 				item: {
 					count: 1
-					id: "ae2:cell_component_256k"
+					id: "neoecoae:crafting_network_switch"
 				}
 				type: "item"
 			}]
@@ -986,20 +758,20 @@
 				item: { count: 1, id: "neoecoae:crafting_network_switch" }
 				type: "item"
 			}]
-			x: -6.0d
-			y: 5.0d
+			x: -3.0d
+			y: 27.0d
 		}
 		{
-			dependencies: ["63B30D5B60FE9C80"]
+			dependencies: ["036F3E1AEC1C9C76"]
 			hide_dependency_lines: true
 			id: "125992B0CDF08F25"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
-				count: 64
-				id: "5C2514C1D028252B"
+				count: 7
+				id: "5FC6153E44E573F8"
 				item: {
 					count: 1
-					id: "ae2:cell_component_256k"
+					id: "neoecoae:computation_network_switch"
 				}
 				type: "item"
 			}]
@@ -1010,19 +782,19 @@
 				item: { count: 1, id: "neoecoae:computation_network_switch" }
 				type: "item"
 			}]
-			x: -6.0d
-			y: 8.0d
+			x: -3.0d
+			y: 33.0d
 		}
 		{
 			dependencies: ["6AF1DD87FB947D92"]
 			id: "597773C166746079"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
-				count: 64
-				id: "451BBBE8C5F20AB4"
+				count: 7
+				id: "08B4FE23CC049139"
 				item: {
 					count: 1
-					id: "ae2:cell_component_256k"
+					id: "neoecoae:crafting_high_energy_network_switch"
 				}
 				type: "item"
 			}]
@@ -1033,19 +805,19 @@
 				item: { count: 1, id: "neoecoae:crafting_high_energy_network_switch" }
 				type: "item"
 			}]
-			x: -2.0d
-			y: 5.0d
+			x: 1.0d
+			y: 27.0d
 		}
 		{
 			dependencies: ["125992B0CDF08F25"]
 			id: "1663D92FDA50B8FE"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
-				count: 64
-				id: "3D4229E75FBE40E6"
+				count: 7
+				id: "06FC041400A803BE"
 				item: {
 					count: 1
-					id: "ae2:cell_component_256k"
+					id: "neoecoae:computation_high_energy_network_switch"
 				}
 				type: "item"
 			}]
@@ -1056,100 +828,2355 @@
 				item: { count: 1, id: "neoecoae:computation_high_energy_network_switch" }
 				type: "item"
 			}]
-			x: -2.0d
-			y: 8.0d
+			x: 1.0d
+			y: 33.0d
 		}
 		{
-			dependencies: ["597773C166746079"]
-			icon: {
-				id: "neoecoae:crafting_system_l9"
-			}
-			id: "7C7B247472D2A22B"
+			dependencies: ["23F918B68268EA54"]
+			id: "4B627DC97C042991"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
-				count: 32
-				id: "7F70BC9FD2718738"
+				count: 64
+				id: "1BF4A1A88EC70E3D"
+				item: {
+					count: 1
+					id: "neoecoprototype:charged_green_crystal_matrix"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "26E16BE8DDB649C5"
+				item: { count: 1, id: "neoecoprototype:charged_green_crystal_matrix" }
+				type: "item"
+			}]
+			x: -8.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0E7C7DB6B9D13139"]
+			id: "23F918B68268EA54"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 64
+				id: "5DE98B90B509009B"
+				item: {
+					count: 1
+					id: "neoecoprototype:simplify_green_crystal_matrix"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "18E0C39D9D86B0BA"
+				item: { count: 1, id: "neoecoprototype:simplify_green_crystal_matrix" }
+				type: "item"
+			}]
+			x: -10.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0E7C7DB6B9D13139"]
+			id: "6FBADB671BDE63F5"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "6CED7809B83FF896"
+				item: {
+					count: 1
+					id: "neoecoae:flawless_budding_energized_crystal"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "12C475AC58823539"
+					item: { count: 1, id: "ae2:flawless_budding_quartz" }
+					type: "item"
+				}
+				{
+					id: "505FDC324B49C945"
+					item: { count: 1, id: "powah:charged_snowball" }
+					type: "item"
+				}
+			]
+			x: -6.5d
+			y: 2.0d
+		}
+		{
+			id: "0E7C7DB6B9D13139"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "070A746EEAF0CA57"
+				type: "checkmark"
+			}]
+			x: -18.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["0E7C7DB6B9D13139"]
+			id: "7E1ED5772EF22F2E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 64
+				id: "729642A0779935CA"
+				item: {
+					count: 1
+					id: "neoecoae:aluminum_alloy_dust"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "2A555E732004735A"
+				item: { count: 1, id: "neoecoae:aluminum_alloy_dust" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7E1ED5772EF22F2E"]
+			id: "0268CBAA801AA98B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 64
+				id: "1337B2C23ACC9381"
+				item: {
+					count: 1
+					id: "neoecoae:aluminum_alloy_ingot"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "07BB55A5F5926AB2"
+				item: { count: 1, id: "neoecoae:aluminum_alloy_ingot" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["0B9CA61AF90328E6"]
+			id: "036F3E1AEC1C9C76"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "56D1A1E8DBB1CAB6"
+				item: {
+					components: {
+						"ae2:encoded_processing_pattern": {
+							sparseInputs: [
+								{
+									"#": 8L
+									"#t": "ae2:i"
+									id: "neoecoae:large_integrated_working_station_casing"
+								}
+								{
+									"#": 1L
+									"#t": "ae2:i"
+									id: "neoecoae:integrated_working_station"
+								}
+								{
+									"#": 1L
+									"#t": "ae2:i"
+									id: "neoecoae:large_integrated_working_station_output_hatch"
+								}
+								{
+									"#": 1L
+									"#t": "ae2:i"
+									id: "neoecoae:large_integrated_working_station_interface"
+								}
+								{
+									"#": 1L
+									"#t": "ae2:i"
+									id: "neoecoae:large_integrated_working_station_input_hatch"
+								}
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+							]
+							sparseOutputs: [
+								{
+									"#": 1L
+									"#t": "ae2:i"
+									components: {
+										"minecraft:custom_name": "\"ECO - 大型集成工作站\""
+										"minecraft:written_book_content": {
+											author: "001_0"
+											resolved: 1b
+											title: {
+												raw: "多方块"
+											}
+										}
+									}
+									id: "minecraft:written_book"
+								}
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+							]
+						}
+						"data_energistics:processing_pattern_matching": { }
+						"minecraft:custom_data": {
+							encodePlayer: "001_0"
+						}
+					}
+					count: 1
+					id: "ae2:processing_pattern"
+				}
+				type: "item"
+			}]
+			size: 2.0d
+			tasks: [{
+				id: "6EB46606A34A9117"
+				type: "checkmark"
+			}]
+			x: -10.0d
+			y: 15.0d
+		}
+		{
+			dependencies: ["67139FEB800ABBE2"]
+			id: "417E50A0B61BCB63"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 16
+				id: "21ABEA037F21BAE3"
+				item: {
+					count: 1
+					id: "neoecoae:crafting_casing"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6D3C88B9D2FFEDC7"
+				item: { count: 1, id: "neoecoae:crafting_casing" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["67139FEB800ABBE2"]
+			id: "68B60AF6FDDE5FA0"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 16
+				id: "01A20EB8A9C81140"
+				item: {
+					count: 1
+					id: "neoecoae:storage_casing"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "28C4488DBCAC5175"
+				item: { count: 1, id: "neoecoae:storage_casing" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["67139FEB800ABBE2"]
+			id: "30A992B91B3F5FAD"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 16
+				id: "01164DD07FA1A9D1"
+				item: {
+					count: 1
+					id: "neoecoae:computation_casing"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "48C65582E901EB8D"
+				item: { count: 1, id: "neoecoae:computation_casing" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"68B60AF6FDDE5FA0"
+				"21225ACD4BCE9789"
+				"36BC132BCA1C8494"
+				"036F3E1AEC1C9C76"
+			]
+			id: "23B4283212130B1F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "00C49BA6AC941B9B"
+				item: {
+					components: {
+						"ae2:encoded_processing_pattern": {
+							sparseInputs: [
+								{
+									"#": 1L
+									"#t": "ae2:i"
+									id: "neoecoae:storage_system_l4"
+								}
+								{
+									"#": 22L
+									"#t": "ae2:i"
+									id: "neoecoae:storage_casing"
+								}
+								{
+									"#": 1L
+									"#t": "ae2:i"
+									id: "neoecoae:storage_interface"
+								}
+								{
+									"#": 33L
+									"#t": "ae2:i"
+									id: "neoecoae:eco_drive"
+								}
+								{
+									"#": 22L
+									"#t": "ae2:i"
+									id: "neoecoae:energy_cell_l4"
+								}
+								{
+									"#": 11L
+									"#t": "ae2:i"
+									id: "neoecoae:storage_vent"
+								}
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+							]
+							sparseOutputs: [
+								{
+									"#": 1L
+									"#t": "ae2:i"
+									components: {
+										"minecraft:written_book_content": {
+											author: "001_0"
+											resolved: 1b
+											title: {
+												raw: "多方块"
+											}
+										}
+									}
+									id: "minecraft:written_book"
+								}
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+							]
+						}
+						"data_energistics:processing_pattern_matching": { }
+						"minecraft:custom_data": {
+							encodePlayer: "001_0"
+						}
+						"minecraft:custom_name": "\"ECO - L4 可拓展存储子系统主机\""
+					}
+					count: 1
+					id: "ae2:processing_pattern"
+				}
+				type: "item"
+			}]
+			size: 2.0d
+			tasks: [{
+				id: "167F799C50E2B095"
+				item: { count: 1, id: "neoecoae:storage_system_l4" }
+				type: "item"
+			}]
+			x: -14.0d
+			y: 21.0d
+		}
+		{
+			dependencies: [
+				"23B4283212130B1F"
+				"04A942C8EF747FA8"
+			]
+			id: "718B1B441E1C003B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "319A332757419258"
+				item: {
+					components: {
+						"ae2:encoded_processing_pattern": {
+							sparseInputs: [
+								{
+									"#": 1L
+									"#t": "ae2:i"
+									id: "neoecoae:storage_system_l6"
+								}
+								{
+									"#": 22L
+									"#t": "ae2:i"
+									id: "neoecoae:storage_casing"
+								}
+								{
+									"#": 1L
+									"#t": "ae2:i"
+									id: "neoecoae:storage_interface"
+								}
+								{
+									"#": 33L
+									"#t": "ae2:i"
+									id: "neoecoae:eco_drive"
+								}
+								{
+									"#": 22L
+									"#t": "ae2:i"
+									id: "neoecoae:energy_cell_l6"
+								}
+								{
+									"#": 11L
+									"#t": "ae2:i"
+									id: "neoecoae:storage_vent"
+								}
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+							]
+							sparseOutputs: [
+								{
+									"#": 1L
+									"#t": "ae2:i"
+									components: {
+										"minecraft:written_book_content": {
+											author: "001_0"
+											resolved: 1b
+											title: {
+												raw: "多方块"
+											}
+										}
+									}
+									id: "minecraft:written_book"
+								}
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+							]
+						}
+						"data_energistics:processing_pattern_matching": { }
+						"minecraft:custom_data": {
+							encodePlayer: "001_0"
+						}
+						"minecraft:custom_name": "\"ECO - L6 可拓展存储子系统主机\""
+					}
+					count: 1
+					id: "ae2:processing_pattern"
+				}
+				type: "item"
+			}]
+			size: 2.0d
+			tasks: [{
+				id: "0EB25E6EDF2856F4"
+				item: { count: 1, id: "neoecoae:storage_system_l6" }
+				type: "item"
+			}]
+			x: -10.5d
+			y: 21.0d
+		}
+		{
+			dependencies: [
+				"718B1B441E1C003B"
+				"6C88AC7B28271A82"
+			]
+			id: "6B310E692A17D6B3"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "1D1EA30016C1E4FD"
+				item: {
+					components: {
+						"ae2:encoded_processing_pattern": {
+							sparseInputs: [
+								{
+									"#": 1L
+									"#t": "ae2:i"
+									id: "neoecoae:storage_system_l9"
+								}
+								{
+									"#": 22L
+									"#t": "ae2:i"
+									id: "neoecoae:storage_casing"
+								}
+								{
+									"#": 1L
+									"#t": "ae2:i"
+									id: "neoecoae:storage_interface"
+								}
+								{
+									"#": 33L
+									"#t": "ae2:i"
+									id: "neoecoae:eco_drive"
+								}
+								{
+									"#": 22L
+									"#t": "ae2:i"
+									id: "neoecoae:energy_cell_l9"
+								}
+								{
+									"#": 11L
+									"#t": "ae2:i"
+									id: "neoecoae:storage_vent"
+								}
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+							]
+							sparseOutputs: [
+								{
+									"#": 1L
+									"#t": "ae2:i"
+									components: {
+										"minecraft:written_book_content": {
+											author: "001_0"
+											resolved: 1b
+											title: {
+												raw: "多方块"
+											}
+										}
+									}
+									id: "minecraft:written_book"
+								}
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+							]
+						}
+						"data_energistics:processing_pattern_matching": { }
+						"minecraft:custom_data": {
+							encodePlayer: "001_0"
+						}
+						"minecraft:custom_name": "\"ECO - L9 可拓展存储子系统主机\""
+					}
+					count: 1
+					id: "ae2:processing_pattern"
+				}
+				type: "item"
+			}]
+			size: 2.0d
+			tasks: [{
+				id: "22F3333C251C248C"
+				item: { count: 1, id: "neoecoae:storage_system_l9" }
+				type: "item"
+			}]
+			x: -7.0d
+			y: 21.0d
+		}
+		{
+			id: "21225ACD4BCE9789"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 8
+				id: "3E724BD0042AD347"
+				item: {
+					count: 1
+					id: "neoecoae:eco_cell_component_16m"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "18308B59C6412701"
+				item: { count: 1, id: "neoecoae:energy_cell_l4" }
+				type: "item"
+			}]
+			x: -14.0d
+			y: 23.0d
+		}
+		{
+			dependencies: ["21225ACD4BCE9789"]
+			id: "04A942C8EF747FA8"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 8
+				id: "63AC10834D141AAA"
+				item: {
+					count: 1
+					id: "neoecoae:eco_cell_component_64m"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "61518F7EF4F049EC"
+				item: { count: 1, id: "neoecoae:energy_cell_l6" }
+				type: "item"
+			}]
+			x: -10.5d
+			y: 23.0d
+		}
+		{
+			dependencies: ["04A942C8EF747FA8"]
+			id: "6C88AC7B28271A82"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4B77991B75A3A2A4"
 				item: {
 					count: 1
 					id: "neoecoae:eco_cell_component_256m"
 				}
 				type: "item"
 			}]
+			tasks: [{
+				id: "7A0B71792086CAE3"
+				item: { count: 1, id: "neoecoae:energy_cell_l9" }
+				type: "item"
+			}]
+			x: -7.0d
+			y: 23.0d
+		}
+		{
+			dependencies: [
+				"0E7C7DB6B9D13139"
+				"6A16BEAA3BB561B7"
+			]
+			id: "36BC132BCA1C8494"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 8
+				id: "6E5A2E42B5509E97"
+				item: {
+					count: 1
+					id: "neoecoae:eco_cell_component_16m"
+				}
+				type: "item"
+			}]
 			tasks: [
 				{
-					count: 8L
-					id: "6BD0572AB0F54074"
-					item: { count: 1, id: "neoecoae:crafting_system_l9" }
+					id: "3A99CB87EF7B1649"
+					item: { count: 1, id: "neoecoae:storage_interface" }
 					type: "item"
 				}
 				{
-					count: 176L
-					id: "0C6CE83ADAB8F859"
-					item: { count: 1, id: "neoecoae:crafting_parallel_core_l9" }
+					id: "7AAE0A95F73301AC"
+					item: { count: 1, id: "neoecoae:eco_drive" }
 					type: "item"
 				}
 				{
-					count: 8L
-					id: "78E3D9FA2C405E71"
-					item: { count: 1, id: "neoecoae:input_hatch" }
+					id: "4409DD22DFD17C89"
+					item: { count: 1, id: "neoecoae:storage_vent" }
 					type: "item"
 				}
-				{
-					count: 8L
-					id: "31D24CFFFBCBF3C2"
-					item: { count: 1, id: "neoecoae:output_hatch" }
-					type: "item"
+			]
+			x: -14.0d
+			y: 19.0d
+		}
+		{
+			dependencies: [
+				"036F3E1AEC1C9C76"
+				"417E50A0B61BCB63"
+				"335087608320BB88"
+				"55F0E37C8A6D7225"
+			]
+			id: "4AF46DF390D86CC5"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7D43C08BDCDE1AA5"
+				item: {
+					components: {
+						"ae2:encoded_processing_pattern": {
+							sparseInputs: [
+								{
+									"#": 1L
+									"#t": "ae2:i"
+									id: "neoecoae:crafting_system_l4"
+								}
+								{
+									"#": 20L
+									"#t": "ae2:i"
+									id: "neoecoae:crafting_casing"
+								}
+								{
+									"#": 1L
+									"#t": "ae2:i"
+									id: "neoecoae:output_hatch"
+								}
+								{
+									"#": 1L
+									"#t": "ae2:i"
+									id: "neoecoae:crafting_interface"
+								}
+								{
+									"#": 1L
+									"#t": "ae2:i"
+									id: "neoecoae:input_hatch"
+								}
+								{
+									"#": 11L
+									"#t": "ae2:i"
+									id: "neoecoae:crafting_worker"
+								}
+								{
+									"#": 22L
+									"#t": "ae2:i"
+									id: "neoecoae:crafting_parallel_core_l4"
+								}
+								{
+									"#": 22L
+									"#t": "ae2:i"
+									id: "neoecoae:crafting_pattern_bus"
+								}
+								{
+									"#": 11L
+									"#t": "ae2:i"
+									id: "neoecoae:crafting_vent"
+								}
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+							]
+							sparseOutputs: [
+								{
+									"#": 1L
+									"#t": "ae2:i"
+									components: {
+										"minecraft:written_book_content": {
+											author: "001_0"
+											resolved: 1b
+											title: {
+												raw: "多方块"
+											}
+										}
+									}
+									id: "minecraft:written_book"
+								}
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+							]
+						}
+						"data_energistics:processing_pattern_matching": { }
+						"minecraft:custom_data": {
+							encodePlayer: "001_0"
+						}
+						"minecraft:custom_name": "\"ECO - F4 可拓展合成子系统主机\""
+					}
+					count: 1
+					id: "ae2:processing_pattern"
 				}
-				{
-					count: 8L
-					id: "1D7EF7C6010335E7"
-					item: { count: 1, id: "neoecoae:crafting_interface" }
-					type: "item"
+				type: "item"
+			}]
+			size: 2.0d
+			tasks: [{
+				id: "15E92DF63CBCE813"
+				item: { count: 1, id: "neoecoae:crafting_system_l4" }
+				type: "item"
+			}]
+			x: -14.0d
+			y: 27.0d
+		}
+		{
+			dependencies: [
+				"4AF46DF390D86CC5"
+				"0056BA3DD97A6D71"
+			]
+			id: "588DA2CB087CA26E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "77DB45B39A26B125"
+				item: {
+					components: {
+						"ae2:encoded_processing_pattern": {
+							sparseInputs: [
+								{
+									"#": 1L
+									"#t": "ae2:i"
+									id: "neoecoae:crafting_system_l6"
+								}
+								{
+									"#": 20L
+									"#t": "ae2:i"
+									id: "neoecoae:crafting_casing"
+								}
+								{
+									"#": 1L
+									"#t": "ae2:i"
+									id: "neoecoae:output_hatch"
+								}
+								{
+									"#": 1L
+									"#t": "ae2:i"
+									id: "neoecoae:crafting_interface"
+								}
+								{
+									"#": 1L
+									"#t": "ae2:i"
+									id: "neoecoae:input_hatch"
+								}
+								{
+									"#": 11L
+									"#t": "ae2:i"
+									id: "neoecoae:crafting_worker"
+								}
+								{
+									"#": 22L
+									"#t": "ae2:i"
+									id: "neoecoae:crafting_parallel_core_l6"
+								}
+								{
+									"#": 22L
+									"#t": "ae2:i"
+									id: "neoecoae:crafting_pattern_bus"
+								}
+								{
+									"#": 11L
+									"#t": "ae2:i"
+									id: "neoecoae:crafting_vent"
+								}
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+							]
+							sparseOutputs: [
+								{
+									"#": 1L
+									"#t": "ae2:i"
+									components: {
+										"minecraft:written_book_content": {
+											author: "001_0"
+											resolved: 1b
+											title: {
+												raw: "多方块"
+											}
+										}
+									}
+									id: "minecraft:written_book"
+								}
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+							]
+						}
+						"data_energistics:processing_pattern_matching": { }
+						"minecraft:custom_data": {
+							encodePlayer: "001_0"
+						}
+						"minecraft:custom_name": "\"ECO - F6 可拓展合成子系统主机\""
+					}
+					count: 1
+					id: "ae2:processing_pattern"
 				}
-				{
-					count: 88L
-					id: "449D6B5BC149C6AE"
-					item: { count: 1, id: "neoecoae:crafting_worker" }
-					type: "item"
+				type: "item"
+			}]
+			size: 2.0d
+			tasks: [{
+				id: "37081FBA9ACBA9B0"
+				item: { count: 1, id: "neoecoae:crafting_system_l6" }
+				type: "item"
+			}]
+			x: -10.503061224489798d
+			y: 26.98112244897957d
+		}
+		{
+			dependencies: [
+				"588DA2CB087CA26E"
+				"12F9235EF57F6204"
+			]
+			id: "5A4472F69B98C87D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "2A0F5D5B52EBAA1D"
+				item: {
+					components: {
+						"ae2:encoded_processing_pattern": {
+							sparseInputs: [
+								{
+									"#": 1L
+									"#t": "ae2:i"
+									id: "neoecoae:crafting_system_l9"
+								}
+								{
+									"#": 20L
+									"#t": "ae2:i"
+									id: "neoecoae:crafting_casing"
+								}
+								{
+									"#": 1L
+									"#t": "ae2:i"
+									id: "neoecoae:output_hatch"
+								}
+								{
+									"#": 1L
+									"#t": "ae2:i"
+									id: "neoecoae:crafting_interface"
+								}
+								{
+									"#": 1L
+									"#t": "ae2:i"
+									id: "neoecoae:input_hatch"
+								}
+								{
+									"#": 11L
+									"#t": "ae2:i"
+									id: "neoecoae:crafting_worker"
+								}
+								{
+									"#": 22L
+									"#t": "ae2:i"
+									id: "neoecoae:crafting_parallel_core_l9"
+								}
+								{
+									"#": 22L
+									"#t": "ae2:i"
+									id: "neoecoae:crafting_pattern_bus"
+								}
+								{
+									"#": 11L
+									"#t": "ae2:i"
+									id: "neoecoae:crafting_vent"
+								}
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+							]
+							sparseOutputs: [
+								{
+									"#": 1L
+									"#t": "ae2:i"
+									components: {
+										"minecraft:written_book_content": {
+											author: "001_0"
+											resolved: 1b
+											title: {
+												raw: "多方块"
+											}
+										}
+									}
+									id: "minecraft:written_book"
+								}
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+							]
+						}
+						"data_energistics:processing_pattern_matching": { }
+						"minecraft:custom_data": {
+							encodePlayer: "001_0"
+						}
+						"minecraft:custom_name": "\"ECO - F9 可拓展合成子系统主机\""
+					}
+					count: 1
+					id: "ae2:processing_pattern"
 				}
-				{
-					count: 160L
-					id: "1B2B9ADD0DE11A7F"
-					item: { count: 1, id: "neoecoae:crafting_casing" }
-					type: "item"
+				type: "item"
+			}]
+			size: 2.0d
+			tasks: [{
+				id: "337D7E9DC9D100BC"
+				item: { count: 1, id: "neoecoae:crafting_system_l9" }
+				type: "item"
+			}]
+			x: -7.0d
+			y: 27.0d
+		}
+		{
+			id: "55F0E37C8A6D7225"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 8
+				id: "6D888AF835D1A59C"
+				item: {
+					count: 1
+					id: "neoecoae:eco_cell_component_16m"
 				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "4D12423567829A4E"
+				item: { count: 1, id: "neoecoae:crafting_parallel_core_l4" }
+				type: "item"
+			}]
+			x: -14.0d
+			y: 29.0d
+		}
+		{
+			dependencies: ["55F0E37C8A6D7225"]
+			id: "0056BA3DD97A6D71"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 8
+				id: "4D4783720436F179"
+				item: {
+					count: 1
+					id: "neoecoae:eco_cell_component_64m"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "22EA357850D24F69"
+				item: { count: 1, id: "neoecoae:crafting_parallel_core_l6" }
+				type: "item"
+			}]
+			x: -10.5d
+			y: 29.0d
+		}
+		{
+			dependencies: ["0056BA3DD97A6D71"]
+			id: "12F9235EF57F6204"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "407020987B1BA04A"
+				item: {
+					count: 1
+					id: "neoecoae:eco_cell_component_256m"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "4F3E29BB2C234227"
+				item: { count: 1, id: "neoecoae:crafting_parallel_core_l9" }
+				type: "item"
+			}]
+			x: -7.0d
+			y: 29.0d
+		}
+		{
+			dependencies: ["6A16BEAA3BB561B7"]
+			id: "335087608320BB88"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 8
+				id: "5D35959CA00DD560"
+				item: {
+					count: 1
+					id: "neoecoae:eco_cell_component_16m"
+				}
+				type: "item"
+			}]
+			tasks: [
 				{
-					count: 176L
-					id: "266157F6E787C0C3"
+					id: "707C1650E486F3AF"
 					item: { count: 1, id: "neoecoae:crafting_pattern_bus" }
 					type: "item"
 				}
 				{
-					count: 88L
-					id: "2CFC3ACC9B503DBF"
+					id: "658702CF7676C702"
 					item: { count: 1, id: "neoecoae:crafting_vent" }
 					type: "item"
 				}
 				{
-					count: 8L
-					id: "378510B563A794BF"
-					item: { count: 1, id: "neoecoae:crafting_high_energy_network_switch" }
+					id: "70186C16BC7C2DE6"
+					item: { count: 1, id: "neoecoae:output_hatch" }
+					type: "item"
+				}
+				{
+					id: "5652208054D3F4F4"
+					item: { count: 1, id: "neoecoae:input_hatch" }
+					type: "item"
+				}
+				{
+					id: "18DAB3AD92B9EA74"
+					item: { count: 1, id: "neoecoae:crafting_interface" }
+					type: "item"
+				}
+				{
+					id: "5671102FCE8CFA10"
+					item: { count: 1, id: "neoecoae:crafting_interface" }
+					type: "item"
+				}
+				{
+					id: "2711E5EFF0E15FF8"
+					item: { count: 1, id: "neoecoae:crafting_worker" }
 					type: "item"
 				}
 			]
-			x: 1.0d
-			y: 5.0d
+			x: -14.0d
+			y: 25.0d
 		}
 		{
-			dependencies: ["1663D92FDA50B8FE"]
-			icon: {
-				id: "neoecoae:computation_system_l9"
-			}
-			id: "6BD19C918B186962"
+			dependencies: [
+				"036F3E1AEC1C9C76"
+				"30A992B91B3F5FAD"
+				"7F99F0A3BB689D51"
+				"5C98AF4A3A3AE813"
+				"0E7C7DB6B9D13139"
+			]
+			id: "7B7C4B8CBD04DF66"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
-				count: 32
-				id: "4AF69C3B4D3FB7B9"
+				id: "5434BA108F5F193D"
+				item: {
+					components: {
+						"ae2:encoded_processing_pattern": {
+							sparseInputs: [
+								{
+									"#": 1L
+									"#t": "ae2:i"
+									id: "neoecoae:computation_system_l4"
+								}
+								{
+									"#": 21L
+									"#t": "ae2:i"
+									id: "neoecoae:computation_casing"
+								}
+								{
+									"#": 1L
+									"#t": "ae2:i"
+									id: "neoecoae:computation_interface"
+								}
+								{
+									"#": 11L
+									"#t": "ae2:i"
+									id: "neoecoae:computation_transmitter"
+								}
+								{
+									"#": 22L
+									"#t": "ae2:i"
+									id: "neoecoae:computation_drive"
+								}
+								{
+									"#": 22L
+									"#t": "ae2:i"
+									id: "neoecoae:computation_parallel_core_l4"
+								}
+								{
+									"#": 11L
+									"#t": "ae2:i"
+									id: "neoecoae:computation_threading_core_l4"
+								}
+								{
+									"#": 1L
+									"#t": "ae2:i"
+									id: "neoecoae:computation_cooling_controller_l4"
+								}
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+							]
+							sparseOutputs: [
+								{
+									"#": 1L
+									"#t": "ae2:i"
+									components: {
+										"minecraft:custom_name": "\"ECO - C4 可拓展计算子系统主机\""
+										"minecraft:written_book_content": {
+											author: "001_0"
+											resolved: 1b
+											title: {
+												raw: "多方块"
+											}
+										}
+									}
+									id: "minecraft:written_book"
+								}
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+							]
+						}
+						"data_energistics:processing_pattern_matching": { }
+						"minecraft:custom_data": {
+							encodePlayer: "001_0"
+						}
+					}
+					count: 1
+					id: "ae2:processing_pattern"
+				}
+				type: "item"
+			}]
+			size: 2.0d
+			tasks: [{
+				id: "6682BEA360D45938"
+				item: { count: 1, id: "neoecoae:computation_system_l4" }
+				type: "item"
+			}]
+			x: -14.0d
+			y: 33.0d
+		}
+		{
+			dependencies: [
+				"7B7C4B8CBD04DF66"
+				"51B8658D20415F4A"
+			]
+			id: "09449390E68EC22C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "3BEC65B60C2C729A"
+				item: {
+					components: {
+						"ae2:encoded_processing_pattern": {
+							sparseInputs: [
+								{
+									"#": 1L
+									"#t": "ae2:i"
+									id: "neoecoae:computation_system_l6"
+								}
+								{
+									"#": 21L
+									"#t": "ae2:i"
+									id: "neoecoae:computation_casing"
+								}
+								{
+									"#": 1L
+									"#t": "ae2:i"
+									id: "neoecoae:computation_interface"
+								}
+								{
+									"#": 11L
+									"#t": "ae2:i"
+									id: "neoecoae:computation_transmitter"
+								}
+								{
+									"#": 22L
+									"#t": "ae2:i"
+									id: "neoecoae:computation_drive"
+								}
+								{
+									"#": 22L
+									"#t": "ae2:i"
+									id: "neoecoae:computation_parallel_core_l6"
+								}
+								{
+									"#": 11L
+									"#t": "ae2:i"
+									id: "neoecoae:computation_threading_core_l6"
+								}
+								{
+									"#": 1L
+									"#t": "ae2:i"
+									id: "neoecoae:computation_cooling_controller_l6"
+								}
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+							]
+							sparseOutputs: [
+								{
+									"#": 1L
+									"#t": "ae2:i"
+									components: {
+										"minecraft:custom_name": "\"ECO - C6 可拓展计算子系统主机\""
+										"minecraft:written_book_content": {
+											author: "001_0"
+											resolved: 1b
+											title: {
+												raw: "多方块"
+											}
+										}
+									}
+									id: "minecraft:written_book"
+								}
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+							]
+						}
+						"data_energistics:processing_pattern_matching": { }
+						"minecraft:custom_data": {
+							encodePlayer: "001_0"
+						}
+					}
+					count: 1
+					id: "ae2:processing_pattern"
+				}
+				type: "item"
+			}]
+			size: 2.0d
+			tasks: [{
+				id: "3D7CE60DC07F64BA"
+				item: { count: 1, id: "neoecoae:computation_system_l6" }
+				type: "item"
+			}]
+			x: -10.5d
+			y: 33.0d
+		}
+		{
+			dependencies: [
+				"09449390E68EC22C"
+				"777C899E3C10802C"
+			]
+			id: "4F6E63C1F02C8428"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "64197FB25490A2BC"
+				item: {
+					components: {
+						"ae2:encoded_processing_pattern": {
+							sparseInputs: [
+								{
+									"#": 1L
+									"#t": "ae2:i"
+									id: "neoecoae:computation_system_l9"
+								}
+								{
+									"#": 21L
+									"#t": "ae2:i"
+									id: "neoecoae:computation_casing"
+								}
+								{
+									"#": 1L
+									"#t": "ae2:i"
+									id: "neoecoae:computation_interface"
+								}
+								{
+									"#": 11L
+									"#t": "ae2:i"
+									id: "neoecoae:computation_transmitter"
+								}
+								{
+									"#": 22L
+									"#t": "ae2:i"
+									id: "neoecoae:computation_drive"
+								}
+								{
+									"#": 22L
+									"#t": "ae2:i"
+									id: "neoecoae:computation_parallel_core_l9"
+								}
+								{
+									"#": 11L
+									"#t": "ae2:i"
+									id: "neoecoae:computation_threading_core_l9"
+								}
+								{
+									"#": 1L
+									"#t": "ae2:i"
+									id: "neoecoae:computation_cooling_controller_l9"
+								}
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+							]
+							sparseOutputs: [
+								{
+									"#": 1L
+									"#t": "ae2:i"
+									components: {
+										"minecraft:custom_name": "\"ECO - C9 可拓展计算子系统主机\""
+										"minecraft:written_book_content": {
+											author: "001_0"
+											resolved: 1b
+											title: {
+												raw: "多方块"
+											}
+										}
+									}
+									id: "minecraft:written_book"
+								}
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+							]
+						}
+						"data_energistics:processing_pattern_matching": { }
+						"minecraft:custom_data": {
+							encodePlayer: "001_0"
+						}
+					}
+					count: 1
+					id: "ae2:processing_pattern"
+				}
+				type: "item"
+			}]
+			size: 2.0d
+			tasks: [{
+				id: "50C2661776C1614F"
+				item: { count: 1, id: "neoecoae:computation_system_l9" }
+				type: "item"
+			}]
+			x: -7.0d
+			y: 33.0d
+		}
+		{
+			dependencies: ["6A16BEAA3BB561B7"]
+			id: "5C98AF4A3A3AE813"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 8
+				id: "2C05B15885DAC0A7"
+				item: {
+					count: 1
+					id: "neoecoae:eco_cell_component_16m"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "0E622399D315DF78"
+					item: { count: 1, id: "neoecoae:computation_parallel_core_l4" }
+					type: "item"
+				}
+				{
+					id: "6DE2DB2B84D98802"
+					item: { count: 1, id: "neoecoae:computation_threading_core_l4" }
+					type: "item"
+				}
+				{
+					id: "688C32995E40F9A8"
+					item: { count: 1, id: "neoecoae:computation_cooling_controller_l4" }
+					type: "item"
+				}
+			]
+			x: -14.0d
+			y: 35.0d
+		}
+		{
+			dependencies: ["5C98AF4A3A3AE813"]
+			id: "51B8658D20415F4A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 8
+				id: "6F4F2EF24452FB1C"
+				item: {
+					count: 1
+					id: "neoecoae:eco_cell_component_64m"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "068C1FFFAE719CE0"
+					item: { count: 1, id: "neoecoae:computation_parallel_core_l6" }
+					type: "item"
+				}
+				{
+					id: "69418FCF489EBE30"
+					item: { count: 1, id: "neoecoae:computation_threading_core_l6" }
+					type: "item"
+				}
+				{
+					id: "4D5976FE207444CF"
+					item: { count: 1, id: "neoecoae:computation_cooling_controller_l6" }
+					type: "item"
+				}
+			]
+			x: -10.5d
+			y: 35.0d
+		}
+		{
+			dependencies: ["51B8658D20415F4A"]
+			id: "777C899E3C10802C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "1E511ED683081661"
 				item: {
 					count: 1
 					id: "neoecoae:eco_cell_component_256m"
@@ -1158,62 +3185,1671 @@
 			}]
 			tasks: [
 				{
-					count: 8L
-					id: "2C0E596D5E8A4101"
-					item: { count: 1, id: "neoecoae:computation_system_l9" }
-					type: "item"
-				}
-				{
-					count: 88L
-					id: "7617230743133CA0"
-					item: { count: 1, id: "neoecoae:computation_transmitter" }
-					type: "item"
-				}
-				{
-					count: 176L
-					id: "40D792A65B9AB9CD"
-					item: { count: 1, id: "neoecoae:computation_drive" }
-					type: "item"
-				}
-				{
-					count: 176L
-					id: "66B4744C70E2C86F"
+					id: "41AC980D84736717"
 					item: { count: 1, id: "neoecoae:computation_parallel_core_l9" }
 					type: "item"
 				}
 				{
-					count: 88L
-					id: "7F93A1F37C3B24EF"
+					id: "46AF32C1F43EBBDF"
 					item: { count: 1, id: "neoecoae:computation_threading_core_l9" }
 					type: "item"
 				}
 				{
-					count: 8L
-					id: "0A68B1A4C9D474BA"
+					id: "51989BD97F114C05"
 					item: { count: 1, id: "neoecoae:computation_cooling_controller_l9" }
 					type: "item"
 				}
+			]
+			x: -7.0d
+			y: 35.0d
+		}
+		{
+			dependencies: ["6A16BEAA3BB561B7"]
+			id: "7F99F0A3BB689D51"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 8
+				id: "37CEE945CFA13799"
+				item: {
+					count: 1
+					id: "neoecoae:eco_cell_component_16m"
+				}
+				type: "item"
+			}]
+			tasks: [
 				{
-					count: 8L
-					id: "37E7D0037086600E"
+					id: "2CF2317662EAFCC8"
 					item: { count: 1, id: "neoecoae:computation_interface" }
 					type: "item"
 				}
 				{
-					count: 168L
-					id: "00B43D8277A61AB8"
-					item: { count: 1, id: "neoecoae:computation_casing" }
+					id: "42709A899C7B4ACB"
+					item: { count: 1, id: "neoecoae:computation_transmitter" }
 					type: "item"
 				}
 				{
-					count: 8L
-					id: "1F2AB2C56AE5A308"
-					item: { count: 1, id: "neoecoae:computation_high_energy_network_switch" }
+					id: "35AA701D1FAF3737"
+					item: { count: 1, id: "neoecoae:computation_drive" }
 					type: "item"
 				}
 			]
-			x: 1.0d
-			y: 8.0d
+			x: -14.0d
+			y: 31.0d
+		}
+		{
+			dependencies: [
+				"036F3E1AEC1C9C76"
+				"65247EB3FEB56B0C"
+			]
+			id: "45CFDEECB7FC565D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "6A112E9F2480A4AC"
+				item: {
+					count: 1
+					id: "neoecoae:eco_computation_cell_l4"
+				}
+				type: "item"
+			}]
+			size: 1.4d
+			tasks: [{
+				id: "4AABD6DBCA21EE87"
+				item: { count: 1, id: "neoecoae:eco_computation_cell_l4" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: 12.5d
+		}
+		{
+			dependencies: [
+				"40182BD6CAE9F9AA"
+				"036F3E1AEC1C9C76"
+			]
+			id: "2079007A24429A5E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "1463376BC42A0BE4"
+				item: {
+					count: 1
+					id: "neoecoae:eco_computation_cell_l6"
+				}
+				type: "item"
+			}]
+			size: 1.4d
+			tasks: [{
+				id: "764A1EC8E102670B"
+				item: { count: 1, id: "neoecoae:eco_computation_cell_l6" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: 12.5d
+		}
+		{
+			dependencies: [
+				"78DD02CC01D29A64"
+				"036F3E1AEC1C9C76"
+			]
+			id: "2A70741583DE8A81"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "1F9A2E6499BB4719"
+				item: {
+					count: 1
+					id: "neoecoae:eco_computation_cell_l9"
+				}
+				type: "item"
+			}]
+			size: 1.4d
+			tasks: [{
+				id: "4351A6FBF60B44D0"
+				item: { count: 1, id: "neoecoae:eco_computation_cell_l9" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 12.5d
+		}
+		{
+			dependencies: [
+				"036F3E1AEC1C9C76"
+				"4F6E63C1F02C8428"
+				"1663D92FDA50B8FE"
+			]
+			icon: {
+				id: "neoecoae:computation_system_l9"
+			}
+			id: "5C702EDAE9363DE5"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "0483373AB6C47C93"
+				item: {
+					components: {
+						"ae2:encoded_processing_pattern": {
+							sparseInputs: [
+								{
+									"#": 8L
+									"#t": "ae2:i"
+									id: "neoecoae:computation_system_l9"
+								}
+								{
+									"#": 168L
+									"#t": "ae2:i"
+									id: "neoecoae:computation_casing"
+								}
+								{
+									"#": 8L
+									"#t": "ae2:i"
+									id: "neoecoae:computation_interface"
+								}
+								{
+									"#": 88L
+									"#t": "ae2:i"
+									id: "neoecoae:computation_transmitter"
+								}
+								{
+									"#": 176L
+									"#t": "ae2:i"
+									id: "neoecoae:computation_drive"
+								}
+								{
+									"#": 176L
+									"#t": "ae2:i"
+									id: "neoecoae:computation_parallel_core_l9"
+								}
+								{
+									"#": 88L
+									"#t": "ae2:i"
+									id: "neoecoae:computation_threading_core_l9"
+								}
+								{
+									"#": 8L
+									"#t": "ae2:i"
+									id: "neoecoae:computation_cooling_controller_l9"
+								}
+								{
+									"#": 176L
+									"#t": "ae2:i"
+									id: "neoecoae:eco_computation_cell_l9"
+								}
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+							]
+							sparseOutputs: [
+								{
+									"#": 1L
+									"#t": "ae2:i"
+									components: {
+										"minecraft:custom_name": "\"8*ECO - C9计算子系统\""
+										"minecraft:written_book_content": {
+											author: "001_0"
+											resolved: 1b
+											title: {
+												raw: "多方块"
+											}
+										}
+									}
+									id: "minecraft:written_book"
+								}
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+							]
+						}
+						"data_energistics:processing_pattern_matching": { }
+						"minecraft:custom_data": {
+							encodePlayer: "001_0"
+						}
+					}
+					count: 1
+					id: "ae2:processing_pattern"
+				}
+				type: "item"
+			}]
+			size: 4.1875d
+			tasks: [{
+				id: "14FC99AC82AE6EA3"
+				type: "checkmark"
+			}]
+			x: 5.28422619047619d
+			y: 32.99702380952384d
+		}
+		{
+			dependencies: [
+				"036F3E1AEC1C9C76"
+				"5A4472F69B98C87D"
+				"597773C166746079"
+			]
+			icon: {
+				id: "neoecoae:crafting_system_l9"
+			}
+			id: "538F52EDC8995E15"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "40BA9F13B9BA2EB8"
+				item: {
+					components: {
+						"ae2:encoded_processing_pattern": {
+							sparseInputs: [
+								{
+									"#": 8L
+									"#t": "ae2:i"
+									id: "neoecoae:computation_system_l9"
+								}
+								{
+									"#": 168L
+									"#t": "ae2:i"
+									id: "neoecoae:computation_casing"
+								}
+								{
+									"#": 8L
+									"#t": "ae2:i"
+									id: "neoecoae:computation_interface"
+								}
+								{
+									"#": 88L
+									"#t": "ae2:i"
+									id: "neoecoae:computation_transmitter"
+								}
+								{
+									"#": 176L
+									"#t": "ae2:i"
+									id: "neoecoae:computation_drive"
+								}
+								{
+									"#": 176L
+									"#t": "ae2:i"
+									id: "neoecoae:computation_parallel_core_l9"
+								}
+								{
+									"#": 88L
+									"#t": "ae2:i"
+									id: "neoecoae:computation_threading_core_l9"
+								}
+								{
+									"#": 8L
+									"#t": "ae2:i"
+									id: "neoecoae:computation_cooling_controller_l9"
+								}
+								{
+									"#": 176L
+									"#t": "ae2:i"
+									id: "neoecoae:eco_computation_cell_l9"
+								}
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+							]
+							sparseOutputs: [
+								{
+									"#": 1L
+									"#t": "ae2:i"
+									components: {
+										"minecraft:custom_name": "\"8*ECO - C9计算子系统\""
+										"minecraft:written_book_content": {
+											author: "001_0"
+											resolved: 1b
+											title: {
+												raw: "多方块"
+											}
+										}
+									}
+									id: "minecraft:written_book"
+								}
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+								{ }
+							]
+						}
+						"data_energistics:processing_pattern_matching": { }
+						"minecraft:custom_data": {
+							encodePlayer: "001_0"
+						}
+					}
+					count: 1
+					id: "ae2:processing_pattern"
+				}
+				type: "item"
+			}]
+			size: 4.1875d
+			tasks: [{
+				id: "0E3213E68D258B67"
+				type: "checkmark"
+			}]
+			x: 5.082589285714278d
+			y: 26.879464285714292d
+		}
+		{
+			dependencies: ["0E7C7DB6B9D13139"]
+			id: "2E7E49B480424563"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 64
+				id: "13E418FD928AA5B1"
+				item: {
+					count: 1
+					id: "neoecoae:cryotheum"
+				}
+				type: "item"
+			}]
+			size: 1.5d
+			tasks: [{
+				id: "45748EC3639CB9F4"
+				item: { count: 1, id: "neoecoae:cryotheum" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: 17.5d
+		}
+		{
+			dependencies: ["2E7E49B480424563"]
+			id: "04688EB6E2EB0783"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 64
+				id: "318E552611EE72C3"
+				item: {
+					count: 1
+					id: "neoecoae:cryotheum_crystal"
+				}
+				type: "item"
+			}]
+			size: 1.5d
+			tasks: [{
+				id: "3BB07EC03042670C"
+				item: { count: 1, id: "neoecoae:cryotheum_crystal" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: 17.5d
+		}
+		{
+			dependencies: [
+				"04688EB6E2EB0783"
+				"0B9CA61AF90328E6"
+			]
+			id: "224D5309BBBD8E6E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "772BFC018E5E1514"
+				item: {
+					components: {
+						"mekanism:fluids": {
+							fluid_tanks: [{
+								amount: 256000
+								id: "neoecoae:cryotheum_solution"
+							}]
+						}
+						"mekanism:owner": [I;
+							-1356043340
+							1906524940
+							-1189190773
+							75229680
+						]
+					}
+					count: 1
+					id: "mekanism:ultimate_fluid_tank"
+				}
+				type: "item"
+			}]
+			size: 1.5d
+			tasks: [{
+				consume_fluid: "DEFAULT"
+				fluid: {
+					amount: 1000
+					id: "neoecoae:cryotheum_solution"
+				}
+				id: "44851127B887B0EA"
+				type: "fluid"
+			}]
+			x: -0.5d
+			y: 17.5d
+		}
+		{
+			dependencies: ["70AFFFD2589EC77A"]
+			id: "05B9B6503414A7D7"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "09E096CF470D205E"
+				item: { count: 1, id: "neoecoae:eco_omni_cell_256m" }
+				type: "item"
+			}]
+			x: 19.5d
+			y: 17.5d
+		}
+		{
+			dependencies: ["0E7C7DB6B9D13139"]
+			id: "3F7A5445D52272F6"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "42DAABA8A7E29EF9"
+				item: { count: 1, id: "neoecoae:eco_omni_cell_housing" }
+				type: "item"
+			}]
+			x: 19.5d
+			y: 13.0d
+		}
+		{
+			dependencies: ["3F7A5445D52272F6"]
+			id: "4322776D9469562F"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "168AD21269997EF1"
+				item: { count: 1, id: "neoecoae:eco_omni_cell_16m" }
+				type: "item"
+			}]
+			x: 19.5d
+			y: 14.5d
+		}
+		{
+			dependencies: ["4322776D9469562F"]
+			id: "70AFFFD2589EC77A"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0DF12F62DCCC6ACC"
+				item: { count: 1, id: "neoecoae:eco_omni_cell_64m" }
+				type: "item"
+			}]
+			x: 19.5d
+			y: 16.0d
+		}
+		{
+			dependencies: ["0E7C7DB6B9D13139"]
+			id: "4CCFD5DA4A52DE0E"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "1F36332464F38068"
+				item: { count: 1, id: "neoecoae:eco_complex_omni_cell_housing" }
+				type: "item"
+			}]
+			x: 21.0d
+			y: 13.0d
+		}
+		{
+			dependencies: ["4CCFD5DA4A52DE0E"]
+			id: "409665D2207AAB6A"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "7D15C5912DC7F2C4"
+				item: { count: 1, id: "neoecoae:eco_complex_omni_cell_16m" }
+				type: "item"
+			}]
+			x: 21.0d
+			y: 14.5d
+		}
+		{
+			dependencies: ["409665D2207AAB6A"]
+			id: "52A80FA4D9250BDD"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "16AC217FACF92E1B"
+				item: { count: 1, id: "neoecoae:eco_complex_omni_cell_64m" }
+				type: "item"
+			}]
+			x: 21.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["52A80FA4D9250BDD"]
+			id: "655D8FB2188685D3"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "61E3CFDD26E6001E"
+				item: { count: 1, id: "neoecoae:eco_complex_omni_cell_256m" }
+				type: "item"
+			}]
+			x: 21.0d
+			y: 17.5d
+		}
+		{
+			dependencies: ["0E7C7DB6B9D13139"]
+			id: "608ECD37B6177851"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "32FABC9A2EF8DE63"
+				item: { count: 1, id: "neoecoae:eco_quantum_omni_cell_housing" }
+				type: "item"
+			}]
+			x: 22.5d
+			y: 13.0d
+		}
+		{
+			dependencies: ["608ECD37B6177851"]
+			id: "471F74D1A06131DE"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "08CFFEAD6C8309A4"
+				item: { count: 1, id: "neoecoae:eco_quantum_omni_cell_16m" }
+				type: "item"
+			}]
+			x: 22.5d
+			y: 14.5d
+		}
+		{
+			dependencies: ["471F74D1A06131DE"]
+			id: "6D3109BD67917F4A"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "024F01FBA855DFED"
+				item: { count: 1, id: "neoecoae:eco_quantum_omni_cell_64m" }
+				type: "item"
+			}]
+			x: 22.5d
+			y: 16.0d
+		}
+		{
+			dependencies: ["6D3109BD67917F4A"]
+			id: "4A1707C09EAE2185"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2895E487D63C32D1"
+				item: { count: 1, id: "neoecoae:eco_quantum_omni_cell_256m" }
+				type: "item"
+			}]
+			x: 22.5d
+			y: 17.5d
+		}
+		{
+			dependencies: [
+				"0E7C7DB6B9D13139"
+				"7E28053D3050E3D6"
+			]
+			id: "6152BC4994E8B69B"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "7319D77E5C63457D"
+				item: { count: 1, id: "neoecoae:eco_spent_nuclear_waste_cell_housing" }
+				type: "item"
+			}]
+			x: 13.5d
+			y: 13.0d
+		}
+		{
+			dependencies: ["6152BC4994E8B69B"]
+			id: "09C767EBB40DCB2C"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "55D4D3556F39C194"
+				item: { count: 1, id: "neoecoae:eco_spent_nuclear_waste_cell_16m" }
+				type: "item"
+			}]
+			x: 13.5d
+			y: 14.5d
+		}
+		{
+			dependencies: ["09C767EBB40DCB2C"]
+			id: "02E90F8D52C47DF7"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "185C2C10EC7B93DD"
+				item: { count: 1, id: "neoecoae:eco_spent_nuclear_waste_cell_64m" }
+				type: "item"
+			}]
+			x: 13.5d
+			y: 16.0d
+		}
+		{
+			dependencies: ["02E90F8D52C47DF7"]
+			id: "603186F01A98F831"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "28E660E4B3461DB7"
+				item: { count: 1, id: "neoecoae:eco_spent_nuclear_waste_cell_256m" }
+				type: "item"
+			}]
+			x: 13.5d
+			y: 17.5d
+		}
+		{
+			dependencies: ["0E7C7DB6B9D13139"]
+			id: "3E8C7C6CE44D1756"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "118706E5191EE524"
+				item: { count: 1, id: "neoecoae:eco_soul_cell_housing" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: 13.0d
+		}
+		{
+			dependencies: ["3E8C7C6CE44D1756"]
+			id: "1693CBD7BD7762AC"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6626E62A9388544F"
+				item: { count: 1, id: "neoecoae:eco_soul_cell_16m" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: 14.5d
+		}
+		{
+			dependencies: ["1693CBD7BD7762AC"]
+			id: "1ED32CFD28BE2C93"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "70C2DBB1634C1AA6"
+				item: { count: 1, id: "neoecoae:eco_soul_cell_64m" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["1ED32CFD28BE2C93"]
+			id: "411C64D0D371C15C"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "5E4CA497EE03138F"
+				item: { count: 1, id: "neoecoae:eco_soul_cell_256m" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: 17.5d
+		}
+		{
+			dependencies: ["0E7C7DB6B9D13139"]
+			id: "2889C2B4486F8A47"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "747E7F8DF008C6E0"
+				item: { count: 1, id: "neoecoae:eco_lightning_cell_housing" }
+				type: "item"
+			}]
+			x: 16.5d
+			y: 13.0d
+		}
+		{
+			dependencies: ["2889C2B4486F8A47"]
+			id: "79A7BFAF557D832A"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0D5315E8A6B7C798"
+				item: { count: 1, id: "neoecoae:eco_lightning_cell_16m" }
+				type: "item"
+			}]
+			x: 16.5d
+			y: 14.5d
+		}
+		{
+			dependencies: ["79A7BFAF557D832A"]
+			id: "39CE285DE0094B88"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "38738356A58A500E"
+				item: { count: 1, id: "neoecoae:eco_lightning_cell_64m" }
+				type: "item"
+			}]
+			x: 16.5d
+			y: 16.0d
+		}
+		{
+			dependencies: ["39CE285DE0094B88"]
+			id: "2F0938CD4CEC0AB5"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "70632BE7CE53183A"
+				item: { count: 1, id: "neoecoae:eco_lightning_cell_256m" }
+				type: "item"
+			}]
+			x: 16.5d
+			y: 17.5d
+		}
+		{
+			dependencies: ["0E7C7DB6B9D13139"]
+			id: "1F78A8322EB9F05E"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "48F23BAC59DB068A"
+				item: { count: 1, id: "neoecoae:eco_chemical_cell_housing" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 13.0d
+		}
+		{
+			dependencies: ["1F78A8322EB9F05E"]
+			id: "2D5FB3D9D88EF306"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "519A03672097660A"
+				item: { count: 1, id: "neoecoae:eco_chemical_storage_cell_16m" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 14.5d
+		}
+		{
+			dependencies: ["2D5FB3D9D88EF306"]
+			id: "6CE06556542A3762"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "31C9D94E63749EAF"
+				item: { count: 1, id: "neoecoae:eco_chemical_storage_cell_64m" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 16.0d
+		}
+		{
+			dependencies: ["6CE06556542A3762"]
+			id: "7F02C086D7B11DD1"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "4E8C8E66495713E2"
+				item: { count: 1, id: "neoecoae:eco_chemical_storage_cell_256m" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 17.5d
+		}
+		{
+			dependencies: [
+				"0E7C7DB6B9D13139"
+				"7E28053D3050E3D6"
+			]
+			id: "56AF3EFC3175F65C"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2B592ACADC20E0CD"
+				item: { count: 1, id: "neoecoae:eco_radioactive_chemical_cell_housing" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 13.0d
+		}
+		{
+			dependencies: ["56AF3EFC3175F65C"]
+			id: "524E3561A213D514"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "35EFFF66868341D8"
+				item: { count: 1, id: "neoecoae:eco_radioactive_chemical_cell_16m" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 14.5d
+		}
+		{
+			dependencies: ["524E3561A213D514"]
+			id: "0B7C8AB47BCC1076"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "405DE4DCF58912AE"
+				item: { count: 1, id: "neoecoae:eco_radioactive_chemical_cell_64m" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["0B7C8AB47BCC1076"]
+			id: "052EB3AA9BC27F54"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "099E43E30644D085"
+				item: { count: 1, id: "neoecoae:eco_radioactive_chemical_cell_256m" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 17.5d
+		}
+		{
+			dependencies: ["0E7C7DB6B9D13139"]
+			id: "1951A41B864C6F22"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2C2BD00CB1185DA7"
+				item: { count: 1, id: "neoecoae:eco_fe_cell_housing" }
+				type: "item"
+			}]
+			x: 18.0d
+			y: 13.0d
+		}
+		{
+			dependencies: ["1951A41B864C6F22"]
+			id: "6528DA709FB95496"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "417562D7BFE860CB"
+				item: { count: 1, id: "neoecoae:eco_fe_storage_cell_16m" }
+				type: "item"
+			}]
+			x: 18.0d
+			y: 14.5d
+		}
+		{
+			dependencies: ["6528DA709FB95496"]
+			id: "32CE5493FDA0AE18"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "5B5AE056D3F1D283"
+				item: { count: 1, id: "neoecoae:eco_fe_storage_cell_64m" }
+				type: "item"
+			}]
+			x: 18.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["32CE5493FDA0AE18"]
+			id: "32BBCC04FD17ED92"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "3D6F5A704BFC915F"
+				item: { count: 1, id: "neoecoae:eco_fe_storage_cell_256m" }
+				type: "item"
+			}]
+			x: 18.0d
+			y: 17.5d
+		}
+		{
+			dependencies: ["0E7C7DB6B9D13139"]
+			id: "63B2E7CB1FB27C12"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "371295AE2725240C"
+				item: { count: 1, id: "neoecoae:eco_item_cell_housing" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 13.0d
+		}
+		{
+			dependencies: ["0E7C7DB6B9D13139"]
+			id: "70D2B614697558A3"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "54808287BA280FBB"
+				item: { count: 1, id: "neoecoae:eco_fluid_cell_housing" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 13.0d
+		}
+		{
+			dependencies: ["63B2E7CB1FB27C12"]
+			id: "680EB8106028E1EF"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "27714A7A29C86F81"
+				item: { count: 1, id: "neoecoae:eco_item_storage_cell_16m" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 14.5d
+		}
+		{
+			dependencies: ["680EB8106028E1EF"]
+			id: "1E3532BFE6097489"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "169579A0CE661D13"
+				item: { count: 1, id: "neoecoae:eco_item_storage_cell_64m" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 16.0d
+		}
+		{
+			dependencies: ["1E3532BFE6097489"]
+			id: "5F727C0F1ECFB37B"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "212853996266AE9A"
+				item: { count: 1, id: "neoecoae:eco_item_storage_cell_256m" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 17.5d
+		}
+		{
+			dependencies: ["70D2B614697558A3"]
+			id: "0BD3DC40A1F5F981"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6B5A12E68FE475EA"
+				item: { count: 1, id: "neoecoae:eco_fluid_storage_cell_16m" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 14.5d
+		}
+		{
+			dependencies: ["0BD3DC40A1F5F981"]
+			id: "5FF2227EAA8130DF"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "1B05303AEAB68A45"
+				item: { count: 1, id: "neoecoae:eco_fluid_storage_cell_64m" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["5FF2227EAA8130DF"]
+			id: "26D999F1136B2890"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2E3BCDBFAB279513"
+				item: { count: 1, id: "neoecoae:eco_fluid_storage_cell_256m" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 17.5d
+		}
+		{
+			dependencies: ["63B2E7CB1FB27C12"]
+			id: "5F2287138D391D75"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "5C5BE568CAEFDE54"
+				item: { count: 1, id: "neoecoae:eco_quantum_item_storage_cell" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 19.0d
+		}
+		{
+			dependencies: ["70D2B614697558A3"]
+			id: "50CC6E3E1A34903A"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "5177097BFBB5230C"
+				item: { count: 1, id: "neoecoae:eco_quantum_fluid_storage_cell" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 19.0d
+		}
+		{
+			dependencies: ["1F78A8322EB9F05E"]
+			id: "67A13A7755889C04"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6BBDC83DDA1B8A52"
+				item: { count: 1, id: "neoecoae:eco_quantum_chemical_storage_cell" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 19.0d
+		}
+		{
+			dependencies: ["56AF3EFC3175F65C"]
+			id: "25AB711CCCB347A5"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2E2AC4DF4301C587"
+				item: { count: 1, id: "neoecoae:eco_quantum_fe_storage_cell" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 19.0d
+		}
+		{
+			dependencies: [
+				"78DD02CC01D29A64"
+				"036F3E1AEC1C9C76"
+			]
+			id: "0A9C633D01330ED0"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "04E4BDAAE9C81CB9"
+				item: {
+					count: 1
+					id: "neoecoae:eco_cell_component_256m"
+				}
+				type: "item"
+			}]
+			size: 1.5d
+			tasks: [{
+				id: "31A928C9803BC10D"
+				item: { count: 1, id: "neoecoae:eco_infinite_item_cell" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 15.0d
+		}
+		{
+			dependencies: ["0E7C7DB6B9D13139"]
+			id: "0B591FE4FAF9B3C2"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2687852022796C24"
+				item: { count: 1, id: "neoecoae:mega_item_cell_housing" }
+				type: "item"
+			}]
+			x: 24.0d
+			y: 13.0d
+		}
+		{
+			dependencies: ["0E7C7DB6B9D13139"]
+			id: "05A1628E8D90F3EE"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "5A8D356DD352428D"
+				item: { count: 1, id: "neoecoae:mega_fluid_cell_housing" }
+				type: "item"
+			}]
+			x: 25.5d
+			y: 13.0d
+		}
+		{
+			dependencies: ["0E7C7DB6B9D13139"]
+			id: "0C15A35A83711374"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0495EA22BC731D3B"
+				item: { count: 1, id: "neoecoae:mega_chemical_cell_housing" }
+				type: "item"
+			}]
+			x: 27.0d
+			y: 13.0d
+		}
+		{
+			dependencies: ["0E7C7DB6B9D13139"]
+			id: "5B8FDF0B8614EC61"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0C9208A978875FAA"
+				item: { count: 1, id: "neoecoae:mega_soul_cell_housing" }
+				type: "item"
+			}]
+			x: 28.5d
+			y: 13.0d
+		}
+		{
+			dependencies: ["0E7C7DB6B9D13139"]
+			id: "34A085BE2122D875"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2804ACC217A901F5"
+				item: { count: 1, id: "neoecoae:mega_energy_cell_housing" }
+				type: "item"
+			}]
+			x: 30.0d
+			y: 13.0d
+		}
+		{
+			dependencies: ["0B591FE4FAF9B3C2"]
+			id: "6255E233B00EE632"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "36497F96616865E6"
+				item: { count: 1, id: "neoecoae:eco_mega_item_cell_4g" }
+				type: "item"
+			}]
+			x: 24.0d
+			y: 14.5d
+		}
+		{
+			dependencies: ["05A1628E8D90F3EE"]
+			id: "36455CF92A864DB6"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "17EE5FC39A31DA1D"
+				item: { count: 1, id: "neoecoae:eco_mega_fluid_cell_4g" }
+				type: "item"
+			}]
+			x: 25.5d
+			y: 14.5d
+		}
+		{
+			dependencies: ["0C15A35A83711374"]
+			id: "027C11296C26206C"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6A7A59B7FBB2D167"
+				item: { count: 1, id: "neoecoae:eco_mega_chemical_cell_4g" }
+				type: "item"
+			}]
+			x: 27.0d
+			y: 14.5d
+		}
+		{
+			dependencies: ["5B8FDF0B8614EC61"]
+			id: "59F563C47F678FB4"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "70778D7D0870DF3A"
+				item: { count: 1, id: "neoecoae:eco_mega_soul_cell_4g" }
+				type: "item"
+			}]
+			x: 28.5d
+			y: 14.5d
+		}
+		{
+			dependencies: ["34A085BE2122D875"]
+			id: "6DA8D0521A4C9B4A"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "04E43DCDE778F11E"
+				item: { count: 1, id: "neoecoae:eco_mega_energy_cell_4g" }
+				type: "item"
+			}]
+			x: 30.0d
+			y: 14.5d
+		}
+		{
+			dependencies: [
+				"036F3E1AEC1C9C76"
+				"78DD02CC01D29A64"
+			]
+			id: "5C2B9F4BAC4891DD"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 2
+				id: "312D7D61579FE9E6"
+				item: {
+					count: 1
+					id: "neoecoae:eco_mega_upgrade_card"
+				}
+				type: "item"
+			}]
+			size: 1.5d
+			tasks: [{
+				id: "098BDAB9707AED59"
+				item: { count: 1, id: "neoecoae:eco_mega_upgrade_card" }
+				type: "item"
+			}]
+			x: 1.9952380952380793d
+			y: 12.66904761904766d
+		}
+		{
+			dependencies: ["5F2287138D391D75"]
+			id: "534D1EBA77D786DD"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "09C8B96BB61270FF"
+				item: { count: 1, id: "neoecoae:eco_digital_singularity_item_storage_cell" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 20.5d
+		}
+		{
+			dependencies: ["50CC6E3E1A34903A"]
+			id: "4354BEE3B9492E67"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2AA6AC5738091F2E"
+				item: { count: 1, id: "neoecoae:eco_digital_singularity_fluid_storage_cell" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 20.5d
+		}
+		{
+			dependencies: ["67A13A7755889C04"]
+			id: "5A48397183C21678"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "4C83F9906C427ADB"
+				item: { count: 1, id: "neoecoae:eco_digital_singularity_chemical_storage_cell" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 20.5d
+		}
+		{
+			dependencies: ["25AB711CCCB347A5"]
+			id: "60845426317833E6"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "586DD60B009D8DEB"
+				item: { count: 1, id: "neoecoae:eco_digital_singularity_fe_storage_cell" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 20.5d
+		}
+		{
+			id: "7E28053D3050E3D6"
+			quest_enhance_disable_scroll_paging: false
+			size: 0.6d
+			tasks: [{
+				id: "49010E1E9AAF4F20"
+				type: "checkmark"
+			}]
+			x: 12.735714285714266d
+			y: 12.030952380952392d
+		}
+		{
+			dependencies: [
+				"6B310E692A17D6B3"
+				"0E7C7DB6B9D13139"
+			]
+			icon: {
+				id: "neoecoae:eco_infinite_cell_component"
+			}
+			id: "1086432B53C3179F"
+			quest_enhance_disable_scroll_paging: false
+			size: 4.18d
+			tasks: [
+				{
+					id: "622F5DFCA2BC1368"
+					type: "checkmark"
+				}
+				{
+					count: 64L
+					id: "0781E9D97463A6AD"
+					item: { count: 1, id: "neoecoae:eco_infinite_cell_component" }
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: -0.9452380952380537d
+			y: 21.097619047619084d
+		}
+		{
+			dependencies: [
+				"224D5309BBBD8E6E"
+				"3F9D93D7D0AC3D30"
+			]
+			id: "6A16BEAA3BB561B7"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 8
+				id: "3237AE65470AEB0B"
+				item: {
+					count: 1
+					id: "neoecoae:phase_change_air_cooler"
+				}
+				type: "item"
+			}]
+			size: 1.5d
+			tasks: [{
+				id: "1BFB33F9787555CA"
+				item: { count: 1, id: "neoecoae:phase_change_air_cooler" }
+				type: "item"
+			}]
+			x: 2.023065476190439d
+			y: 19.129464285714285d
+		}
+		{
+			dependencies: ["0E7C7DB6B9D13139"]
+			id: "7321691864F36321"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 7
+				id: "67F48EF4BB24A71F"
+				item: {
+					count: 1
+					id: "neoecoae:integrated_working_station_module_empty"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "317D82B92794862B"
+					item: { count: 1, id: "neoecoae:integrated_working_station_module_empty" }
+					type: "item"
+				}
+				{
+					id: "7E8776B7F6304790"
+					item: { count: 1, id: "neoecoae:integrated_working_station_module_advanced_ae" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "304D6463F58ACDFB"
+					item: { count: 1, id: "neoecoae:integrated_working_station_module_extendedae" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "277E28ED4800871B"
+					item: { count: 1, id: "neoecoae:integrated_working_station_module_ae2cs" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "7B3C28BBE60294A0"
+					item: { count: 1, id: "neoecoae:integrated_working_station_module_aelt" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "253CB9F9F5592AD4"
+					item: { count: 1, id: "neoecoae:integrated_working_station_module_data_energistics" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "77B8C2223E62F303"
+					item: { count: 1, id: "neoecoae:integrated_working_station_module_appgen" }
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: -8.667410714285722d
+			y: 11.629464285714285d
+		}
+		{
+			dependencies: ["224D5309BBBD8E6E"]
+			id: "248739EBE9399CA1"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "5177AB7EBF651949"
+				item: {
+					count: 1
+					id: "neoecoae:network_pull_card"
+				}
+				type: "item"
+			}]
+			size: 1.5d
+			tasks: [{
+				id: "43729969CA8025C5"
+				item: { count: 1, id: "neoecoae:network_pull_card" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 17.5d
+		}
+		{
+			dependencies: [
+				"67139FEB800ABBE2"
+				"0B9CA61AF90328E6"
+			]
+			id: "3F9D93D7D0AC3D30"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 8
+				id: "4432E0BDCCACF919"
+				item: {
+					count: 1
+					id: "neoecoae:cryogenic_aluminum_alloy_casing"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "45555C186D7C303B"
+				item: { count: 1, id: "neoecoae:cryogenic_aluminum_alloy_casing" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["036F3E1AEC1C9C76"]
+			id: "2CD5E25D4CE76AED"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "049095840CC9AEFE"
+				item: {
+					count: 1
+					id: "neoecoae:eco_cell_component_256m"
+				}
+				type: "item"
+			}]
+			size: 1.5d
+			tasks: [{
+				id: "0042579EA4C23D87"
+				item: { count: 1, id: "neoecoae:large_integrated_working_station_smart_cooling_module" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: 10.5d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"1086432B53C3179F"
+				"5C702EDAE9363DE5"
+				"538F52EDC8995E15"
+			]
+			disable_recipe_mod: true
+			hide_until_deps_complete: true
+			icon: {
+				id: "neoecoae:eco_infinite_cell_component"
+			}
+			id: "6CF23F69C165E4B8"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 32
+				id: "3C624E8AB5F9ECA4"
+				item: {
+					count: 1
+					id: "neoecoae:eco_infinite_cell_component"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			size: 5.0d
+			tasks: [
+				{
+					consume_items: true
+					count: 32L
+					id: "060704B1D46C745C"
+					item: { count: 1, id: "neoecoae:eco_quantum_omni_cell_256m" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 32L
+					id: "5FCA700951D11FEA"
+					item: { count: 1, id: "bigger_ae2:digital_singularity_cell_component" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 32L
+					id: "73B9C7ABAE20063D"
+					item: { count: 1, id: "pigmeecraft:pigmee_fumo" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 32L
+					id: "1FFB1CBFE8D3D517"
+					item: { count: 1, id: "neoecoae:storage_system_l9" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 32L
+					id: "73A2223FA6EC892A"
+					item: { count: 1, id: "neoecoae:crafting_system_l9" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 32L
+					id: "79976C66013D56A8"
+					item: { count: 1, id: "neoecoae:computation_system_l9" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: 30.0d
 		}
 	]
 }
