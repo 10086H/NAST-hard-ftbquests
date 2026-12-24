@@ -28,7 +28,7 @@ MMCREvents.server(event => {
         .itemInput("bigreactors:energycore", 12)
         .itemInput("bigreactors:insanite_block", 32)
         .itemOutput("bigreactors:energizercell", 1)
-        .energyPerTick(100000000000000)
+        .energyPerTick(25000000000000)
         .build();
 
     new MachineRecipeBuilderJS("extreme_assembly:creative_upgrade")
