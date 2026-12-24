@@ -45,7 +45,6 @@
 	chapter_group.5DCC7271BCED0439.title: "待编辑"
 	file.0000000000000001.title: "新时代科技困难版"
 	quest.000892E10DDD25DB.quest_desc: ["输入水+钠 输出过热钠进行发电 可以安装反射镜 或者直接输入热量"]
-	quest.002C7774AFDDE8E1.quest_desc: ["通过雷击无暇赛特斯石英母岩获得，可用普通闪电"]
 	quest.003E78A42990C883.quest_desc: ["比me超大接口更厉害！"]
 	quest.0043DF3EFD9C7B2E.title: "再处理机"
 	quest.00671C390F7269D5.quest_desc: ["注意看卡上的提示"]
@@ -78,7 +77,10 @@
 	]
 	quest.029D2B20F3C049BF.quest_desc: ["后期资源生产最快的机器之一 放256个种子 在放慢升级 速度无需多说"]
 	quest.02B8411BD7997D6D.quest_desc: ["可存储63种类型的物品"]
+	quest.02E90F8D52C47DF7.quest_desc: ["大量存储&2&o&l用尽的核废料&r&r&r"]
 	quest.034BCC909450D298.quest_desc: ["终于不用担心样板供应器槽位不够了!"]
+	quest.036F3E1AEC1C9C76.quest_desc: ["送你大型集成工作站的样板"]
+	quest.036F3E1AEC1C9C76.title: "ECO - 大型集成工作站"
 	quest.03EBE7B8ADD48035.quest_desc: ["熵变机械臂机器版"]
 	quest.0495DF8854127CA7.quest_desc: ["发电量真的很恐怖"]
 	quest.04C7648C92735B89.quest_desc: [
@@ -87,6 +89,7 @@
 		"{\"text\":\"大型矿物提取机\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"79A6203E6DEDBAB7/1\"},\"underlined\":true,\"color\":\"aqua\"}"
 	]
 	quest.04D292D1EB45DE8B.quest_desc: ["记得做频道管理哦!"]
+	quest.052EB3AA9BC27F54.quest_desc: ["大量存储&2&o&l钋&r&r&r，&2&o&l钚&r&r&r，&2&o&l核废料&r&r&r等放射性化学品"]
 	quest.052EB65A10E9314E.quest_desc: ["无限存储类型"]
 	quest.054891B20A98FF66.quest_desc: ["残缺模型也能模拟!"]
 	quest.054C9DDC61EC1E79.title: "涡轮机"
@@ -116,13 +119,17 @@
 		"再也不用使用压印模板了"
 	]
 	quest.09035AFFA6860370.title: "进入末地"
+	quest.09449390E68EC22C.quest_desc: ["[\"闪存晶阵最少安装一个，单个计算子系统满配需要安装22个\",{\"text\":\"ECO - CE4 闪存晶阵\",\"color\":\"blue\",\"underlined\":true,\"hoverEvent\":{\"contents\":{\"id\":\"neoecoae:eco_computation_cell_l4\",\"count\":1},\"action\":\"show_item\"}},\"/\",{\"text\":\"ECO - CE6 闪存晶阵\",\"color\":\"blue\",\"underlined\":true,\"hoverEvent\":{\"contents\":{\"id\":\"neoecoae:eco_computation_cell_l6\",\"count\":1},\"action\":\"show_item\"}},\"/\",{\"text\":\"ECO - CE9 闪存晶阵\",\"color\":\"blue\",\"underlined\":true,\"hoverEvent\":{\"contents\":{\"id\":\"neoecoae:eco_computation_cell_l9\",\"count\":1},\"action\":\"show_item\"}},\"样板不包含闪存晶阵\"]"]
+	quest.09C767EBB40DCB2C.quest_desc: ["大量存储&2&o&l用尽的核废料&r&r&r"]
 	quest.09CB7C9CB4B4C073.quest_desc: ["启动有点困难，产量也巨大"]
 	quest.0A2DE37A1C0EDF46.title: "铂矿锤兑换"
+	quest.0A9C633D01330ED0.quest_desc: ["无限的水，圆石和熔岩"]
 	quest.0AAA39630881518D.quest_desc: ["可存储无限单种类的元件"]
 	quest.0AFEDB65F28B795F.quest_desc: ["可存储任意63种类型，包括流体，物品，化学品，闪电，FE，灵魂"]
 	quest.0B3CB49730001092.quest_desc: ["{image:ftbquests:textures/picture/etl.png width:200 height:100 align:center}"]
 	quest.0B6A1423CBAF6A6C.quest_desc: ["顾名思义，镜像，用于堆量"]
-	quest.0B9CA61AF90328E6.quest_desc: ["ECO的重要合成机器"]
+	quest.0B7C8AB47BCC1076.quest_desc: ["大量存储&2&o&l钋&r&r&r，&2&o&l钚&r&r&r，&2&o&l核废料&r&r&r等放射性化学品"]
+	quest.0B9CA61AF90328E6.quest_desc: ["ECO的重要合成机器，尽快换成其多方块版本"]
 	quest.0BE66612E2426645.quest_desc: [
 		"模组名称：FTB chunks（FTB 区块）"
 		"{\"text\":\"点击前往MC百科页面\",\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://www.mcmod.cn/class/3201.html\"},\"underlined\":true,\"color\":\"aqua\"}"
@@ -171,6 +178,7 @@
 	]
 	quest.106F8B2697946962.quest_desc: ["挖掘等级下界合金，很不错的工具"]
 	quest.107BC4EF3828FF4E.quest_desc: ["区块破坏器可大范围区块进行破坏 前期采矿的得力帮手"]
+	quest.1086432B53C3179F.quest_desc: ["为存储子系统安装64个ECO无限存储组件为ECO启用无限存储"]
 	quest.10965BACBC5D596B.quest_desc: ["快来合成轮椅的闪电科技机器吧"]
 	quest.10A8C5E091DC7A71.quest_desc: [
 		"硅岩处理?"
@@ -184,6 +192,7 @@
 		"通过消耗数据流加速机器，也可以加速AE机器"
 	]
 	quest.12313DC9B63C5A69.title: "量产水晶"
+	quest.125992B0CDF08F25.quest_desc: ["单个子系统无法满足日益增长的&m堆量&r所产生的需求后，计算子系统网络交换模块使你的多台计算子系统合并为一台"]
 	quest.1290D3CD3943EB7C.quest_desc: [""]
 	quest.12EA83F6435D1746.quest_desc: [
 		"&z神！"
@@ -209,6 +218,7 @@
 		"{image:ftbquests:textures/picture/tick_me2.png width:140 height:100 align:center click_action:none:}"
 	]
 	quest.157B65154C503B8B.title: "ME刻速率分析"
+	quest.1663D92FDA50B8FE.quest_desc: ["单个子系统无法满足日益增长的&m堆量&r所产生的需求后，计算子系统网络交换模块使你的多台计算子系统合并为一台"]
 	quest.18E1C6B7F183136B.quest_desc: ["不会真的有人把它做出来了吧 过载tnt 闪电科技隐藏玩法 不要在家使用"]
 	quest.1965FE00AE6A7B50.quest_desc: ["提高你的产能"]
 	quest.19C282CEBAB0E7FA.quest_desc: [
@@ -248,6 +258,9 @@
 	quest.1F0FC97FC5524D0E.quest_desc: ["快去用无线收发器吧！"]
 	quest.1F7A3A114A0AA982.quest_desc: ["最强的武器 工具 堪比神器"]
 	quest.1FA6FEF2A8D79D14.title: "压缩压印器"
+	quest.1FB5A1AF33928C1E.quest_desc: ["[\"第一批\",{\"text\":\"盈能福鲁伊克斯水晶\",\"color\":\"#AA00AA\"},\"需要使用\",{\"text\":\"反应仓\",\"color\":\"yellow\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"50D24F1B8E60A492\"},\"hoverEvent\":{\"contents\":{\"id\":\"advanced_ae:reaction_chamber\",\"count\":1},\"action\":\"show_item\"}},\"获取，后续大批量获取请使用\",{\"text\":\"水晶催化器\",\"color\":\"light_purple\",\"underlined\":true,\"hoverEvent\":{\"contents\":{\"id\":\"ae2lt:crystal_catalyzer\",\"count\":1},\"action\":\"show_item\"}},\"或其上位\",{\"text\":\"新时代水晶催化工厂控制器\",\"color\":\"light_purple\",\"underlined\":true,\"hoverEvent\":{\"contents\":{\"id\":\"mmcr:new_age_crystal_catalysis_factory_controller\",\"count\":1},\"action\":\"show_item\"}}]"]
+	quest.1FB5A1AF33928C1E.title: "{\"text\":\"盈能福鲁伊克斯水晶\",\"color\":\"#AA00AA\"}"
+	quest.2079007A24429A5E.quest_desc: ["[ \"为\", { \"text\": \"ECO - 计算子系统\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"7B7C4B8CBD04DF66\" } }, \"提供大量字节数\" ]"]
 	quest.20E398569ADC4E60.quest_desc: [
 		"类似mob的怪物捣碎器，可加抢夺升级，锋利升级"
 		"放置在刷怪笼上方时，若机器可正常运行，会代替生物生成，直接产出凋落物"
@@ -301,6 +314,7 @@
 	]
 	quest.213DE24A5F3B6471.quest_desc: ["不怎么稳定..."]
 	quest.222439C45FF0B8AB.title: "流化器 固体混合"
+	quest.224D5309BBBD8E6E.quest_desc: ["作为&n&o&l&1大型集成工作站&r&r&r&r和&n&o&l&1合成子系统&r&r&r&r的冷却剂"]
 	quest.22C5649591A7888C.quest_desc: [
 		"先放冷凝室(记得放治愈升级)，在冷凝室上方第5格放置流体镭射钻基座(放紫色透镜"
 		"隔镭射钻一格，在它上下1格范围内放置镭射钻"
@@ -314,11 +328,14 @@
 	quest.232913F0E8A140E0.quest_desc: ["可以使用闪电科技的封包"]
 	quest.23786A8D05F37E5A.quest_desc: ["在槽位中放入想适配的样板供应器会自动适配成你放的样板供应器"]
 	quest.23AF45170ED3FD10.quest_desc: ["高级的稿子"]
+	quest.23B4283212130B1F.quest_desc: ["需要安装存储矩阵才能使用"]
 	quest.2448D2C1B1D2B062.quest_desc: [
 		"甚至可以突破龙研上限的传输速度，打开过载模式时要在内部放置一个FE存储元件进行缓冲"
 		"(使用它的前提是你的网络里有FE能源"
 	]
+	quest.248739EBE9399CA1.quest_desc: ["从AE网络中自动拉取凛冰溶液到ECO多方块的流体输入仓（除了大型集成工作站）"]
 	quest.24B35022EFE32E46.title: "召唤凋零"
+	quest.25AB711CCCB347A5.quest_desc: ["极少的类型换取大量的容量"]
 	quest.2683DFC8DFF15EA9.quest_desc: ["这是eco的附属，为eco添加了前期可用的cpu，存储，合成单元"]
 	quest.273A0D25522A452D.quest_desc: [
 		"         △"
@@ -386,6 +403,7 @@
 	quest.2A54D959FBD4907F.quest_subtitle: "简单的获得混沌碎片方法"
 	quest.2A54D959FBD4907F.title: "神龙反应堆"
 	quest.2A6178D51DA6F088.quest_desc: ["专用于灵魂涌动的存储元件"]
+	quest.2A70741583DE8A81.quest_desc: ["[ \"为\", { \"text\": \"ECO - 计算子系统\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"7B7C4B8CBD04DF66\" } }, \"提供大量字节数\" ]"]
 	quest.2ACEEE7DE924E662.quest_desc: ["万象合金炉支持最高的升级"]
 	quest.2ADD034911A5D1C2.title: "饱和药水过滤卡兑换"
 	quest.2AF1150D8C3CD81E.quest_desc: [
@@ -408,9 +426,11 @@
 	]
 	quest.2C0022F07D7EA605.title: "量产资源的起步"
 	quest.2C35A9A6AAEB19A7.quest_desc: ["收集闪电的必须品(omni的存储元件话也可以存储闪电"]
+	quest.2CD5E25D4CE76AED.quest_desc: ["自动化温度控制"]
 	quest.2DB34ABA3894BB11.quest_desc: ["可用于催生所有母岩"]
 	quest.2E80AF740ED931FC.quest_desc: ["数据捕捉工具需要8个数据流"]
 	quest.2EB170D92CC206C9.quest_desc: ["可以单用，也可以搭建为多方块结构"]
+	quest.2F6CC10420AD657A.quest_desc: ["[\"推荐使用\",{\"text\":\"水晶催化器\",\"color\":\"light_purple\",\"underlined\":true,\"hoverEvent\":{\"contents\":{\"id\":\"ae2lt:crystal_catalyzer\",\"count\":1},\"action\":\"show_item\"}},\"持续生产\"]"]
 	quest.30582775AF23F407.quest_desc: ["可以提高单次处理量(简称提供并行"]
 	quest.30E1CE3268D6F37C.quest_desc: ["送各种各样的石头"]
 	quest.31338F11A170142B.quest_desc: ["可收集范围内掉落物的me接口"]
@@ -422,6 +442,7 @@
 	quest.330366B8BF5B2E15.quest_desc: ["使用钠冷的适合需要使用热力锅炉"]
 	quest.330629A5263B648F.quest_desc: ["元件版物质聚合器"]
 	quest.332CDF5059F52802.quest_desc: ["极限反应堆启动的重要材料"]
+	quest.335087608320BB88.title: "合成子系统通用方块"
 	quest.3379C390BF2BBE1F.quest_desc: ["使用无用锭对万象合金炉shift+右键进行升级 "]
 	quest.3379C390BF2BBE1F.title: "各种无用锭"
 	quest.33AAB55393CC3EAD.quest_desc: ["合成闪电坍缩矩阵的重要材料"]
@@ -436,6 +457,7 @@
 	]
 	quest.364AFD065377F548.quest_desc: ["小键盘6打开obs性能分析设置"]
 	quest.364AFD065377F548.title: "obs 性能分析"
+	quest.36BC132BCA1C8494.title: "存储子系统通用方块"
 	quest.379A082FC0E279EA.quest_desc: ["可以查找具体结构"]
 	quest.382057C9A39B5AD1.quest_desc: ["记得带走无暇的赛特斯水晶母岩，不能直接挖！试试纸箱呢?"]
 	quest.382057C9A39B5AD1.quest_subtitle: "神秘的外星科技"
@@ -451,6 +473,7 @@
 	]
 	quest.38EC203768EB476F.quest_desc: ["风力它老祖宗"]
 	quest.39105204139FAC82.quest_desc: ["闪电科技版的无线收发器"]
+	quest.39E6BD5BCB8FA8DE.quest_desc: ["合成Eco机器和物品需要很多"]
 	quest.3A3F65E53CF5A1B1.quest_desc: ["包括omni cells的三种cpu和原版ae的cpu"]
 	quest.3A3F65E53CF5A1B1.title: "ae原版like的cpu"
 	quest.3A8E6859E1FD05FA.quest_desc: ["要准备做至少17个种子，一个水晶做晶能聚合器，另外用晶能聚合器16个做种子，有两倍产出"]
@@ -519,6 +542,7 @@
 	quest.3F1BAEE79670AC21.quest_subtitle: "点开编辑模式复制"
 	quest.4063237448145893.quest_desc: ["从目标容器中抽入流体"]
 	quest.40742C1FE54D3AFD.quest_desc: ["可传输32个频道"]
+	quest.40BD661CA678060C.quest_desc: ["[\"推荐使用\",{\"text\":\"水晶催化器\",\"color\":\"light_purple\",\"underlined\":true,\"hoverEvent\":{\"contents\":{\"id\":\"ae2lt:crystal_catalyzer\",\"count\":1},\"action\":\"show_item\"}},\"持续生产\"]"]
 	quest.41693969C059BFDE.quest_desc: [
 		"模组名：Tweakerge"
 		"{\"text\":\"点击前往MC百科页面\",\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://www.mcmod.cn/class/10906.html\"},\"underlined\":true,\"color\":\"aqua\"}"
@@ -548,6 +572,7 @@
 		"放入能源卡提高数据流产量"
 	]
 	quest.425F38ED0F0934B6.title: "极限反应堆涡轮机"
+	quest.4354BEE3B9492E67.quest_desc: ["[ \"用只能存储一个类型为代价换取无限的容量，可以通过\", { \"text\": \"ECO大宗扩展卡\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"5C2B9F4BAC4891DD\" } }, \"提高类型\" ]"]
 	quest.43D59E3B9FE55CBE.title: "开启应用通量时代"
 	quest.43D9BF9C7A80C3D6.quest_desc: ["通用机械的涡轮机 发电不高 可有可无的"]
 	quest.43D9BF9C7A80C3D6.title: "涡轮机"
@@ -558,6 +583,7 @@
 		"{\"text\":\"蜜蜂合成仓\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"02349183B71EFE6D/1\"},\"underlined\":true,\"color\":\"aqua\"}"
 	]
 	quest.458AA3E486F32323.title: "蜜蜂基础"
+	quest.45CFDEECB7FC565D.quest_desc: ["[ \"为\", { \"text\": \"ECO - 计算子系统\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"7B7C4B8CBD04DF66\" } }, \"提供大量字节数\" ]"]
 	quest.461009ECF5369197.quest_desc: ["在机器范围内的AE设备可直接被无线连接，也可使用连接工具配置"]
 	quest.471E94F83A68CC75.quest_desc: ["超小的供应器"]
 	quest.477AEBA9B7F52D21.quest_desc: ["快去做加速卡吧"]
@@ -602,6 +628,11 @@
 		"流体稳定器会扫描配置范围内白并按催化剂槽内物物品匹配JDT的FluidDrop配方"
 		"如机器前方有水，而机器内部有多态催化剂，会消耗催化器转换水为多态流体"
 	]
+	quest.4B627DC97C042991.quest_desc: [
+		"Shift右键可以将其粉碎并有概率在玩家所在位置召唤闪电"
+		"{@pagebreak}"
+		"我知道你在想什么，粉碎其所召唤的闪电同样属于普通闪电"
+	]
 	quest.4B62CA9C1C5F0AE8.quest_desc: ["在前期没有晶体催生仓时可直接扔水里使水晶成长"]
 	quest.4B91C22EF8537528.quest_desc: ["专用于存储放射性物质的元件"]
 	quest.4BE5D3373D11BDC2.quest_desc: ["有了无暇水晶就不用担心母岩衰减了"]
@@ -621,11 +652,13 @@
 		"支持合成锻造模板哦，修改数量记得回车!"
 	]
 	quest.4E5B5C31AEC59267.quest_desc: ["用于闪电封包合成，需要封包核心，具体按G查看俺寻思之力"]
+	quest.4F6E63C1F02C8428.quest_desc: ["[\"闪存晶阵最少安装一个，单个计算子系统满配需要安装22个\",{\"text\":\"ECO - CE4 闪存晶阵\",\"color\":\"blue\",\"underlined\":true,\"hoverEvent\":{\"contents\":{\"id\":\"neoecoae:eco_computation_cell_l4\",\"count\":1},\"action\":\"show_item\"}},\"/\",{\"text\":\"ECO - CE6 闪存晶阵\",\"color\":\"blue\",\"underlined\":true,\"hoverEvent\":{\"contents\":{\"id\":\"neoecoae:eco_computation_cell_l6\",\"count\":1},\"action\":\"show_item\"}},\"/\",{\"text\":\"ECO - CE9 闪存晶阵\",\"color\":\"blue\",\"underlined\":true,\"hoverEvent\":{\"contents\":{\"id\":\"neoecoae:eco_computation_cell_l9\",\"count\":1},\"action\":\"show_item\"}},\"样板不包含闪存晶阵\"]"]
 	quest.500D234A518749F0.quest_desc: [
 		"在槽位中放入想适配的样板供应器会自动适配成你放的样板供应器"
 		"放入容量卡与多个供应器，最高可达16页"
 	]
 	quest.509DAD9E5ACC5A15.quest_desc: ["可存储任意63种类型的东西"]
+	quest.50CC6E3E1A34903A.quest_desc: ["极少的类型换取大量的容量"]
 	quest.50D24F1B8E60A492.quest_desc: ["水晶增产前期可以使用反应仓，发展闪电科技后可使用水晶催化器"]
 	quest.50D24F1B8E60A492.title: "水晶增产"
 	quest.50DA85E724FD4392.quest_desc: [
@@ -636,12 +669,16 @@
 	quest.515C37917FBD8C00.quest_desc: ["过载机器的核心"]
 	quest.51CC9483A8AABB6B.quest_desc: ["方便地制作刷怪蛋"]
 	quest.523AD6905C3FC836.quest_desc: ["可跨维度传输气体，流体，物品，能量，热量"]
+	quest.524E3561A213D514.quest_desc: ["大量存储&2&o&l钋&r&r&r，&2&o&l钚&r&r&r，&2&o&l核废料&r&r&r等放射性化学品"]
 	quest.5304C1173D029A29.quest_desc: ["可以放在机器里的无线卡"]
 	quest.532E19DD97F3DB3A.quest_desc: [
 		"禁止实体:抑制实体生成"
 		"抑制实体生成:抑制实体活动"
 		"禁用方块实体渲染:适用于减少mek线缆卡顿"
 	]
+	quest.534D1EBA77D786DD.quest_desc: ["[ \"用只能存储一个类型为代价换取极无限的容量，自带压缩功能，可以通过\", { \"text\": \"ECO大宗扩展卡\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"5C2B9F4BAC4891DD\" } }, \"提高类型\" ]"]
+	quest.538F52EDC8995E15.quest_desc: ["八台满配合成子系统放置合成子系统高能网络交换模块后将拥有&e&l&o无限批量和1Tick完成&r&r&r"]
+	quest.538F52EDC8995E15.title: "&e&n&o无限批量和1Tick完成&r&r&r"
 	quest.54FE42E1AFF92334.quest_desc: [
 		"所有通过反应堆产出的锭在使用燃料注入口输出可以直接输出流体"
 		"反应堆如果开机不工作可以拆掉控制棒重新放置"
@@ -657,8 +694,10 @@
 		"{\"text\":\"/simplebackups backup start\",\"clickEvent\":{\"action\":\"copy_to_clipboard\",\"value\":\"/simplebackups backup start\"},\"underlined\":true,\"color\":\"aqua\"}"
 		"使其立刻进行一次备份（点击蓝色字体复制命令）"
 	]
+	quest.56AF3EFC3175F65C.quest_desc: ["&2&o&l钋&r&r&r，&2&o&l钚&r&r&r，&2&o&l核废料&r&r&r等放射性化学品终于有它们自己&m温馨&r的家了"]
 	quest.56AFADA4127989C8.title: "锅炉"
 	quest.56E02F52A20DC335.quest_desc: ["相当于传送器，站在上面两个传送锚之间可互相传送"]
+	quest.572916F8DC5F8C36.quest_desc: ["[\"第一批\",{\"text\":\"盈能水晶\",\"color\":\"blue\",\"underlined\":true},\"可以通过\",{\"text\":\"充能绿晶晶格\",\"color\":\"green\",\"underlined\":true},\"合成或通过\",{\"text\":\"无暇盈能水晶母岩\",\"color\":\"blue\",\"underlined\":true},\"获取，后续增产需要使用\",{\"text\":\"反应仓\",\"color\":\"yellow\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"50D24F1B8E60A492\"},\"hoverEvent\":{\"contents\":{\"id\":\"advanced_ae:reaction_chamber\",\"count\":1},\"action\":\"show_item\"}},\"，后续大批量获取请使用\",{\"text\":\"水晶催化器\",\"color\":\"light_purple\",\"underlined\":true,\"hoverEvent\":{\"contents\":{\"id\":\"ae2lt:crystal_catalyzer\",\"count\":1},\"action\":\"show_item\"}},\"或其上位\",{\"text\":\"新时代水晶催化工厂控制器\",\"color\":\"light_purple\",\"underlined\":true,\"hoverEvent\":{\"contents\":{\"id\":\"mmcr:new_age_crystal_catalysis_factory_controller\",\"count\":1},\"action\":\"show_item\"}}]"]
 	quest.580253DBE58C843E.quest_desc: [
 		"&l&z这是neko大人亲自下达的至高任务！只要乖乖上交一万条小鱼干，就能获得数不尽的食物哦~"
 		"你问我neko是谁?"
@@ -736,6 +775,7 @@
 	]
 	quest.58CB697D9051741E.quest_subtitle: "这里有sfm可以抄"
 	quest.5A270F4CF53EB69A.quest_desc: ["可以尝试powah的带电雪球，类型为普通闪电"]
+	quest.5A48397183C21678.quest_desc: ["[ \"用只能存储一个类型为代价换取无限的容量，可以通过\", { \"text\": \"ECO大宗扩展卡\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"5C2B9F4BAC4891DD\" } }, \"提高类型\" ]"]
 	quest.5A6E9944014CEA0C.quest_desc: [
 		"用流化器把蓝钚和黄铀混合获得"
 		"用块可以减少时间"
@@ -757,6 +797,8 @@
 	quest.5BA493216A6DE18E.title: "数据流获取"
 	quest.5C02E9EF043E1660.quest_desc: ["可存储任意类型，种类随合成上升"]
 	quest.5C2C29F35FDA8552.title: "末影接口的起点"
+	quest.5C702EDAE9363DE5.quest_desc: ["八台满配计算机子系统放置计算机子系统高能网络交换模块后将拥有&e&l&o无限的并行和字节和线程&r&r&r"]
+	quest.5C702EDAE9363DE5.title: "&e&n&o无限的字节和并行和线程&r&r&r"
 	quest.5C85B28430DA0466.quest_subtitle: "开启AE扩展"
 	quest.5C93DA334F1B024A.quest_desc: [
 		"围困:范围内生物仅可在范围内活动"
@@ -770,8 +812,12 @@
 		"数据能源的开始"
 		"去找数位化陨石吧"
 	]
+	quest.5F2287138D391D75.quest_desc: ["极少的类型换取大量的容量"]
 	quest.5F472D2B6FEAF917.quest_desc: ["没有频道限制的控制器"]
+	quest.603186F01A98F831.quest_desc: ["大量存储&2&o&l用尽的核废料&r&r&r"]
+	quest.60845426317833E6.quest_desc: ["[ \"用只能存储一个类型为代价换取无限的容量，可以通过\", { \"text\": \"ECO大宗扩展卡\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"5C2B9F4BAC4891DD\" } }, \"提高类型\" ]"]
 	quest.60A4AA00EFB979FD.quest_desc: ["来自ECO prototype模组的cpu"]
+	quest.6152BC4994E8B69B.quest_desc: ["终于不用费劲心力处理&2&o&l用尽核废料&r&r&r"]
 	quest.62101ED0F13B40D2.quest_desc: ["可指定发配物品到机器的哪一面"]
 	quest.6304C602E764BE98.quest_desc: ["不怎么实用..."]
 	quest.63A45F2D0C0E9093.quest_desc: [""]
@@ -796,11 +842,13 @@
 	quest.65FE75BD6936F630.quest_desc: ["可存储大量单种类的元件"]
 	quest.66895ACD7DA87629.quest_desc: ["把量子桥卡放在终端，放入量子缠绕奇点，把另一个奇点放在量子环中就可以无视距离和维度使用终端啦!"]
 	quest.67505784809A9D08.title: "前中期"
+	quest.67A13A7755889C04.quest_desc: ["极少的类型换取大量的容量"]
 	quest.6837D378BD6ECA4C.quest_desc: ["可存储18种类型的流体"]
 	quest.695F1432ED9A7D26.quest_desc: ["最基础的反应堆，不过推荐做强化版的哦(强化版才有流体输入输出)"]
 	quest.695F1432ED9A7D26.title: "反应堆(基础)"
 	quest.69A868716CBFA3A8.quest_desc: ["需要以太气体"]
 	quest.6ABD03AC5830B89F.quest_desc: ["强大的CPU，可直接接入AE，也可以搭建多方块结构，详情请看Guide ME"]
+	quest.6B310E692A17D6B3.quest_desc: ["需要安装存储矩阵才能使用"]
 	quest.6B488CABF3892111.quest_desc: [
 		""
 		"{@pagebreak}"
@@ -810,6 +858,7 @@
 	quest.6BC948EE270AF61D.quest_desc: ["可以存储用尽的核废料等放射性物质，里面的放射性物质会自然衰变消失"]
 	quest.6BC948EE270AF61D.quest_subtitle: "好像有轮椅的放射性抽屉..."
 	quest.6CBA1F67CAE830B3.quest_desc: ["裂变反应堆 使用红石控制可以防止爆炸 准备2个逻辑端口 第一个选择激活 第二个选择高温 每个端口前面放上红石 中间放上转换锁存器 火把一面对着选择激活的逻辑端口"]
+	quest.6CF23F69C165E4B8.quest_desc: ["猪咪的馈赠，献祭物品换取二分之一的无限存储"]
 	quest.6D09A01BC4F71BAF.quest_desc: ["自动激活范围内的凝胶"]
 	quest.6D26C0C59D60CD9F.quest_desc: ["放入矩阵后可自动上传合成样板到装配矩阵"]
 	quest.6D3E94C9C7E9DD83.quest_desc: ["把液体青氰与蓝钚放入再处理机获得"]
@@ -823,6 +872,7 @@
 	quest.6E9FE74F85A885ED.quest_desc: ["可爱的小家伙"]
 	quest.6F0ED4277E18CDDE.title: "老实烧矿，很枯燥吧？"
 	quest.6F3A76312FCC2866.quest_desc: ["前期便宜的自动采矿机器 具体操作方法可以去bilibili查找"]
+	quest.6FBADB671BDE63F5.title: "无暇的盈能水晶母岩"
 	quest.6FD791A747111356.quest_desc: ["更厉害的io端口，耗电也很恐怖..."]
 	quest.6FFB3BBFB9E4432B.quest_desc: ["把青氰锭与水放入再处理机得到蓝钚锭"]
 	quest.7017F07EC6D519CF.quest_desc: ["可简化线缆配方"]
@@ -832,6 +882,7 @@
 	]
 	quest.702C3A08BFAC1CA8.quest_desc: ["没有掉落物，自动处死范围内生物获取生命流体"]
 	quest.7138435D12DA8874.quest_desc: [""]
+	quest.718B1B441E1C003B.quest_desc: ["需要安装存储矩阵才能使用"]
 	quest.722DF2A7827247FC.quest_desc: [
 		"把me接口和样板供应器二合一"
 		"(老版的me接口？"
@@ -851,6 +902,8 @@
 		"不通水也可以运行"
 		"只要裂变燃料产量够就可以达到1920速率"
 	]
+	quest.7321691864F36321.quest_desc: ["让集成工作站&m强碱&r其他模组"]
+	quest.7321691864F36321.title: "集成工作站升级卡"
 	quest.7445C1883AA821B6.quest_desc: ["专用于存储闪电科技闪电的元件"]
 	quest.7450AB5826EFF47C.quest_desc: [
 		"模组名称：FTB Essentials   简称FTBE"
@@ -887,10 +940,13 @@
 		"如果你的奇点生产过慢可以尝试以下方法 制作一个虚空元件 右键选择奇点 再到元件工作台标记fe 然后放子网的me驱动器上 在通量访问点输入FE"
 		"(后期用量较大"
 	]
+	quest.7B7C4B8CBD04DF66.quest_desc: ["[\"闪存晶阵最少安装一个，单个计算子系统满配需要安装22个\",{\"text\":\"ECO - CE4 闪存晶阵\",\"color\":\"blue\",\"underlined\":true,\"hoverEvent\":{\"contents\":{\"id\":\"neoecoae:eco_computation_cell_l4\",\"count\":1},\"action\":\"show_item\"}},\"/\",{\"text\":\"ECO - CE6 闪存晶阵\",\"color\":\"blue\",\"underlined\":true,\"hoverEvent\":{\"contents\":{\"id\":\"neoecoae:eco_computation_cell_l6\",\"count\":1},\"action\":\"show_item\"}},\"/\",{\"text\":\"ECO - CE9 闪存晶阵\",\"color\":\"blue\",\"underlined\":true,\"hoverEvent\":{\"contents\":{\"id\":\"neoecoae:eco_computation_cell_l9\",\"count\":1},\"action\":\"show_item\"}},\"样板不包含闪存晶阵\"]"]
 	quest.7BF8EF5D93B2DA8F.title: "核聚变"
 	quest.7C970D87090989E1.quest_desc: ["使用深度学习制造战利品是个不错的选择 用生物模型右键需要制造战利品的生物  在把生物模型放在模型模拟室升到最高等级 升级到最高等级后就可以把生物模型放在模拟室里面 再把预测矩阵放在模拟室里面 得到预测产物 把预测产物放到战利品制造机就可以产出需要的物品"]
 	quest.7C970D87090989E1.title: "深度学习"
 	quest.7DA3EAFEF3DDA12D.quest_desc: ["在拥有深度学习后 制作出下界之星就简单多了"]
+	quest.7E28053D3050E3D6.quest_desc: ["[ \"何不试试\", { \"text\": \"功能性存储\", \"underlined\": true, \"clickEvent\": { \"action\": \"open_url\", \"value\": \"https://www.mcmod.cn/class/5350.html\" } }, \"模组的化学品抽屉呢？无视放射性这一块，任何化学品都能放进去！！！\" ]"]
+	quest.7F99F0A3BB689D51.title: "计算子系统通用方块"
 	quest.7FC35B1B389DEF06.quest_desc: ["调试多方快建造模式 右键可一键搭建多方快"]
 	reward.2B9C82EB8C1B88AD.title: "倒霉蛋儿！"
 	reward.510D85BE76596573.title: "倒霉蛋儿！"
@@ -901,6 +957,7 @@
 	reward_table.30E553A77B50328E.title: "熔炉抽抽看"
 	reward_table.70FBDB872A3B9CA8.title: "混凝土"
 	task.04509EB98CFAB9E2.title: "ECO - F6 可拓展合成子系统主机"
+	task.070A746EEAF0CA57.title: "Neo Ae Eco"
 	task.09FE021E70865976.title: "1"
 	task.0A63ADD548AC1886.title: "朕已阅"
 	task.0AC2C5342C33A2D3.title: "强化实验室方块：不可替换"
@@ -935,16 +992,19 @@
 	task.422C3476C915FDBF.title: "tweakerge介绍"
 	task.435A9B916E28788D.title: "FTBE指令介绍"
 	task.45B7BA54A2283741.title: "欢迎游玩新时代科技整合包！"
+	task.49010E1E9AAF4F20.title: "Tips"
 	task.49D0E789CEA62212.title: "tick、TPS与MSPT"
 	task.51B6AD1F79ED52A5.title: "更多机器"
 	task.5712880220A1879E.title: "ECO - C9 可拓展计算子系统主机"
 	task.5CD0011B1CD98D8A.title: "RTS建造——前期M柱力！"
 	task.601A8C77E70AEA97.title: "ECO - L4 可拓展存储子系统主机"
 	task.60E0082447696EDB.title: "钻石块：不可替换"
+	task.622F5DFCA2BC1368.title: "无限的存储类型和容量"
 	task.629B5300071AEDC3.title: "恩特罗水晶增产"
 	task.666F84BEDA4C7718.title: "福鲁伊克斯水晶增产"
 	task.6C045B61794F0385.title: "你可能需要了解的"
 	task.6D15C0FFE1A3548E.title: "指南针介绍"
+	task.6EB46606A34A9117.title: "大型ECO继承工作站"
 	task.6F5E957EC279DEB1.title: "后期"
 	task.7319EF80FC459E7F.title: "雷霆元件"
 	task.735D913446C8B0A9.title: "ECO - C4 可拓展计算子系统主机"

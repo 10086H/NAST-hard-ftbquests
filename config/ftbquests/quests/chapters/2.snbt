@@ -10,17 +10,7 @@
 		id: "ftbquests:custom_icon"
 	}
 	id: "031C3CFAFBBF4A6D"
-	images: [{
-		click_action: "none:"
-		height: 100.0d
-		id: "24B1D276623BFAEC"
-		image: "ftbquests:textures/picture/beij.png"
-		quest_enhance_exclude_from_box_selection: 0b
-		rotation: 0.0d
-		width: 100.0d
-		x: 2.5d
-		y: 2.0d
-	}]
+	images: [ ]
 	order_index: 0
 	progression_mode: "linear"
 	quest_enhance_decorative_lines: [ ]
