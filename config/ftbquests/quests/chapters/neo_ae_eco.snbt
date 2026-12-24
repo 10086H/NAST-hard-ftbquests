@@ -165,7 +165,7 @@
 			rotation: 0.0d
 			width: 3.0d
 			x: 5.5d
-			y: 18.0d
+			y: 19.5d
 		}
 		{
 			click_action: "none:quest_enhance:text_v3:1.0:17:minecraft:default矩"
@@ -176,7 +176,7 @@
 			rotation: 0.0d
 			width: 3.0d
 			x: 5.5d
-			y: 19.5d
+			y: 18.0d
 		}
 		{
 			height: 2.5d
