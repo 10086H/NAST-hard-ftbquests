@@ -1,0 +1,10 @@
+MMCREvents.startup(event => {
+    event.createMachine('mmcr:nast_viii_guanhong')
+        .displayNameKey('mmcr:nast_viii_guanhong')
+        .appearance('minecraft:deepslate_tiles')
+        .recipePool('mmcr:nast_viii_guanhong')
+        .allowParallelism()
+        .maxParallelAmount(2147483647)
+        .allowMultithreading()
+        .register()
+})

@@ -85,6 +85,9 @@ event.add('mmcr:flow_chemical_plant_controller_controller', [
         Text.darkPurple('多方块结构')
     ])
 
+event.add('mmcr:nast_viii_fold_port_controller',[
+    Text.gold('你应该从控制器背面观察这个巨构')
+])
 
 
 
