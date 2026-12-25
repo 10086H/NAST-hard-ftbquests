@@ -1,13 +1,32 @@
-// DRILL-005: generator, upper depth (km), duration (seconds), power (FE/t).
+// DRILL-006: stabilizer, upper depth (km), duration (seconds), power (FE/t).
+const abyssDrillGrades = [
+    ['nast_drill:superconducting_borehole_stabilizer', 1000, 300, 100000],
+    ['nast_drill:gravitational_borehole_stabilizer', 10000, 900, 500000],
+    ['nast_drill:phase_borehole_stabilizer', 100000, 1800, 2000000],
+    ['nast_drill:dimensional_borehole_stabilizer', 1000000, 3600, 10000000],
+    ['nast_drill:singularity_borehole_stabilizer', 10000000, 7200, 50000000]
+]
+
+// All horizontal faces share a panel, so the eight sockets need no facing rule.
+StartupEvents.registry('block', event => {
+    abyssDrillGrades.forEach(grade => {
+        event.create(grade[0])
+            .soundType(SoundType.METAL)
+            .hardness(4)
+            .resistance(6)
+            .tagBlock(['minecraft:mineable/pickaxe'])
+            .lightLevel(0.6)
+            .parentModel('minecraft:block/cube_column')
+            .textures({
+                side: grade[0].replace(':', ':block/'),
+                end: 'nast_drill:block/stabilizer_cap'
+            })
+    })
+})
+
 MMCREvents.startup(event => {
     const api = event.getAPI()
-    const grades = [
-        ['gt_deco_materials:superconducting_coil', 1000, 300, 100000],
-        ['gt_deco_materials:graviton_field_constraint_casing', 10000, 900, 500000],
-        ['gt_deco_materials:quantum_force_transformer_coil', 100000, 1800, 2000000],
-        ['gt_deco_materials:containment_field_generator', 1000000, 3600, 10000000],
-        ['gt_deco_materials:antimatter_containment_casing', 10000000, 7200, 50000000]
-    ]
+    const grades = abyssDrillGrades
     const depthKey = 'drilling_depth'
     const levelType = 'mmcr:abyss_tier'
     event.createLevelType(levelType)

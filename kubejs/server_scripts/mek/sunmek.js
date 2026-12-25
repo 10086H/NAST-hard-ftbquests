@@ -22,15 +22,8 @@ ServerEvents.recipes(event => {
         per_tick_usage: false
     }).id('kubejs:metallurgic_infusing/supernova_alloy')
 
-    event.recipes.mekanismsun.assemble({
-        output: { id: 'mekanismsun:supernova_control_circuit', count: 1 }, //结果物品
-        // 主输入：用一个具体的物品代替标签，例如 ae2 的逻辑处理器
-        main_input: { item: 'mekanism_extras:infinite_control_circuit', count: 1 },
-        // 副输入：使用超新星合金（请确认物品 ID 正确）
-        extra_input: { item: 'mekanismsun:supernova_alloy', count: 4 },
-        // 化学品输入：保持原样
-        chemical_input: { chemical: 'mekanismsun:helium', amount: 100 }
-    })
+
+
 //
     event.shaped('mekanismsun:assembler', [
         'ABA',
@@ -95,10 +88,9 @@ event.remove({ output: 'mekanismsun:alloyer' });
 });
 
 
+})
 
 
 
 
 
-    
-});

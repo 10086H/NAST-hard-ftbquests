@@ -71,7 +71,7 @@ event.custom({
     { "item": "ae2_gvt:paradox_processor", "count": 8 },
     { "item": "ae2_gvt:chaos_matter", "count": 4 },
     { "item": "ae2_gvt:paradox_quantum_entangled_singularity", "count": 1 },
-    { "item": "gt_deco_materials:graviton_field_constraint_casing", "count": 4 }
+    { "item": "nast_drill:gravitational_borehole_stabilizer", "count": 4 }
   ],
   "keys": [],
   "results": [
